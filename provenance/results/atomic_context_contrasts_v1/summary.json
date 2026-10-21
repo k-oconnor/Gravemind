@@ -1,0 +1,32 @@
+{
+  "status": "exploratory_contextual_feature_candidate",
+  "checkpoint_sha256": "0128b3803ce6cdc2ca2bc64956c22134cf099923c3c8ab1979d4af764a30d330",
+  "read_only": true,
+  "unique_equal_position_prompts": 72,
+  "positive_findings": [
+    "Block 185 opposite-context late-write swaps shift the digit-versus-space-digit score toward the expected donor category in 24/24 round-number and 24/24 nonround-number prompts.",
+    "Paired final three lexical token IDs and absolute position match. First-pass raw writes are bitwise identical within pairs, so the swap effect comes from later workspace-dependent outputs.",
+    "Same-category control swaps have mean absolute score changes 0.149 (round) and 0.195 (nonround), versus opposite-category changes 1.250 and 1.174."
+  ],
+  "negative_findings": [
+    "Intact model context contrast has expected sign in 11/12 round pairs but only 6/12 nonround pairs.",
+    "Intact model favors unspaced digit continuation over space-prefixed digit continuation in all 24 round prompts, including every list prompt.",
+    "Block 148 swaps have tiny mean absolute effects (~0.015 log-odds), despite intact-model period context contrasts in the intended direction in 12/12 pairs."
+  ],
+  "interpretation": "Candidate context-sensitive numeric-formatting mechanism in block 185; no demonstrated general numeracy, abstract number-grouping concept, unique localization, or reliable task solution. No positive localization evidence for a contextual sentence/decimal distinction in block 148.",
+  "limitations": [
+    "Small ambiguous hand-written templates; shared templates and numbers are correlated.",
+    "Adaptive exploratory follow-ups, no preregistered significance claims. Bootstrap intervals descriptive only.",
+    "Fixed recipient routing and weights; raw output swaps need not correspond to in-distribution hidden states.",
+    "No equally routed all-block patch comparison or feature-specific off-task preservation test; block 106 deletion is not a matched patch control.",
+    "Period same-label controls can differ in position; opposite-label comparisons are equal-position.",
+    "Earlier lexical patterns, such as the preceding list commas, may explain effects; semantics not isolated."
+  ],
+  "evidence": [
+    "equal_position/results.json",
+    "equal_position/position_checks.json",
+    "nonround/results.json",
+    "nonround/position_checks.json"
+  ],
+  "next_test": "Disentangle preceding comma/digit patterns from semantic amount/list descriptions, and test selective preservation relative to other frequently routed blocks before claiming an abstract concept."
+}

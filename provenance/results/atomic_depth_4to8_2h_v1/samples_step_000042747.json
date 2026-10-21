@@ -1,0 +1,73 @@
+{
+  "step": 42747,
+  "samples": {
+    "1": [
+      {
+        "prompt": "The purpose of a map is to",
+        "continuation": " the same as the most common sense of and the other hand, and the same thing.\nThe first thing is to be a good idea of the world.\nThe first step is to be a new study of the first time of the world.\nThe first step is to the first time of the first time of",
+        "eos": false
+      },
+      {
+        "prompt": "The old man",
+        "continuation": ", and the same thing.\n\n\u201cI\u2019m not going to be a good idea to be a good idea to be a good idea to be a good idea to be a good idea to be a good idea to be a good idea to be a good idea to be a good idea to be a good idea",
+        "eos": false
+      },
+      {
+        "prompt": "She picked up the cup and",
+        "continuation": " the\nsayer, and the\nsayer,\nand\ncommon\nto\nthe\nthere of the\nsome of the\ncommon\nof\nthe\ntheir of\nthere of the\nfree,\nand\ncommon\nof\nthe",
+        "eos": false
+      }
+    ],
+    "2": [
+      {
+        "prompt": "The purpose of a map is to",
+        "continuation": " the first time of the first time.\nThe first time of the first time, the first time of the year, the first time of the year, the first time of the year, the first time of the year, the first time of the year, the first time of the year, was the first time of",
+        "eos": false
+      },
+      {
+        "prompt": "The old man",
+        "continuation": ", the most importantly, the first time of the first time, the first time of the year, and the first time of the year.\nThe first time of the year, the first time of the year, the first time of the year, the first time of the year, the first time of the year",
+        "eos": false
+      },
+      {
+        "prompt": "She picked up the cup and",
+        "continuation": " the phenomenon of the\nsome of the\nsome of the\nsome of the\nsome of the\nsome of the\nsome of the\nsome of the\ncommon\nof the\nsome of the\nfirst\nof the\ncommun",
+        "eos": false
+      }
+    ],
+    "4": [
+      {
+        "prompt": "The purpose of a map is to",
+        "continuation": " be used to be used to determine the most important factor for the most common species of the species.\nThe most common species of the species is the most common species of species. The species ofa species of species, the species, the species is the species of species, the species, the species, the species,",
+        "eos": false
+      },
+      {
+        "prompt": "The old man",
+        "continuation": ", the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time",
+        "eos": false
+      },
+      {
+        "prompt": "She picked up the cup and",
+        "continuation": " the bread.\nThe first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time",
+        "eos": false
+      }
+    ],
+    "8": [
+      {
+        "prompt": "The purpose of a map is to",
+        "continuation": " be the first step.\nThe first step is to be the first step. The second step is to be the first step.\nThe first step is to be the first step. The second step.\nThe first step is to be a toilet.\nThe first step. The second step.\nThe",
+        "eos": false
+      },
+      {
+        "prompt": "The old man",
+        "continuation": "usulaa, the Romaniana, the Romanian, the Romanian, the Romanian, and the Romanian, and the Romanian, and the \"s\u0101n\u012b\u012b\u012b\u012b\u0101\u1e5b\u1e63\u1e6d\u0101\u1e5b\ufffd",
+        "eos": false
+      },
+      {
+        "prompt": "She picked up the cup and",
+        "continuation": " then, and then, and with the\ntax\nturned\ntail\ntwo\ntailable\ntwo\ntwo\ntwo\ntwo\ntwo\ntwo\ntwo\ntwo\ntwo\ntwo\ntwo\ntwo\ntwo",
+        "eos": false
+      }
+    ]
+  }
+}

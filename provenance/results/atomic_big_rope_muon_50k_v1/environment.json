@@ -1,0 +1,32 @@
+{
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "torch": "2.5.1+cu121",
+  "cuda": "12.1",
+  "device": "NVIDIA GeForce RTX 3090",
+  "precision": "bf16",
+  "parameters_precision": "float32",
+  "parameter_count": 96621008,
+  "optimizer_groups": {
+    "muon": [
+      "up",
+      "down",
+      "qkv.weight",
+      "attention_out.weight"
+    ],
+    "adam": [
+      "route_keys",
+      "up_bias",
+      "down_bias",
+      "initial_state",
+      "route_tokens.weight",
+      "route_context.weight",
+      "route_context.bias",
+      "norm.weight",
+      "norm.bias",
+      "readout.weight",
+      "readout.bias"
+    ]
+  },
+  "fresh": true,
+  "initial_state_sha256": "a5610b311fb805fdf6d2dee6678fd99d67673705dcc0f3ff2a7efd6f308d6b84"
+}

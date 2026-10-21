@@ -1,0 +1,16 @@
+{
+  "approved_utc": "2026-10-21T00:40:47.339976+00:00",
+  "approval": "Approve both manifests and launch the six-arm sweep",
+  "pins": [
+    {
+      "model_id": "atomic-scale-small-v1",
+      "manifest": "experiments/source_pins/atomic_scale_small_v1.manifest.json",
+      "sha256": "347b989459cfb3f529192ae175a36a0b3923cabd12067c5889565ed4e2ebb761"
+    },
+    {
+      "model_id": "atomic-scale-large-v1",
+      "manifest": "experiments/source_pins/atomic_scale_large_v1.manifest.json",
+      "sha256": "cc84fd43a48db7113d076b005a7f33592eaedaefbfec025a4b77bcd606fd721f"
+    }
+  ]
+}

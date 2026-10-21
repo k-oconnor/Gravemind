@@ -1,0 +1,20 @@
+{
+  "current": "gravemind-96m-v1",
+  "runs": {
+    "gravemind-96m-v1": {
+      "location": "legacy",
+      "directory": "atomic_big_rope_muon_50k_v1",
+      "model_parameters": 96621008,
+      "manifest_sha256": "f51f8ee7d670a008378aa533dae18bf471bea8a7721184ce16638cf6dd58e9ac",
+      "description": "Active eight-hour source-pinned predecessor run; remains in its original location."
+    },
+    "scale-small-v1": {
+      "location": "legacy",
+      "directory": "atomic_scale_small_v1"
+    },
+    "scale-large-v1": {
+      "location": "legacy",
+      "directory": "atomic_scale_large_v1"
+    }
+  }
+}

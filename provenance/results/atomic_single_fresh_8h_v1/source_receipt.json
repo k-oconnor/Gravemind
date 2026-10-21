@@ -1,0 +1,82 @@
+{
+  "constructor": {
+    "module": "persistent_symbolic.atomic_blocks",
+    "source": "src/persistent_symbolic/atomic_blocks.py",
+    "symbol": "AtomicBlockStudy"
+  },
+  "constructor_calls": 1,
+  "constructor_kwargs": {
+    "address_seed": 41,
+    "blocks": 192,
+    "context": 128,
+    "hidden": 32,
+    "lexical_inputs": 64,
+    "ports": 32,
+    "rounds": 3,
+    "router_width": 32,
+    "top_k": 4,
+    "vocab_size": 5000,
+    "width": 128
+  },
+  "executable": "C:\\Users\\kevin\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\python.exe",
+  "finished_utc": "2026-10-20T09:27:40.692185+00:00",
+  "manifest_sha256": "958c955fdd61412d85647cfd16c39ae3c92f5581f8beca54c1c39f8ad8a5c1a5",
+  "model_id": "atomic-single-fresh-8h-v1",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "runner": {
+    "module": "run_atomic_long",
+    "source": "experiments/run_atomic_long.py",
+    "symbol": "run"
+  },
+  "runner_config": {
+    "accumulation": 4,
+    "balance_weight": 0.01,
+    "budget_seconds": 28800,
+    "checkpoint_seconds": 120,
+    "context": 128,
+    "corpora": [
+      {
+        "name": "edu",
+        "path": "data/atomic_fresh_5k_v1/edu",
+        "sha256": "9371affb0425a2e77d1ae4bc621d1331960de0bae89915dac311d9e97963e14c",
+        "weight": 0.6
+      },
+      {
+        "name": "web",
+        "path": "data/atomic_fresh_5k_v1/web",
+        "sha256": "1675592744ee247a1f6e1c4519c663fc242f242a2176d1db4bab9f408424a248",
+        "weight": 0.3
+      },
+      {
+        "name": "books",
+        "path": "data/atomic_fresh_5k_v1/books",
+        "sha256": "68bf12e6043d8794ce7a73a0516709bf9c042bf924bf1af60856359d89a6b073",
+        "weight": 0.1
+      }
+    ],
+    "data_seed": 17001,
+    "device": "cuda",
+    "eval_seconds": 300,
+    "eval_windows": 256,
+    "initial_checkpoint": null,
+    "initial_checkpoint_sha256": null,
+    "initial_manifest_sha256": null,
+    "keep_awake": true,
+    "log_seconds": 30,
+    "lr": 0.0003,
+    "lr_floor": 0.1,
+    "max_steps": 10000000,
+    "microbatch": 4,
+    "model_source_sha256": "8e41dff766c4d3edb886df097e7347e41402be7da6f81a07d1e69ee9f0878715",
+    "sample_seconds": 1800,
+    "seed": 7,
+    "telemetry_seconds": 30,
+    "test_windows": 512,
+    "tokenizer": "data/atomic_fresh_5k_v1/tokenizer.json",
+    "tokenizer_sha256": "36371fcb0b909f690fb7946507c1d9f3630f5394afab245accc97bdaf5b1732d",
+    "warmup_steps": 1000
+  },
+  "schema": 1,
+  "started_utc": "2026-10-20T08:34:28.699810+00:00",
+  "status": "complete"
+}

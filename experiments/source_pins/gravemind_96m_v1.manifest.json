@@ -1,0 +1,106 @@
+{
+  "constructor": {
+    "module": "gravemind.model",
+    "source": "src/gravemind/model.py",
+    "symbol": "Gravemind"
+  },
+  "constructor_kwargs": {
+    "address_seed": 41,
+    "blocks": 1536,
+    "context": 512,
+    "heads": 8,
+    "hidden": 128,
+    "lexical_inputs": 64,
+    "ports": 64,
+    "rope_base": 10000.0,
+    "rounds": 2,
+    "router_width": 128,
+    "top_k": 4,
+    "vocab_size": 50000,
+    "width": 512
+  },
+  "files": {
+    "experiments/prepare_data.py": "818e20cefa1f6eb395bdc2dcb55304acaf0beaeb721d3a60b3087b4837b4b1ae",
+    "experiments/run_gravemind.py": "4a6daae6a35f80c99589453fb1e2c2a70034f6581358961c90286715f9271178",
+    "experiments/source_consistency.py": "46ba3b46796fd932c0425d44e4ca586f198293dbbf51f43cd3e227ee34aa6da8",
+    "experiments/status.py": "b318f8117eafe1ca927f425a8c4c9c56db884c23cf30bb1ae37609c4e577274e",
+    "src/gravemind/__init__.py": "0646828cd028d3090a31c1dbbf417466a83babd6ade9c2da5b03a1af8ec97958",
+    "src/gravemind/artifacts.py": "dd52ddf50783dc25b2d3546e3cbea500bd617569a2cb92e635963ad19d047508",
+    "src/gravemind/blocks.py": "8e41dff766c4d3edb886df097e7347e41402be7da6f81a07d1e69ee9f0878715",
+    "src/gravemind/data.py": "981c2e6488d6cca4f6287e9d412f2d7207791824e8cbb4ad8e71717e0a9803dd",
+    "src/gravemind/io.py": "c0aad1280fa5a50e47a58ccd62477162a95c2853bda4fb5ed21e41f019ecba59",
+    "src/gravemind/model.py": "eccff862ebca761f3109d624e9e19e27aefe374b7c30baab125d1248a335a610",
+    "src/gravemind/optim/__init__.py": "920f6124b4e401692b0c0c4b9efa973a469e687bf82abca0e7f3364627300d1f",
+    "src/gravemind/optim/muon_adam.py": "4df987b9953e74594da1be826ede3ac3d17775210138cd57ae52937204886158",
+    "src/gravemind/optim/muon_reference.py": "2479665a90124f62e4df557816665851ca317e42fcfda2af1da02c1f44ab5f3d",
+    "src/gravemind/telemetry.py": "313c5b8118d717438b5fe442c06b94c035b43ea5ad98e72660b9d8a0dc56e0fa",
+    "tests/test_artifacts.py": "cc0231935abe30e68c8e34186a64fffe334f7e43d0f2f90bf74183b09476ef3e",
+    "tests/test_model.py": "2e8f0ceefe588c859452a83064c5c8aeee1af62d9d586fcd14932363e16df4b2",
+    "tests/test_source_consistency.py": "50fa8d53ea4981b0a5ba4b966e1ce969b5d5dd1d15e06eacf7cd161d5221e65b"
+  },
+  "model_id": "gravemind-96m-v1",
+  "runner": {
+    "module": "run_gravemind",
+    "source": "experiments/run_gravemind.py",
+    "symbol": "run"
+  },
+  "runner_config": {
+    "accumulation": 4,
+    "adam_lr": 0.0003,
+    "balance_weight": 0.01,
+    "budget_seconds": 28800,
+    "checkpoint_seconds": 1800,
+    "context": 512,
+    "corpora": [
+      {
+        "name": "edu",
+        "path": "data/atomic_broad_50k_v1/edu",
+        "sha256": "89bdddf5c983d0baebb88c875621e2496d12425fcb6a896f7e1c384baa0f6fb0",
+        "weight": 0.6
+      },
+      {
+        "name": "web",
+        "path": "data/atomic_broad_50k_v1/web",
+        "sha256": "44f044d5e8bc48c43a4cea5ecaf52d6447b82e0f7de2228e2514b3182dbb9a67",
+        "weight": 0.3
+      },
+      {
+        "name": "books",
+        "path": "data/atomic_broad_50k_v1/books",
+        "sha256": "3970a2d441c433b5e4d16156d4dc5aec28faf00d6d38d1e3552dc41d06fb3815",
+        "weight": 0.1
+      }
+    ],
+    "data_seed": 17001,
+    "device": "cuda",
+    "eval_seconds": 300,
+    "eval_windows": 128,
+    "keep_awake": true,
+    "log_seconds": 30,
+    "lr_floor": 0.1,
+    "microbatch": 4,
+    "muon_lr": 0.02,
+    "precision": "bf16",
+    "resume": null,
+    "rounds": 2,
+    "sample_prompts": [
+      "The purpose of a map is to",
+      "The old man",
+      "She picked up the cup and"
+    ],
+    "sample_seconds": 1800,
+    "sample_tokens": 64,
+    "seed": 7,
+    "telemetry_seconds": 30,
+    "tokenizer": "data/atomic_broad_50k_v1/tokenizer.json",
+    "tokenizer_sha256": "82511a3fa3aef31a09933c985aca9a1e0e0a982cb64a03debde57c6da479db8f",
+    "warmup_steps": 1000,
+    "weight_decay": 0.01
+  },
+  "schema": 1,
+  "source_roots": [
+    "src",
+    "experiments",
+    "tests"
+  ]
+}

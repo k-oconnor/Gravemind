@@ -1,0 +1,5729 @@
+<!doctype html><meta charset="utf-8"><title>Neural block profiles</title><style>body{font:16px system-ui;max-width:1100px;margin:40px auto;padding:0 20px;color:#17212b}table{border-collapse:collapse;width:100%}td,th{padding:9px;border-bottom:1px solid #ddd;text-align:left}pre{white-space:pre-wrap;background:#f3f5f7;padding:16px}img{max-width:100%}small{color:#52606d}</style>
+<h1>What do individual neural blocks do?</h1><p>Frozen best-four checkpoint. No fitting or test access. These are exploratory profiles, not established concept labels.</p>
+<p>Screening/follow-up use disjoint validation documents, already used for model selection. Removal zeros the selected block’s writes without redispatch or renormalization. Fixed routing retains baseline block IDs and mixture weights; workspace states still respond.</p>
+<img src="block_contributions.png"><p><strong>Follow-up:</strong> <a href="point_report.html">Single-position probability interventions</a> isolate four blocks at selected positions.</p><h2>Follow-up contributions</h2><table><tr><th>Block</th><th>Routing responds ΔNLL</th><th>95% cluster bootstrap interval</th><th>Fixed routes ΔNLL</th></tr>
+<tr><td><a href="#block20">20</a></td><td>+0.020788</td><td>[0.016611010144728055, 0.024651751637439673]</td><td>+0.020590</td></tr>
+<tr><td><a href="#block115">115</a></td><td>+0.017627</td><td>[0.012595607587252965, 0.022682231703630484]</td><td>+0.017943</td></tr>
+<tr><td><a href="#block104">104</a></td><td>+0.013157</td><td>[0.008189742904520148, 0.018006277307873506]</td><td>+0.013178</td></tr>
+<tr><td><a href="#block114">114</a></td><td>+0.011944</td><td>[0.008355224687828388, 0.015907365444106116]</td><td>+0.011734</td></tr>
+<tr><td><a href="#block55">55</a></td><td>+0.012692</td><td>[0.008409588770275605, 0.017326106025228775]</td><td>+0.012777</td></tr>
+<tr><td><a href="#block186">186</a></td><td>+0.008321</td><td>[0.0055148441987918585, 0.011533548948345263]</td><td>+0.008374</td></tr>
+<tr><td><a href="#block142">142</a></td><td>+0.014064</td><td>[0.010197489733419642, 0.01838926313928219]</td><td>+0.013601</td></tr>
+<tr><td><a href="#block190">190</a></td><td>+0.004125</td><td>[0.002237491572319996, 0.006119691671277582]</td><td>+0.003922</td></tr>
+<tr><td><a href="#block148">148</a></td><td>+0.132642</td><td>[0.11979903089051924, 0.14585358219176744]</td><td>+0.131873</td></tr>
+<tr><td><a href="#block185">185</a></td><td>+0.052930</td><td>[0.04415856879664507, 0.06489509093156381]</td><td>+0.051983</td></tr>
+<tr><td><a href="#block106">106</a></td><td>+0.003215</td><td>[0.0017768649481335603, 0.00486872858913669]</td><td>+0.003238</td></tr>
+</table><p>Intervals resample documents within domains, are exploratory, and are not adjusted for selecting blocks or multiple comparisons. Mean-vector power is not explained variance; input-erasure RMS is not additive importance.</p>
+<h2 id="block20">Block 20</h2><p>Preselected frequent block</p><table><tr><th>Pass</th><th>Calls</th><th>Write RMS</th><th>Lexical erasure RMS</th><th>Workspace-read erasure RMS</th><th>Interaction RMS</th><th>Mean-vector power / total</th></tr>
+<tr><td>1</td><td>1896</td><td>0.1659</td><td>0.1628</td><td>0.0173</td><td>0.0056</td><td>0.0880</td></tr>
+<tr><td>2</td><td>880</td><td>0.1098</td><td>0.1483</td><td>0.0665</td><td>0.0181</td><td>0.1449</td></tr>
+<tr><td>3</td><td>860</td><td>0.1071</td><td>0.1507</td><td>0.0861</td><td>0.0234</td><td>0.1376</td></tr>
+<tr><td>4</td><td>833</td><td>0.1088</td><td>0.1530</td><td>0.1020</td><td>0.0280</td><td>0.1617</td></tr>
+</table><p>Frequent current-token contexts, by pass (raw frequency among calls, not enrichment):</p><pre>[
+  [
+    {
+      &quot;token_id&quot;: 15,
+      &quot;token&quot;: &quot;,&quot;,
+      &quot;count&quot;: 803
+    },
+    {
+      &quot;token_id&quot;: 265,
+      &quot;token&quot;: &quot; the&quot;,
+      &quot;count&quot;: 481
+    },
+    {
+      &quot;token_id&quot;: 413,
+      &quot;token&quot;: &quot; not&quot;,
+      &quot;count&quot;: 72
+    },
+    {
+      &quot;token_id&quot;: 17,
+      &quot;token&quot;: &quot;.&quot;,
+      &quot;count&quot;: 39
+    },
+    {
+      &quot;token_id&quot;: 282,
+      &quot;token&quot;: &quot; p&quot;,
+      &quot;count&quot;: 39
+    },
+    {
+      &quot;token_id&quot;: 292,
+      &quot;token&quot;: &quot; and&quot;,
+      &quot;count&quot;: 17
+    },
+    {
+      &quot;token_id&quot;: 290,
+      &quot;token&quot;: &quot; in&quot;,
+      &quot;count&quot;: 15
+    },
+    {
+      &quot;token_id&quot;: 350,
+      &quot;token&quot;: &quot; as&quot;,
+      &quot;count&quot;: 15
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 15,
+      &quot;token&quot;: &quot;,&quot;,
+      &quot;count&quot;: 738
+    },
+    {
+      &quot;token_id&quot;: 265,
+      &quot;token&quot;: &quot; the&quot;,
+      &quot;count&quot;: 76
+    },
+    {
+      &quot;token_id&quot;: 282,
+      &quot;token&quot;: &quot; p&quot;,
+      &quot;count&quot;: 25
+    },
+    {
+      &quot;token_id&quot;: 17,
+      &quot;token&quot;: &quot;.&quot;,
+      &quot;count&quot;: 21
+    },
+    {
+      &quot;token_id&quot;: 1129,
+      &quot;token&quot;: &quot;cl&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;token_id&quot;: 3662,
+      &quot;token&quot;: &quot; offers&quot;,
+      &quot;count&quot;: 2
+    },
+    {
+      &quot;token_id&quot;: 3849,
+      &quot;token&quot;: &quot; Sen&quot;,
+      &quot;count&quot;: 2
+    },
+    {
+      &quot;token_id&quot;: 29,
+      &quot;token&quot;: &quot;:&quot;,
+      &quot;count&quot;: 1
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 15,
+      &quot;token&quot;: &quot;,&quot;,
+      &quot;count&quot;: 736
+    },
+    {
+      &quot;token_id&quot;: 265,
+      &quot;token&quot;: &quot; the&quot;,
+      &quot;count&quot;: 61
+    },
+    {
+      &quot;token_id&quot;: 282,
+      &quot;token&quot;: &quot; p&quot;,
+      &quot;count&quot;: 25
+    },
+    {
+      &quot;token_id&quot;: 17,
+      &quot;token&quot;: &quot;.&quot;,
+      &quot;count&quot;: 17
+    },
+    {
+      &quot;token_id&quot;: 1129,
+      &quot;token&quot;: &quot;cl&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;token_id&quot;: 3849,
+      &quot;token&quot;: &quot; Sen&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;token_id&quot;: 29,
+      &quot;token&quot;: &quot;:&quot;,
+      &quot;count&quot;: 2
+    },
+    {
+      &quot;token_id&quot;: 3662,
+      &quot;token&quot;: &quot; offers&quot;,
+      &quot;count&quot;: 2
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 15,
+      &quot;token&quot;: &quot;,&quot;,
+      &quot;count&quot;: 730
+    },
+    {
+      &quot;token_id&quot;: 265,
+      &quot;token&quot;: &quot; the&quot;,
+      &quot;count&quot;: 44
+    },
+    {
+      &quot;token_id&quot;: 282,
+      &quot;token&quot;: &quot; p&quot;,
+      &quot;count&quot;: 25
+    },
+    {
+      &quot;token_id&quot;: 17,
+      &quot;token&quot;: &quot;.&quot;,
+      &quot;count&quot;: 15
+    },
+    {
+      &quot;token_id&quot;: 1129,
+      &quot;token&quot;: &quot;cl&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;token_id&quot;: 3849,
+      &quot;token&quot;: &quot; Sen&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;token_id&quot;: 3662,
+      &quot;token&quot;: &quot; offers&quot;,
+      &quot;count&quot;: 2
+    },
+    {
+      &quot;token_id&quot;: 51,
+      &quot;token&quot;: &quot;P&quot;,
+      &quot;count&quot;: 1
+    }
+  ]
+]</pre>
+<p>Fixed-route removal by pass (ΔNLL): [0.010667169788757749, 0.000462054770832765, 0.0002765601285318554, 0.0002467107095071697]</p>
+<h3>Largest correct-target effects where block was called locally</h3><p>Whole-window/all-pass fixed-route removal: downstream attention effects are included. Examples were selected for large effects; they do not establish a semantic category.</p>
+<pre>one but involve roving bands of kids ganging up to attack individuals.
+No one will be surprised to learn that the Obama administration has p ⟶ &#x27;ushed&#x27;
+ΔNLL +13.4221; web</pre>
+<pre> found the coast clear, and were soon lunching and smoking in the
+skiff. As the sun dipped toward the horizon they p ⟶ &#x27;ushed&#x27;
+ΔNLL +9.3937; books</pre>
+<pre> be aware of their limitations.
+One final consideration with the use of any colorimetric devices is the use of one when faced with a p ⟶ &#x27;edi&#x27;
+ΔNLL +9.2402; edu</pre>
+<pre>als and their products are the main staples of populations in Eastern and Southern Africa. This is particularly so in the mother-child p ⟶ &#x27;airs&#x27;
+ΔNLL +8.9589; edu</pre>
+<pre> obeyed.
+
+He could not breathe, he laid his hand on his heart to restrain its
+throbbing. He p ⟶ &#x27;aced&#x27;
+ΔNLL +8.2180; books</pre>
+<details><summary>Exact lexical addresses and workspace ports</summary><pre>{
+  &quot;lexical_addresses&quot;: [
+    {
+      &quot;id&quot;: 3153,
+      &quot;token&quot;: &quot; perhaps&quot;
+    },
+    {
+      &quot;id&quot;: 4452,
+      &quot;token&quot;: &quot; match&quot;
+    },
+    {
+      &quot;id&quot;: 393,
+      &quot;token&quot;: &quot;ac&quot;
+    },
+    {
+      &quot;id&quot;: 4186,
+      &quot;token&quot;: &quot; therapy&quot;
+    },
+    {
+      &quot;id&quot;: 282,
+      &quot;token&quot;: &quot; p&quot;
+    },
+    {
+      &quot;id&quot;: 265,
+      &quot;token&quot;: &quot; the&quot;
+    },
+    {
+      &quot;id&quot;: 2690,
+      &quot;token&quot;: &quot; table&quot;
+    },
+    {
+      &quot;id&quot;: 4458,
+      &quot;token&quot;: &quot;Yes&quot;
+    },
+    {
+      &quot;id&quot;: 3225,
+      &quot;token&quot;: &quot; lif&quot;
+    },
+    {
+      &quot;id&quot;: 4244,
+      &quot;token&quot;: &quot; factor&quot;
+    },
+    {
+      &quot;id&quot;: 3563,
+      &quot;token&quot;: &quot; girl&quot;
+    },
+    {
+      &quot;id&quot;: 1940,
+      &quot;token&quot;: &quot;unt&quot;
+    },
+    {
+      &quot;id&quot;: 2912,
+      &quot;token&quot;: &quot;ccording&quot;
+    },
+    {
+      &quot;id&quot;: 4114,
+      &quot;token&quot;: &quot; career&quot;
+    },
+    {
+      &quot;id&quot;: 221,
+      &quot;token&quot;: &quot;\u001d&quot;
+    },
+    {
+      &quot;id&quot;: 3485,
+      &quot;token&quot;: &quot;enge&quot;
+    },
+    {
+      &quot;id&quot;: 2019,
+      &quot;token&quot;: &quot; vir&quot;
+    },
+    {
+      &quot;id&quot;: 15,
+      &quot;token&quot;: &quot;,&quot;
+    },
+    {
+      &quot;id&quot;: 3334,
+      &quot;token&quot;: &quot; choose&quot;
+    },
+    {
+      &quot;id&quot;: 1586,
+      &quot;token&quot;: &quot; major&quot;
+    },
+    {
+      &quot;id&quot;: 4834,
+      &quot;token&quot;: &quot; Sund&quot;
+    },
+    {
+      &quot;id&quot;: 2969,
+      &quot;token&quot;: &quot;cious&quot;
+    },
+    {
+      &quot;id&quot;: 315,
+      &quot;token&quot;: &quot; I&quot;
+    },
+    {
+      &quot;id&quot;: 4732,
+      &quot;token&quot;: &quot;works&quot;
+    },
+    {
+      &quot;id&quot;: 100,
+      &quot;token&quot;: &quot;�&quot;
+    },
+    {
+      &quot;id&quot;: 2394,
+      &quot;token&quot;: &quot;ores&quot;
+    },
+    {
+      &quot;id&quot;: 304,
+      &quot;token&quot;: &quot; e&quot;
+    },
+    {
+      &quot;id&quot;: 3200,
+      &quot;token&quot;: &quot; damage&quot;
+    },
+    {
+      &quot;id&quot;: 764,
+      &quot;token&quot;: &quot; through&quot;
+    },
+    {
+      &quot;id&quot;: 2701,
+      &quot;token&quot;: &quot;head&quot;
+    },
+    {
+      &quot;id&quot;: 4525,
+      &quot;token&quot;: &quot;‘&quot;
+    },
+    {
+      &quot;id&quot;: 1907,
+      &quot;token&quot;: &quot; enc&quot;
+    },
+    {
+      &quot;id&quot;: 4083,
+      &quot;token&quot;: &quot;Un&quot;
+    },
+    {
+      &quot;id&quot;: 1072,
+      &quot;token&quot;: &quot; effect&quot;
+    },
+    {
+      &quot;id&quot;: 2742,
+      &quot;token&quot;: &quot;bon&quot;
+    },
+    {
+      &quot;id&quot;: 1717,
+      &quot;token&quot;: &quot;aut&quot;
+    },
+    {
+      &quot;id&quot;: 413,
+      &quot;token&quot;: &quot; not&quot;
+    },
+    {
+      &quot;id&quot;: 723,
+      &quot;token&quot;: &quot;lic&quot;
+    },
+    {
+      &quot;id&quot;: 3532,
+      &quot;token&quot;: &quot;imin&quot;
+    },
+    {
+      &quot;id&quot;: 1474,
+      &quot;token&quot;: &quot; fil&quot;
+    },
+    {
+      &quot;id&quot;: 4643,
+      &quot;token&quot;: &quot; Muslim&quot;
+    },
+    {
+      &quot;id&quot;: 4033,
+      &quot;token&quot;: &quot; gar&quot;
+    },
+    {
+      &quot;id&quot;: 1779,
+      &quot;token&quot;: &quot; clear&quot;
+    },
+    {
+      &quot;id&quot;: 4225,
+      &quot;token&quot;: &quot; infect&quot;
+    },
+    {
+      &quot;id&quot;: 4303,
+      &quot;token&quot;: &quot; equal&quot;
+    },
+    {
+      &quot;id&quot;: 3165,
+      &quot;token&quot;: &quot; hundred&quot;
+    },
+    {
+      &quot;id&quot;: 3809,
+      &quot;token&quot;: &quot; slight&quot;
+    },
+    {
+      &quot;id&quot;: 3767,
+      &quot;token&quot;: &quot; magn&quot;
+    },
+    {
+      &quot;id&quot;: 1788,
+      &quot;token&quot;: &quot;ened&quot;
+    },
+    {
+      &quot;id&quot;: 2382,
+      &quot;token&quot;: &quot;ude&quot;
+    },
+    {
+      &quot;id&quot;: 2029,
+      &quot;token&quot;: &quot; rad&quot;
+    },
+    {
+      &quot;id&quot;: 266,
+      &quot;token&quot;: &quot; o&quot;
+    },
+    {
+      &quot;id&quot;: 1448,
+      &quot;token&quot;: &quot; name&quot;
+    },
+    {
+      &quot;id&quot;: 1887,
+      &quot;token&quot;: &quot; John&quot;
+    },
+    {
+      &quot;id&quot;: 1736,
+      &quot;token&quot;: &quot;ological&quot;
+    },
+    {
+      &quot;id&quot;: 2381,
+      &quot;token&quot;: &quot; Gen&quot;
+    },
+    {
+      &quot;id&quot;: 2675,
+      &quot;token&quot;: &quot; ce&quot;
+    },
+    {
+      &quot;id&quot;: 3108,
+      &quot;token&quot;: &quot; correct&quot;
+    },
+    {
+      &quot;id&quot;: 3984,
+      &quot;token&quot;: &quot; People&quot;
+    },
+    {
+      &quot;id&quot;: 2977,
+      &quot;token&quot;: &quot; App&quot;
+    },
+    {
+      &quot;id&quot;: 4049,
+      &quot;token&quot;: &quot; weather&quot;
+    },
+    {
+      &quot;id&quot;: 1518,
+      &quot;token&quot;: &quot; redu&quot;
+    },
+    {
+      &quot;id&quot;: 4710,
+      &quot;token&quot;: &quot; disorder&quot;
+    },
+    {
+      &quot;id&quot;: 693,
+      &quot;token&quot;: &quot;ade&quot;
+    }
+  ],
+  &quot;read_coordinates&quot;: [
+    127,
+    70,
+    53,
+    49,
+    51,
+    26,
+    3,
+    15,
+    76,
+    73,
+    66,
+    23,
+    93,
+    20,
+    112,
+    100,
+    27,
+    46,
+    6,
+    84,
+    119,
+    121,
+    113,
+    122,
+    105,
+    56,
+    48,
+    13,
+    92,
+    67,
+    88,
+    117
+  ],
+  &quot;write_coordinates&quot;: [
+    112,
+    58,
+    23,
+    90,
+    83,
+    104,
+    1,
+    48,
+    16,
+    87,
+    5,
+    29,
+    62,
+    81,
+    60,
+    31,
+    120,
+    65,
+    12,
+    43,
+    55,
+    109,
+    66,
+    118,
+    64,
+    56,
+    26,
+    4,
+    125,
+    37,
+    0,
+    89
+  ]
+}</pre></details>
+<h2 id="block115">Block 115</h2><p>Preselected frequent block</p><table><tr><th>Pass</th><th>Calls</th><th>Write RMS</th><th>Lexical erasure RMS</th><th>Workspace-read erasure RMS</th><th>Interaction RMS</th><th>Mean-vector power / total</th></tr>
+<tr><td>1</td><td>1623</td><td>0.1483</td><td>0.1458</td><td>0.0143</td><td>0.0035</td><td>0.1083</td></tr>
+<tr><td>2</td><td>536</td><td>0.1073</td><td>0.1118</td><td>0.0410</td><td>0.0095</td><td>0.0529</td></tr>
+<tr><td>3</td><td>502</td><td>0.1077</td><td>0.1091</td><td>0.0583</td><td>0.0132</td><td>0.0891</td></tr>
+<tr><td>4</td><td>460</td><td>0.1129</td><td>0.1073</td><td>0.0760</td><td>0.0167</td><td>0.1327</td></tr>
+</table><p>Frequent current-token contexts, by pass (raw frequency among calls, not enrichment):</p><pre>[
+  [
+    {
+      &quot;token_id&quot;: 15,
+      &quot;token&quot;: &quot;,&quot;,
+      &quot;count&quot;: 643
+    },
+    {
+      &quot;token_id&quot;: 265,
+      &quot;token&quot;: &quot; the&quot;,
+      &quot;count&quot;: 73
+    },
+    {
+      &quot;token_id&quot;: 292,
+      &quot;token&quot;: &quot; and&quot;,
+      &quot;count&quot;: 52
+    },
+    {
+      &quot;token_id&quot;: 354,
+      &quot;token&quot;: &quot; an&quot;,
+      &quot;count&quot;: 44
+    },
+    {
+      &quot;token_id&quot;: 332,
+      &quot;token&quot;: &quot; that&quot;,
+      &quot;count&quot;: 29
+    },
+    {
+      &quot;token_id&quot;: 17,
+      &quot;token&quot;: &quot;.&quot;,
+      &quot;count&quot;: 28
+    },
+    {
+      &quot;token_id&quot;: 777,
+      &quot;token&quot;: &quot;,”&quot;,
+      &quot;count&quot;: 20
+    },
+    {
+      &quot;token_id&quot;: 315,
+      &quot;token&quot;: &quot; I&quot;,
+      &quot;count&quot;: 19
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 17,
+      &quot;token&quot;: &quot;.&quot;,
+      &quot;count&quot;: 422
+    },
+    {
+      &quot;token_id&quot;: 338,
+      &quot;token&quot;: &quot; S&quot;,
+      &quot;count&quot;: 32
+    },
+    {
+      &quot;token_id&quot;: 354,
+      &quot;token&quot;: &quot; an&quot;,
+      &quot;count&quot;: 28
+    },
+    {
+      &quot;token_id&quot;: 355,
+      &quot;token&quot;: &quot; M&quot;,
+      &quot;count&quot;: 16
+    },
+    {
+      &quot;token_id&quot;: 1248,
+      &quot;token&quot;: &quot; program&quot;,
+      &quot;count&quot;: 8
+    },
+    {
+      &quot;token_id&quot;: 609,
+      &quot;token&quot;: &quot; qu&quot;,
+      &quot;count&quot;: 4
+    },
+    {
+      &quot;token_id&quot;: 388,
+      &quot;token&quot;: &quot; H&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;token_id&quot;: 777,
+      &quot;token&quot;: &quot;,”&quot;,
+      &quot;count&quot;: 3
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 17,
+      &quot;token&quot;: &quot;.&quot;,
+      &quot;count&quot;: 393
+    },
+    {
+      &quot;token_id&quot;: 338,
+      &quot;token&quot;: &quot; S&quot;,
+      &quot;count&quot;: 32
+    },
+    {
+      &quot;token_id&quot;: 354,
+      &quot;token&quot;: &quot; an&quot;,
+      &quot;count&quot;: 25
+    },
+    {
+      &quot;token_id&quot;: 355,
+      &quot;token&quot;: &quot; M&quot;,
+      &quot;count&quot;: 14
+    },
+    {
+      &quot;token_id&quot;: 1248,
+      &quot;token&quot;: &quot; program&quot;,
+      &quot;count&quot;: 8
+    },
+    {
+      &quot;token_id&quot;: 609,
+      &quot;token&quot;: &quot; qu&quot;,
+      &quot;count&quot;: 4
+    },
+    {
+      &quot;token_id&quot;: 388,
+      &quot;token&quot;: &quot; H&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;token_id&quot;: 441,
+      &quot;token&quot;: &quot; G&quot;,
+      &quot;count&quot;: 3
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 17,
+      &quot;token&quot;: &quot;.&quot;,
+      &quot;count&quot;: 355
+    },
+    {
+      &quot;token_id&quot;: 338,
+      &quot;token&quot;: &quot; S&quot;,
+      &quot;count&quot;: 31
+    },
+    {
+      &quot;token_id&quot;: 354,
+      &quot;token&quot;: &quot; an&quot;,
+      &quot;count&quot;: 21
+    },
+    {
+      &quot;token_id&quot;: 355,
+      &quot;token&quot;: &quot; M&quot;,
+      &quot;count&quot;: 14
+    },
+    {
+      &quot;token_id&quot;: 1248,
+      &quot;token&quot;: &quot; program&quot;,
+      &quot;count&quot;: 8
+    },
+    {
+      &quot;token_id&quot;: 609,
+      &quot;token&quot;: &quot; qu&quot;,
+      &quot;count&quot;: 4
+    },
+    {
+      &quot;token_id&quot;: 388,
+      &quot;token&quot;: &quot; H&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;token_id&quot;: 441,
+      &quot;token&quot;: &quot; G&quot;,
+      &quot;count&quot;: 3
+    }
+  ]
+]</pre>
+<p>Fixed-route removal by pass (ΔNLL): [0.010472268012563292, -0.0001311015840201435, -0.0001263671000970135, -6.751244516181033e-05]</p>
+<h3>Largest correct-target effects where block was called locally</h3><p>Whole-window/all-pass fixed-route removal: downstream attention effects are included. Examples were selected for large effects; they do not establish a semantic category.</p>
+<pre>xnard, are co-coordinators of CRLA&#x27;s Indigenous Farmworker Project. &quot;We&#x27;ve become an ⟶ &#x27; example&#x27;
+ΔNLL +10.8247; edu</pre>
+<pre> away, and qu ⟶ &#x27;iet&#x27;
+ΔNLL +10.1856; books</pre>
+<pre>emplation of his worth which this comparison produced.
+
+
+
+
+CHAPTER XIX
+
+
+If Emma had still, at intervals, an ⟶ &#x27; anx&#x27;
+ΔNLL +10.1297; books</pre>
+<pre>is sending a thousand guns and twelve nurses. Did I tell you?”
+
+“Yes, I heard so,” an ⟶ &#x27;swe&#x27;
+ΔNLL +10.0303; books</pre>
+<pre> possibilities.
+From all this it must be abundantly clear that from its origins that the collection and distribution of zakat was an ⟶ &#x27; integ&#x27;
+ΔNLL +9.7881; edu</pre>
+<details><summary>Exact lexical addresses and workspace ports</summary><pre>{
+  &quot;lexical_addresses&quot;: [
+    {
+      &quot;id&quot;: 4817,
+      &quot;token&quot;: &quot; burn&quot;
+    },
+    {
+      &quot;id&quot;: 2830,
+      &quot;token&quot;: &quot; threat&quot;
+    },
+    {
+      &quot;id&quot;: 3096,
+      &quot;token&quot;: &quot; mechan&quot;
+    },
+    {
+      &quot;id&quot;: 671,
+      &quot;token&quot;: &quot;irst&quot;
+    },
+    {
+      &quot;id&quot;: 131,
+      &quot;token&quot;: &quot;�&quot;
+    },
+    {
+      &quot;id&quot;: 2058,
+      &quot;token&quot;: &quot; sound&quot;
+    },
+    {
+      &quot;id&quot;: 4333,
+      &quot;token&quot;: &quot; Education&quot;
+    },
+    {
+      &quot;id&quot;: 3262,
+      &quot;token&quot;: &quot; highly&quot;
+    },
+    {
+      &quot;id&quot;: 1732,
+      &quot;token&quot;: &quot; tri&quot;
+    },
+    {
+      &quot;id&quot;: 3019,
+      &quot;token&quot;: &quot;arr&quot;
+    },
+    {
+      &quot;id&quot;: 410,
+      &quot;token&quot;: &quot;and&quot;
+    },
+    {
+      &quot;id&quot;: 1268,
+      &quot;token&quot;: &quot; seem&quot;
+    },
+    {
+      &quot;id&quot;: 2324,
+      &quot;token&quot;: &quot; Har&quot;
+    },
+    {
+      &quot;id&quot;: 1310,
+      &quot;token&quot;: &quot; better&quot;
+    },
+    {
+      &quot;id&quot;: 358,
+      &quot;token&quot;: &quot;ul&quot;
+    },
+    {
+      &quot;id&quot;: 838,
+      &quot;token&quot;: &quot; every&quot;
+    },
+    {
+      &quot;id&quot;: 2952,
+      &quot;token&quot;: &quot;yond&quot;
+    },
+    {
+      &quot;id&quot;: 4611,
+      &quot;token&quot;: &quot; tro&quot;
+    },
+    {
+      &quot;id&quot;: 2491,
+      &quot;token&quot;: &quot; issues&quot;
+    },
+    {
+      &quot;id&quot;: 2363,
+      &quot;token&quot;: &quot;Al&quot;
+    },
+    {
+      &quot;id&quot;: 1903,
+      &quot;token&quot;: &quot;gen&quot;
+    },
+    {
+      &quot;id&quot;: 4739,
+      &quot;token&quot;: &quot;SS&quot;
+    },
+    {
+      &quot;id&quot;: 4430,
+      &quot;token&quot;: &quot;no&quot;
+    },
+    {
+      &quot;id&quot;: 672,
+      &quot;token&quot;: &quot;.”&quot;
+    },
+    {
+      &quot;id&quot;: 3250,
+      &quot;token&quot;: &quot; behavior&quot;
+    },
+    {
+      &quot;id&quot;: 609,
+      &quot;token&quot;: &quot; qu&quot;
+    },
+    {
+      &quot;id&quot;: 3693,
+      &quot;token&quot;: &quot; Africa&quot;
+    },
+    {
+      &quot;id&quot;: 791,
+      &quot;token&quot;: &quot;ative&quot;
+    },
+    {
+      &quot;id&quot;: 2458,
+      &quot;token&quot;: &quot;ables&quot;
+    },
+    {
+      &quot;id&quot;: 3727,
+      &quot;token&quot;: &quot;water&quot;
+    },
+    {
+      &quot;id&quot;: 3582,
+      &quot;token&quot;: &quot; strength&quot;
+    },
+    {
+      &quot;id&quot;: 4050,
+      &quot;token&quot;: &quot;enses&quot;
+    },
+    {
+      &quot;id&quot;: 2279,
+      &quot;token&quot;: &quot; By&quot;
+    },
+    {
+      &quot;id&quot;: 1279,
+      &quot;token&quot;: &quot; quest&quot;
+    },
+    {
+      &quot;id&quot;: 15,
+      &quot;token&quot;: &quot;,&quot;
+    },
+    {
+      &quot;id&quot;: 1873,
+      &quot;token&quot;: &quot; obs&quot;
+    },
+    {
+      &quot;id&quot;: 4982,
+      &quot;token&quot;: &quot;ipe&quot;
+    },
+    {
+      &quot;id&quot;: 3285,
+      &quot;token&quot;: &quot; goes&quot;
+    },
+    {
+      &quot;id&quot;: 3779,
+      &quot;token&quot;: &quot; enter&quot;
+    },
+    {
+      &quot;id&quot;: 3391,
+      &quot;token&quot;: &quot;orks&quot;
+    },
+    {
+      &quot;id&quot;: 830,
+      &quot;token&quot;: &quot;ec&quot;
+    },
+    {
+      &quot;id&quot;: 4899,
+      &quot;token&quot;: &quot; connected&quot;
+    },
+    {
+      &quot;id&quot;: 25,
+      &quot;token&quot;: &quot;6&quot;
+    },
+    {
+      &quot;id&quot;: 4464,
+      &quot;token&quot;: &quot; La&quot;
+    },
+    {
+      &quot;id&quot;: 4220,
+      &quot;token&quot;: &quot; 2015&quot;
+    },
+    {
+      &quot;id&quot;: 2855,
+      &quot;token&quot;: &quot;body&quot;
+    },
+    {
+      &quot;id&quot;: 1326,
+      &quot;token&quot;: &quot; Se&quot;
+    },
+    {
+      &quot;id&quot;: 4429,
+      &quot;token&quot;: &quot;hab&quot;
+    },
+    {
+      &quot;id&quot;: 14,
+      &quot;token&quot;: &quot;+&quot;
+    },
+    {
+      &quot;id&quot;: 4469,
+      &quot;token&quot;: &quot; players&quot;
+    },
+    {
+      &quot;id&quot;: 4026,
+      &quot;token&quot;: &quot;iciency&quot;
+    },
+    {
+      &quot;id&quot;: 777,
+      &quot;token&quot;: &quot;,”&quot;
+    },
+    {
+      &quot;id&quot;: 567,
+      &quot;token&quot;: &quot;ass&quot;
+    },
+    {
+      &quot;id&quot;: 1248,
+      &quot;token&quot;: &quot; program&quot;
+    },
+    {
+      &quot;id&quot;: 1932,
+      &quot;token&quot;: &quot;ows&quot;
+    },
+    {
+      &quot;id&quot;: 1093,
+      &quot;token&quot;: &quot; rese&quot;
+    },
+    {
+      &quot;id&quot;: 99,
+      &quot;token&quot;: &quot;�&quot;
+    },
+    {
+      &quot;id&quot;: 354,
+      &quot;token&quot;: &quot; an&quot;
+    },
+    {
+      &quot;id&quot;: 488,
+      &quot;token&quot;: &quot;ial&quot;
+    },
+    {
+      &quot;id&quot;: 3117,
+      &quot;token&quot;: &quot; expected&quot;
+    },
+    {
+      &quot;id&quot;: 2228,
+      &quot;token&quot;: &quot;eb&quot;
+    },
+    {
+      &quot;id&quot;: 2302,
+      &quot;token&quot;: &quot; deg&quot;
+    },
+    {
+      &quot;id&quot;: 4124,
+      &quot;token&quot;: &quot; IS&quot;
+    },
+    {
+      &quot;id&quot;: 4238,
+      &quot;token&quot;: &quot;CC&quot;
+    }
+  ],
+  &quot;read_coordinates&quot;: [
+    90,
+    117,
+    123,
+    76,
+    16,
+    6,
+    67,
+    64,
+    127,
+    75,
+    27,
+    119,
+    5,
+    61,
+    65,
+    50,
+    121,
+    104,
+    116,
+    84,
+    77,
+    11,
+    32,
+    114,
+    106,
+    99,
+    63,
+    97,
+    12,
+    36,
+    72,
+    122
+  ],
+  &quot;write_coordinates&quot;: [
+    103,
+    83,
+    15,
+    61,
+    91,
+    97,
+    42,
+    28,
+    67,
+    99,
+    35,
+    84,
+    50,
+    9,
+    12,
+    8,
+    56,
+    111,
+    113,
+    62,
+    76,
+    3,
+    6,
+    0,
+    33,
+    49,
+    112,
+    68,
+    116,
+    125,
+    122,
+    121
+  ]
+}</pre></details>
+<h2 id="block104">Block 104</h2><p>Preselected frequent block</p><table><tr><th>Pass</th><th>Calls</th><th>Write RMS</th><th>Lexical erasure RMS</th><th>Workspace-read erasure RMS</th><th>Interaction RMS</th><th>Mean-vector power / total</th></tr>
+<tr><td>1</td><td>426</td><td>0.1770</td><td>0.1763</td><td>0.0122</td><td>0.0037</td><td>0.0123</td></tr>
+<tr><td>2</td><td>1471</td><td>0.0648</td><td>0.0588</td><td>0.0246</td><td>0.0026</td><td>0.0210</td></tr>
+<tr><td>3</td><td>1493</td><td>0.0655</td><td>0.0570</td><td>0.0301</td><td>0.0034</td><td>0.0214</td></tr>
+<tr><td>4</td><td>1511</td><td>0.0682</td><td>0.0571</td><td>0.0358</td><td>0.0042</td><td>0.0191</td></tr>
+</table><p>Frequent current-token contexts, by pass (raw frequency among calls, not enrichment):</p><pre>[
+  [
+    {
+      &quot;token_id&quot;: 546,
+      &quot;token&quot;: &quot; cl&quot;,
+      &quot;count&quot;: 15
+    },
+    {
+      &quot;token_id&quot;: 335,
+      &quot;token&quot;: &quot;ation&quot;,
+      &quot;count&quot;: 13
+    },
+    {
+      &quot;token_id&quot;: 17,
+      &quot;token&quot;: &quot;.&quot;,
+      &quot;count&quot;: 12
+    },
+    {
+      &quot;token_id&quot;: 423,
+      &quot;token&quot;: &quot; R&quot;,
+      &quot;count&quot;: 12
+    },
+    {
+      &quot;token_id&quot;: 286,
+      &quot;token&quot;: &quot; of&quot;,
+      &quot;count&quot;: 10
+    },
+    {
+      &quot;token_id&quot;: 1154,
+      &quot;token&quot;: &quot;to&quot;,
+      &quot;count&quot;: 9
+    },
+    {
+      &quot;token_id&quot;: 265,
+      &quot;token&quot;: &quot; the&quot;,
+      &quot;count&quot;: 8
+    },
+    {
+      &quot;token_id&quot;: 2121,
+      &quot;token&quot;: &quot; nothing&quot;,
+      &quot;count&quot;: 8
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 92,
+      &quot;token&quot;: &quot;y&quot;,
+      &quot;count&quot;: 34
+    },
+    {
+      &quot;token_id&quot;: 270,
+      &quot;token&quot;: &quot;at&quot;,
+      &quot;count&quot;: 26
+    },
+    {
+      &quot;token_id&quot;: 73,
+      &quot;token&quot;: &quot;f&quot;,
+      &quot;count&quot;: 25
+    },
+    {
+      &quot;token_id&quot;: 1464,
+      &quot;token&quot;: &quot;\n\n&quot;,
+      &quot;count&quot;: 25
+    },
+    {
+      &quot;token_id&quot;: 54,
+      &quot;token&quot;: &quot;S&quot;,
+      &quot;count&quot;: 22
+    },
+    {
+      &quot;token_id&quot;: 90,
+      &quot;token&quot;: &quot;w&quot;,
+      &quot;count&quot;: 22
+    },
+    {
+      &quot;token_id&quot;: 263,
+      &quot;token&quot;: &quot;in&quot;,
+      &quot;count&quot;: 22
+    },
+    {
+      &quot;token_id&quot;: 268,
+      &quot;token&quot;: &quot; s&quot;,
+      &quot;count&quot;: 22
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 92,
+      &quot;token&quot;: &quot;y&quot;,
+      &quot;count&quot;: 37
+    },
+    {
+      &quot;token_id&quot;: 270,
+      &quot;token&quot;: &quot;at&quot;,
+      &quot;count&quot;: 26
+    },
+    {
+      &quot;token_id&quot;: 73,
+      &quot;token&quot;: &quot;f&quot;,
+      &quot;count&quot;: 25
+    },
+    {
+      &quot;token_id&quot;: 1464,
+      &quot;token&quot;: &quot;\n\n&quot;,
+      &quot;count&quot;: 25
+    },
+    {
+      &quot;token_id&quot;: 349,
+      &quot;token&quot;: &quot; it&quot;,
+      &quot;count&quot;: 24
+    },
+    {
+      &quot;token_id&quot;: 54,
+      &quot;token&quot;: &quot;S&quot;,
+      &quot;count&quot;: 23
+    },
+    {
+      &quot;token_id&quot;: 90,
+      &quot;token&quot;: &quot;w&quot;,
+      &quot;count&quot;: 23
+    },
+    {
+      &quot;token_id&quot;: 263,
+      &quot;token&quot;: &quot;in&quot;,
+      &quot;count&quot;: 22
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 92,
+      &quot;token&quot;: &quot;y&quot;,
+      &quot;count&quot;: 38
+    },
+    {
+      &quot;token_id&quot;: 349,
+      &quot;token&quot;: &quot; it&quot;,
+      &quot;count&quot;: 28
+    },
+    {
+      &quot;token_id&quot;: 270,
+      &quot;token&quot;: &quot;at&quot;,
+      &quot;count&quot;: 26
+    },
+    {
+      &quot;token_id&quot;: 73,
+      &quot;token&quot;: &quot;f&quot;,
+      &quot;count&quot;: 25
+    },
+    {
+      &quot;token_id&quot;: 1464,
+      &quot;token&quot;: &quot;\n\n&quot;,
+      &quot;count&quot;: 25
+    },
+    {
+      &quot;token_id&quot;: 54,
+      &quot;token&quot;: &quot;S&quot;,
+      &quot;count&quot;: 23
+    },
+    {
+      &quot;token_id&quot;: 90,
+      &quot;token&quot;: &quot;w&quot;,
+      &quot;count&quot;: 23
+    },
+    {
+      &quot;token_id&quot;: 268,
+      &quot;token&quot;: &quot; s&quot;,
+      &quot;count&quot;: 23
+    }
+  ]
+]</pre>
+<p>Fixed-route removal by pass (ΔNLL): [0.004060680611166845, 0.00011470665567685504, 0.00010108833112099092, 0.00010795320911256567]</p>
+<h3>Largest correct-target effects where block was called locally</h3><p>Whole-window/all-pass fixed-route removal: downstream attention effects are included. Examples were selected for large effects; they do not establish a semantic category.</p>
+<pre> coming through as will England.
+Bring on 2015
+Posted 23:34 10th April 2012
+Borig, very clever, unf ⟶ &#x27;ortunately&#x27;
+ΔNLL +17.7650; web</pre>
+<pre> the emergence of feminist movements in the United States, the status of women in the United States was abnormal and unf ⟶ &#x27;air&#x27;
+ΔNLL +11.0580; edu</pre>
+<pre> supporting a lot more unique addresses. Internet Service Providers, telecoms carriers and large-scale Internet companies each have a respons ⟶ &#x27;ibility&#x27;
+ΔNLL +9.2947; web</pre>
+<pre> indeed! for I know gentlemen do not like morning visits,
+and Mr. Elton’s time is so engaged.”
+
+“U ⟶ &#x27;p&#x27;
+ΔNLL +8.8494; books</pre>
+<pre>-Rabbani li Musnad Ahmad as saying, “The khalifa alone has the authority and respons ⟶ &#x27;ibility&#x27;
+ΔNLL +8.6801; edu</pre>
+<details><summary>Exact lexical addresses and workspace ports</summary><pre>{
+  &quot;lexical_addresses&quot;: [
+    {
+      &quot;id&quot;: 3211,
+      &quot;token&quot;: &quot; professional&quot;
+    },
+    {
+      &quot;id&quot;: 2627,
+      &quot;token&quot;: &quot; paper&quot;
+    },
+    {
+      &quot;id&quot;: 56,
+      &quot;token&quot;: &quot;U&quot;
+    },
+    {
+      &quot;id&quot;: 2112,
+      &quot;token&quot;: &quot; tool&quot;
+    },
+    {
+      &quot;id&quot;: 4187,
+      &quot;token&quot;: &quot;itect&quot;
+    },
+    {
+      &quot;id&quot;: 3850,
+      &quot;token&quot;: &quot; kid&quot;
+    },
+    {
+      &quot;id&quot;: 247,
+      &quot;token&quot;: &quot;�&quot;
+    },
+    {
+      &quot;id&quot;: 2983,
+      &quot;token&quot;: &quot; except&quot;
+    },
+    {
+      &quot;id&quot;: 3047,
+      &quot;token&quot;: &quot; birth&quot;
+    },
+    {
+      &quot;id&quot;: 2804,
+      &quot;token&quot;: &quot;bor&quot;
+    },
+    {
+      &quot;id&quot;: 2538,
+      &quot;token&quot;: &quot; coll&quot;
+    },
+    {
+      &quot;id&quot;: 4126,
+      &quot;token&quot;: &quot; manner&quot;
+    },
+    {
+      &quot;id&quot;: 805,
+      &quot;token&quot;: &quot; includ&quot;
+    },
+    {
+      &quot;id&quot;: 857,
+      &quot;token&quot;: &quot; ke&quot;
+    },
+    {
+      &quot;id&quot;: 4293,
+      &quot;token&quot;: &quot; shot&quot;
+    },
+    {
+      &quot;id&quot;: 546,
+      &quot;token&quot;: &quot; cl&quot;
+    },
+    {
+      &quot;id&quot;: 1983,
+      &quot;token&quot;: &quot; learning&quot;
+    },
+    {
+      &quot;id&quot;: 4433,
+      &quot;token&quot;: &quot; fig&quot;
+    },
+    {
+      &quot;id&quot;: 4460,
+      &quot;token&quot;: &quot; ing&quot;
+    },
+    {
+      &quot;id&quot;: 883,
+      &quot;token&quot;: &quot;ever&quot;
+    },
+    {
+      &quot;id&quot;: 3130,
+      &quot;token&quot;: &quot; Bo&quot;
+    },
+    {
+      &quot;id&quot;: 998,
+      &quot;token&quot;: &quot; sign&quot;
+    },
+    {
+      &quot;id&quot;: 2361,
+      &quot;token&quot;: &quot; swe&quot;
+    },
+    {
+      &quot;id&quot;: 4463,
+      &quot;token&quot;: &quot;odies&quot;
+    },
+    {
+      &quot;id&quot;: 1045,
+      &quot;token&quot;: &quot; cre&quot;
+    },
+    {
+      &quot;id&quot;: 942,
+      &quot;token&quot;: &quot; sim&quot;
+    },
+    {
+      &quot;id&quot;: 4732,
+      &quot;token&quot;: &quot;works&quot;
+    },
+    {
+      &quot;id&quot;: 1423,
+      &quot;token&quot;: &quot; really&quot;
+    },
+    {
+      &quot;id&quot;: 3907,
+      &quot;token&quot;: &quot;omas&quot;
+    },
+    {
+      &quot;id&quot;: 4895,
+      &quot;token&quot;: &quot; Mass&quot;
+    },
+    {
+      &quot;id&quot;: 3823,
+      &quot;token&quot;: &quot; unf&quot;
+    },
+    {
+      &quot;id&quot;: 4769,
+      &quot;token&quot;: &quot; amaz&quot;
+    },
+    {
+      &quot;id&quot;: 4253,
+      &quot;token&quot;: &quot; excellent&quot;
+    },
+    {
+      &quot;id&quot;: 2226,
+      &quot;token&quot;: &quot; recogn&quot;
+    },
+    {
+      &quot;id&quot;: 52,
+      &quot;token&quot;: &quot;Q&quot;
+    },
+    {
+      &quot;id&quot;: 2517,
+      &quot;token&quot;: &quot; chem&quot;
+    },
+    {
+      &quot;id&quot;: 1602,
+      &quot;token&quot;: &quot;aps&quot;
+    },
+    {
+      &quot;id&quot;: 2480,
+      &quot;token&quot;: &quot; doc&quot;
+    },
+    {
+      &quot;id&quot;: 3513,
+      &quot;token&quot;: &quot; mental&quot;
+    },
+    {
+      &quot;id&quot;: 3800,
+      &quot;token&quot;: &quot;known&quot;
+    },
+    {
+      &quot;id&quot;: 3212,
+      &quot;token&quot;: &quot;inks&quot;
+    },
+    {
+      &quot;id&quot;: 2186,
+      &quot;token&quot;: &quot;chie&quot;
+    },
+    {
+      &quot;id&quot;: 2074,
+      &quot;token&quot;: &quot; respons&quot;
+    },
+    {
+      &quot;id&quot;: 4647,
+      &quot;token&quot;: &quot; Plan&quot;
+    },
+    {
+      &quot;id&quot;: 335,
+      &quot;token&quot;: &quot;ation&quot;
+    },
+    {
+      &quot;id&quot;: 246,
+      &quot;token&quot;: &quot;�&quot;
+    },
+    {
+      &quot;id&quot;: 4779,
+      &quot;token&quot;: &quot; solid&quot;
+    },
+    {
+      &quot;id&quot;: 1487,
+      &quot;token&quot;: &quot;els&quot;
+    },
+    {
+      &quot;id&quot;: 1407,
+      &quot;token&quot;: &quot;orth&quot;
+    },
+    {
+      &quot;id&quot;: 3316,
+      &quot;token&quot;: &quot; ready&quot;
+    },
+    {
+      &quot;id&quot;: 4986,
+      &quot;token&quot;: &quot; island&quot;
+    },
+    {
+      &quot;id&quot;: 4828,
+      &quot;token&quot;: &quot; replace&quot;
+    },
+    {
+      &quot;id&quot;: 3651,
+      &quot;token&quot;: &quot; responsible&quot;
+    },
+    {
+      &quot;id&quot;: 4634,
+      &quot;token&quot;: &quot; ded&quot;
+    },
+    {
+      &quot;id&quot;: 4670,
+      &quot;token&quot;: &quot; occurs&quot;
+    },
+    {
+      &quot;id&quot;: 1772,
+      &quot;token&quot;: &quot; 0&quot;
+    },
+    {
+      &quot;id&quot;: 4020,
+      &quot;token&quot;: &quot; user&quot;
+    },
+    {
+      &quot;id&quot;: 1154,
+      &quot;token&quot;: &quot;to&quot;
+    },
+    {
+      &quot;id&quot;: 2172,
+      &quot;token&quot;: &quot;hem&quot;
+    },
+    {
+      &quot;id&quot;: 1762,
+      &quot;token&quot;: &quot;ograph&quot;
+    },
+    {
+      &quot;id&quot;: 2121,
+      &quot;token&quot;: &quot; nothing&quot;
+    },
+    {
+      &quot;id&quot;: 4756,
+      &quot;token&quot;: &quot;enth&quot;
+    },
+    {
+      &quot;id&quot;: 4412,
+      &quot;token&quot;: &quot; Ben&quot;
+    },
+    {
+      &quot;id&quot;: 4191,
+      &quot;token&quot;: &quot;anging&quot;
+    }
+  ],
+  &quot;read_coordinates&quot;: [
+    126,
+    37,
+    107,
+    53,
+    119,
+    122,
+    87,
+    93,
+    111,
+    66,
+    6,
+    40,
+    112,
+    100,
+    110,
+    8,
+    18,
+    113,
+    99,
+    71,
+    55,
+    33,
+    61,
+    36,
+    103,
+    42,
+    29,
+    67,
+    56,
+    121,
+    38,
+    81
+  ],
+  &quot;write_coordinates&quot;: [
+    33,
+    9,
+    22,
+    122,
+    116,
+    12,
+    97,
+    117,
+    41,
+    40,
+    115,
+    51,
+    125,
+    84,
+    85,
+    2,
+    118,
+    100,
+    30,
+    56,
+    47,
+    104,
+    65,
+    108,
+    66,
+    38,
+    54,
+    26,
+    96,
+    27,
+    29,
+    28
+  ]
+}</pre></details>
+<h2 id="block114">Block 114</h2><p>Preselected frequent block</p><table><tr><th>Pass</th><th>Calls</th><th>Write RMS</th><th>Lexical erasure RMS</th><th>Workspace-read erasure RMS</th><th>Interaction RMS</th><th>Mean-vector power / total</th></tr>
+<tr><td>1</td><td>572</td><td>0.1985</td><td>0.1956</td><td>0.0118</td><td>0.0046</td><td>0.2275</td></tr>
+<tr><td>2</td><td>1294</td><td>0.0713</td><td>0.0697</td><td>0.0267</td><td>0.0060</td><td>0.0722</td></tr>
+<tr><td>3</td><td>1289</td><td>0.0676</td><td>0.0635</td><td>0.0314</td><td>0.0063</td><td>0.0610</td></tr>
+<tr><td>4</td><td>1324</td><td>0.0680</td><td>0.0614</td><td>0.0366</td><td>0.0069</td><td>0.0554</td></tr>
+</table><p>Frequent current-token contexts, by pass (raw frequency among calls, not enrichment):</p><pre>[
+  [
+    {
+      &quot;token_id&quot;: 315,
+      &quot;token&quot;: &quot; I&quot;,
+      &quot;count&quot;: 137
+    },
+    {
+      &quot;token_id&quot;: 610,
+      &quot;token&quot;: &quot; been&quot;,
+      &quot;count&quot;: 25
+    },
+    {
+      &quot;token_id&quot;: 352,
+      &quot;token&quot;: &quot;’&quot;,
+      &quot;count&quot;: 20
+    },
+    {
+      &quot;token_id&quot;: 632,
+      &quot;token&quot;: &quot; into&quot;,
+      &quot;count&quot;: 15
+    },
+    {
+      &quot;token_id&quot;: 290,
+      &quot;token&quot;: &quot; in&quot;,
+      &quot;count&quot;: 12
+    },
+    {
+      &quot;token_id&quot;: 75,
+      &quot;token&quot;: &quot;h&quot;,
+      &quot;count&quot;: 11
+    },
+    {
+      &quot;token_id&quot;: 346,
+      &quot;token&quot;: &quot;her&quot;,
+      &quot;count&quot;: 11
+    },
+    {
+      &quot;token_id&quot;: 1036,
+      &quot;token&quot;: &quot; while&quot;,
+      &quot;count&quot;: 11
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 290,
+      &quot;token&quot;: &quot; in&quot;,
+      &quot;count&quot;: 149
+    },
+    {
+      &quot;token_id&quot;: 317,
+      &quot;token&quot;: &quot; is&quot;,
+      &quot;count&quot;: 80
+    },
+    {
+      &quot;token_id&quot;: 315,
+      &quot;token&quot;: &quot; I&quot;,
+      &quot;count&quot;: 55
+    },
+    {
+      &quot;token_id&quot;: 202,
+      &quot;token&quot;: &quot;\n&quot;,
+      &quot;count&quot;: 54
+    },
+    {
+      &quot;token_id&quot;: 362,
+      &quot;token&quot;: &quot; are&quot;,
+      &quot;count&quot;: 36
+    },
+    {
+      &quot;token_id&quot;: 710,
+      &quot;token&quot;: &quot; He&quot;,
+      &quot;count&quot;: 34
+    },
+    {
+      &quot;token_id&quot;: 331,
+      &quot;token&quot;: &quot; for&quot;,
+      &quot;count&quot;: 28
+    },
+    {
+      &quot;token_id&quot;: 281,
+      &quot;token&quot;: &quot;ed&quot;,
+      &quot;count&quot;: 27
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 290,
+      &quot;token&quot;: &quot; in&quot;,
+      &quot;count&quot;: 153
+    },
+    {
+      &quot;token_id&quot;: 317,
+      &quot;token&quot;: &quot; is&quot;,
+      &quot;count&quot;: 78
+    },
+    {
+      &quot;token_id&quot;: 202,
+      &quot;token&quot;: &quot;\n&quot;,
+      &quot;count&quot;: 63
+    },
+    {
+      &quot;token_id&quot;: 315,
+      &quot;token&quot;: &quot; I&quot;,
+      &quot;count&quot;: 42
+    },
+    {
+      &quot;token_id&quot;: 362,
+      &quot;token&quot;: &quot; are&quot;,
+      &quot;count&quot;: 38
+    },
+    {
+      &quot;token_id&quot;: 710,
+      &quot;token&quot;: &quot; He&quot;,
+      &quot;count&quot;: 34
+    },
+    {
+      &quot;token_id&quot;: 331,
+      &quot;token&quot;: &quot; for&quot;,
+      &quot;count&quot;: 28
+    },
+    {
+      &quot;token_id&quot;: 281,
+      &quot;token&quot;: &quot;ed&quot;,
+      &quot;count&quot;: 26
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 290,
+      &quot;token&quot;: &quot; in&quot;,
+      &quot;count&quot;: 156
+    },
+    {
+      &quot;token_id&quot;: 202,
+      &quot;token&quot;: &quot;\n&quot;,
+      &quot;count&quot;: 95
+    },
+    {
+      &quot;token_id&quot;: 317,
+      &quot;token&quot;: &quot; is&quot;,
+      &quot;count&quot;: 85
+    },
+    {
+      &quot;token_id&quot;: 315,
+      &quot;token&quot;: &quot; I&quot;,
+      &quot;count&quot;: 40
+    },
+    {
+      &quot;token_id&quot;: 362,
+      &quot;token&quot;: &quot; are&quot;,
+      &quot;count&quot;: 40
+    },
+    {
+      &quot;token_id&quot;: 710,
+      &quot;token&quot;: &quot; He&quot;,
+      &quot;count&quot;: 34
+    },
+    {
+      &quot;token_id&quot;: 331,
+      &quot;token&quot;: &quot; for&quot;,
+      &quot;count&quot;: 28
+    },
+    {
+      &quot;token_id&quot;: 371,
+      &quot;token&quot;: &quot; was&quot;,
+      &quot;count&quot;: 28
+    }
+  ]
+]</pre>
+<p>Fixed-route removal by pass (ΔNLL): [0.0059141031923445565, -2.1927851184955207e-05, -0.00010324634307607994, -9.21578722227423e-05]</p>
+<h3>Largest correct-target effects where block was called locally</h3><p>Whole-window/all-pass fixed-route removal: downstream attention effects are included. Examples were selected for large effects; they do not establish a semantic category.</p>
+<pre> capable of meeting the principal Gem-man squadrons under the circumstances supposed above.
+Lastly, a Manning Comm ⟶ &#x27;ittee&#x27;
+ΔNLL +13.3624; web</pre>
+<pre> proprietary. Proprietary licenses come in a variety of flavours, and do not generally allow access to the source code or mod ⟶ &#x27;ific&#x27;
+ΔNLL +8.2689; edu</pre>
+<pre> budget increase of 6.6% which includes a 3% salary increase for office employees. Liability insurance will be 9% higher, and Sher ⟶ &#x27;iff&#x27;
+ΔNLL +8.2367; web</pre>
+<pre> out, there’s not one that stands above the other mostly because I’m fickle and my favorites change from day to day.
+20 ⟶ &#x27;12&#x27;
+ΔNLL +7.1832; web</pre>
+<pre>, and he performed ok. Look for the soon to be 40 year old kicker to try and catch on somewhere in 2013.
+20 ⟶ &#x27;13&#x27;
+ΔNLL +6.7954; web</pre>
+<details><summary>Exact lexical addresses and workspace ports</summary><pre>{
+  &quot;lexical_addresses&quot;: [
+    {
+      &quot;id&quot;: 1210,
+      &quot;token&quot;: &quot; product&quot;
+    },
+    {
+      &quot;id&quot;: 4772,
+      &quot;token&quot;: &quot; afford&quot;
+    },
+    {
+      &quot;id&quot;: 1949,
+      &quot;token&quot;: &quot;etimes&quot;
+    },
+    {
+      &quot;id&quot;: 1119,
+      &quot;token&quot;: &quot;ax&quot;
+    },
+    {
+      &quot;id&quot;: 4666,
+      &quot;token&quot;: &quot; greatest&quot;
+    },
+    {
+      &quot;id&quot;: 4844,
+      &quot;token&quot;: &quot; educational&quot;
+    },
+    {
+      &quot;id&quot;: 4321,
+      &quot;token&quot;: &quot; credit&quot;
+    },
+    {
+      &quot;id&quot;: 1733,
+      &quot;token&quot;: &quot; meas&quot;
+    },
+    {
+      &quot;id&quot;: 565,
+      &quot;token&quot;: &quot;ike&quot;
+    },
+    {
+      &quot;id&quot;: 3393,
+      &quot;token&quot;: &quot; whom&quot;
+    },
+    {
+      &quot;id&quot;: 288,
+      &quot;token&quot;: &quot; m&quot;
+    },
+    {
+      &quot;id&quot;: 1696,
+      &quot;token&quot;: &quot; Comm&quot;
+    },
+    {
+      &quot;id&quot;: 754,
+      &quot;token&quot;: &quot; col&quot;
+    },
+    {
+      &quot;id&quot;: 346,
+      &quot;token&quot;: &quot;her&quot;
+    },
+    {
+      &quot;id&quot;: 1974,
+      &quot;token&quot;: &quot; character&quot;
+    },
+    {
+      &quot;id&quot;: 2054,
+      &quot;token&quot;: &quot; usually&quot;
+    },
+    {
+      &quot;id&quot;: 592,
+      &quot;token&quot;: &quot;ree&quot;
+    },
+    {
+      &quot;id&quot;: 3706,
+      &quot;token&quot;: &quot; sudden&quot;
+    },
+    {
+      &quot;id&quot;: 2619,
+      &quot;token&quot;: &quot;ades&quot;
+    },
+    {
+      &quot;id&quot;: 3801,
+      &quot;token&quot;: &quot;iant&quot;
+    },
+    {
+      &quot;id&quot;: 3704,
+      &quot;token&quot;: &quot; stories&quot;
+    },
+    {
+      &quot;id&quot;: 2321,
+      &quot;token&quot;: &quot;iple&quot;
+    },
+    {
+      &quot;id&quot;: 2486,
+      &quot;token&quot;: &quot; national&quot;
+    },
+    {
+      &quot;id&quot;: 1036,
+      &quot;token&quot;: &quot; while&quot;
+    },
+    {
+      &quot;id&quot;: 3128,
+      &quot;token&quot;: &quot;lin&quot;
+    },
+    {
+      &quot;id&quot;: 2694,
+      &quot;token&quot;: &quot;anks&quot;
+    },
+    {
+      &quot;id&quot;: 2077,
+      &quot;token&quot;: &quot; National&quot;
+    },
+    {
+      &quot;id&quot;: 802,
+      &quot;token&quot;: &quot;ys&quot;
+    },
+    {
+      &quot;id&quot;: 1905,
+      &quot;token&quot;: &quot; white&quot;
+    },
+    {
+      &quot;id&quot;: 256,
+      &quot;token&quot;: &quot;�&quot;
+    },
+    {
+      &quot;id&quot;: 1238,
+      &quot;token&quot;: &quot;erest&quot;
+    },
+    {
+      &quot;id&quot;: 3914,
+      &quot;token&quot;: &quot; toward&quot;
+    },
+    {
+      &quot;id&quot;: 610,
+      &quot;token&quot;: &quot; been&quot;
+    },
+    {
+      &quot;id&quot;: 2402,
+      &quot;token&quot;: &quot; simple&quot;
+    },
+    {
+      &quot;id&quot;: 315,
+      &quot;token&quot;: &quot; I&quot;
+    },
+    {
+      &quot;id&quot;: 229,
+      &quot;token&quot;: &quot;�&quot;
+    },
+    {
+      &quot;id&quot;: 4597,
+      &quot;token&quot;: &quot; construct&quot;
+    },
+    {
+      &quot;id&quot;: 215,
+      &quot;token&quot;: &quot;\u0017&quot;
+    },
+    {
+      &quot;id&quot;: 3667,
+      &quot;token&quot;: &quot; Feb&quot;
+    },
+    {
+      &quot;id&quot;: 1775,
+      &quot;token&quot;: &quot;oid&quot;
+    },
+    {
+      &quot;id&quot;: 2811,
+      &quot;token&quot;: &quot; leaders&quot;
+    },
+    {
+      &quot;id&quot;: 2169,
+      &quot;token&quot;: &quot; opportun&quot;
+    },
+    {
+      &quot;id&quot;: 4017,
+      &quot;token&quot;: &quot; Trans&quot;
+    },
+    {
+      &quot;id&quot;: 632,
+      &quot;token&quot;: &quot; into&quot;
+    },
+    {
+      &quot;id&quot;: 3533,
+      &quot;token&quot;: &quot; tele&quot;
+    },
+    {
+      &quot;id&quot;: 1846,
+      &quot;token&quot;: &quot; however&quot;
+    },
+    {
+      &quot;id&quot;: 1148,
+      &quot;token&quot;: &quot;20&quot;
+    },
+    {
+      &quot;id&quot;: 3238,
+      &quot;token&quot;: &quot;iar&quot;
+    },
+    {
+      &quot;id&quot;: 3435,
+      &quot;token&quot;: &quot; reve&quot;
+    },
+    {
+      &quot;id&quot;: 4208,
+      &quot;token&quot;: &quot; scale&quot;
+    },
+    {
+      &quot;id&quot;: 120,
+      &quot;token&quot;: &quot;�&quot;
+    },
+    {
+      &quot;id&quot;: 3612,
+      &quot;token&quot;: &quot; trees&quot;
+    },
+    {
+      &quot;id&quot;: 2947,
+      &quot;token&quot;: &quot; Ag&quot;
+    },
+    {
+      &quot;id&quot;: 1658,
+      &quot;token&quot;: &quot; ident&quot;
+    },
+    {
+      &quot;id&quot;: 2330,
+      &quot;token&quot;: &quot; ens&quot;
+    },
+    {
+      &quot;id&quot;: 4252,
+      &quot;token&quot;: &quot;ancing&quot;
+    },
+    {
+      &quot;id&quot;: 4689,
+      &quot;token&quot;: &quot; Service&quot;
+    },
+    {
+      &quot;id&quot;: 969,
+      &quot;token&quot;: &quot; import&quot;
+    },
+    {
+      &quot;id&quot;: 4242,
+      &quot;token&quot;: &quot; Net&quot;
+    },
+    {
+      &quot;id&quot;: 4266,
+      &quot;token&quot;: &quot;aker&quot;
+    },
+    {
+      &quot;id&quot;: 2288,
+      &quot;token&quot;: &quot; news&quot;
+    },
+    {
+      &quot;id&quot;: 4312,
+      &quot;token&quot;: &quot;othes&quot;
+    },
+    {
+      &quot;id&quot;: 959,
+      &quot;token&quot;: &quot; mod&quot;
+    },
+    {
+      &quot;id&quot;: 3058,
+      &quot;token&quot;: &quot; fear&quot;
+    }
+  ],
+  &quot;read_coordinates&quot;: [
+    2,
+    32,
+    91,
+    69,
+    105,
+    45,
+    16,
+    80,
+    65,
+    64,
+    93,
+    82,
+    87,
+    34,
+    61,
+    101,
+    71,
+    43,
+    1,
+    86,
+    99,
+    54,
+    21,
+    5,
+    70,
+    95,
+    30,
+    33,
+    51,
+    27,
+    26,
+    39
+  ],
+  &quot;write_coordinates&quot;: [
+    53,
+    98,
+    75,
+    14,
+    82,
+    54,
+    22,
+    63,
+    59,
+    73,
+    106,
+    88,
+    102,
+    69,
+    24,
+    74,
+    66,
+    20,
+    7,
+    44,
+    79,
+    125,
+    50,
+    97,
+    81,
+    126,
+    90,
+    38,
+    117,
+    67,
+    95,
+    1
+  ]
+}</pre></details>
+<h2 id="block55">Block 55</h2><p>Preselected frequent block</p><table><tr><th>Pass</th><th>Calls</th><th>Write RMS</th><th>Lexical erasure RMS</th><th>Workspace-read erasure RMS</th><th>Interaction RMS</th><th>Mean-vector power / total</th></tr>
+<tr><td>1</td><td>491</td><td>0.2035</td><td>0.2015</td><td>0.0116</td><td>0.0054</td><td>0.0506</td></tr>
+<tr><td>2</td><td>1090</td><td>0.1045</td><td>0.1014</td><td>0.0241</td><td>0.0059</td><td>0.0302</td></tr>
+<tr><td>3</td><td>1131</td><td>0.1051</td><td>0.1011</td><td>0.0299</td><td>0.0082</td><td>0.0262</td></tr>
+<tr><td>4</td><td>1286</td><td>0.1020</td><td>0.0960</td><td>0.0361</td><td>0.0102</td><td>0.0247</td></tr>
+</table><p>Frequent current-token contexts, by pass (raw frequency among calls, not enrichment):</p><pre>[
+  [
+    {
+      &quot;token_id&quot;: 284,
+      &quot;token&quot;: &quot;ing&quot;,
+      &quot;count&quot;: 52
+    },
+    {
+      &quot;token_id&quot;: 280,
+      &quot;token&quot;: &quot; f&quot;,
+      &quot;count&quot;: 34
+    },
+    {
+      &quot;token_id&quot;: 4,
+      &quot;token&quot;: &quot;!&quot;,
+      &quot;count&quot;: 29
+    },
+    {
+      &quot;token_id&quot;: 679,
+      &quot;token&quot;: &quot; how&quot;,
+      &quot;count&quot;: 18
+    },
+    {
+      &quot;token_id&quot;: 286,
+      &quot;token&quot;: &quot; of&quot;,
+      &quot;count&quot;: 14
+    },
+    {
+      &quot;token_id&quot;: 202,
+      &quot;token&quot;: &quot;\n&quot;,
+      &quot;count&quot;: 13
+    },
+    {
+      &quot;token_id&quot;: 452,
+      &quot;token&quot;: &quot;all&quot;,
+      &quot;count&quot;: 13
+    },
+    {
+      &quot;token_id&quot;: 819,
+      &quot;token&quot;: &quot; see&quot;,
+      &quot;count&quot;: 13
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 284,
+      &quot;token&quot;: &quot;ing&quot;,
+      &quot;count&quot;: 125
+    },
+    {
+      &quot;token_id&quot;: 202,
+      &quot;token&quot;: &quot;\n&quot;,
+      &quot;count&quot;: 63
+    },
+    {
+      &quot;token_id&quot;: 286,
+      &quot;token&quot;: &quot; of&quot;,
+      &quot;count&quot;: 57
+    },
+    {
+      &quot;token_id&quot;: 86,
+      &quot;token&quot;: &quot;s&quot;,
+      &quot;count&quot;: 37
+    },
+    {
+      &quot;token_id&quot;: 280,
+      &quot;token&quot;: &quot; f&quot;,
+      &quot;count&quot;: 34
+    },
+    {
+      &quot;token_id&quot;: 672,
+      &quot;token&quot;: &quot;.”&quot;,
+      &quot;count&quot;: 34
+    },
+    {
+      &quot;token_id&quot;: 287,
+      &quot;token&quot;: &quot;al&quot;,
+      &quot;count&quot;: 29
+    },
+    {
+      &quot;token_id&quot;: 4,
+      &quot;token&quot;: &quot;!&quot;,
+      &quot;count&quot;: 21
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 284,
+      &quot;token&quot;: &quot;ing&quot;,
+      &quot;count&quot;: 127
+    },
+    {
+      &quot;token_id&quot;: 286,
+      &quot;token&quot;: &quot; of&quot;,
+      &quot;count&quot;: 71
+    },
+    {
+      &quot;token_id&quot;: 202,
+      &quot;token&quot;: &quot;\n&quot;,
+      &quot;count&quot;: 57
+    },
+    {
+      &quot;token_id&quot;: 86,
+      &quot;token&quot;: &quot;s&quot;,
+      &quot;count&quot;: 41
+    },
+    {
+      &quot;token_id&quot;: 280,
+      &quot;token&quot;: &quot; f&quot;,
+      &quot;count&quot;: 34
+    },
+    {
+      &quot;token_id&quot;: 672,
+      &quot;token&quot;: &quot;.”&quot;,
+      &quot;count&quot;: 34
+    },
+    {
+      &quot;token_id&quot;: 287,
+      &quot;token&quot;: &quot;al&quot;,
+      &quot;count&quot;: 32
+    },
+    {
+      &quot;token_id&quot;: 4,
+      &quot;token&quot;: &quot;!&quot;,
+      &quot;count&quot;: 22
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 202,
+      &quot;token&quot;: &quot;\n&quot;,
+      &quot;count&quot;: 152
+    },
+    {
+      &quot;token_id&quot;: 284,
+      &quot;token&quot;: &quot;ing&quot;,
+      &quot;count&quot;: 129
+    },
+    {
+      &quot;token_id&quot;: 286,
+      &quot;token&quot;: &quot; of&quot;,
+      &quot;count&quot;: 83
+    },
+    {
+      &quot;token_id&quot;: 86,
+      &quot;token&quot;: &quot;s&quot;,
+      &quot;count&quot;: 45
+    },
+    {
+      &quot;token_id&quot;: 672,
+      &quot;token&quot;: &quot;.”&quot;,
+      &quot;count&quot;: 36
+    },
+    {
+      &quot;token_id&quot;: 287,
+      &quot;token&quot;: &quot;al&quot;,
+      &quot;count&quot;: 34
+    },
+    {
+      &quot;token_id&quot;: 280,
+      &quot;token&quot;: &quot; f&quot;,
+      &quot;count&quot;: 33
+    },
+    {
+      &quot;token_id&quot;: 4,
+      &quot;token&quot;: &quot;!&quot;,
+      &quot;count&quot;: 24
+    }
+  ]
+]</pre>
+<p>Fixed-route removal by pass (ΔNLL): [0.0037908085491608293, -0.0001186935957946389, -0.0001964343736290175, -0.00019243537569764159]</p>
+<h3>Largest correct-target effects where block was called locally</h3><p>Whole-window/all-pass fixed-route removal: downstream attention effects are included. Examples were selected for large effects; they do not establish a semantic category.</p>
+<pre>hes, looked warily
+out, found the coast clear, and were soon lunching and smoking in the
+skiff. As the sun di ⟶ &#x27;pped&#x27;
+ΔNLL +12.2234; books</pre>
+<pre> with the German officers, whose constant visits to our workshop made us interrupt our work quite frequently. They did not go there only to f ⟶ &#x27;et&#x27;
+ΔNLL +11.0418; edu</pre>
+<pre>emove the clothes you do not wear usually and toss them in to the washer.
+Baby diaper region – maintain baby di ⟶ &#x27;apers&#x27;
+ΔNLL +11.0395; web</pre>
+<pre> were distributed by the oba to vassal rulers, including non-Bini kings absorbed into the kingdom, to promote f ⟶ &#x27;idel&#x27;
+ΔNLL +10.1263; edu</pre>
+<pre>ed as if in joy over the
+success of one effort it had been privile ⟶ &#x27;ged&#x27;
+ΔNLL +9.9322; books</pre>
+<details><summary>Exact lexical addresses and workspace ports</summary><pre>{
+  &quot;lexical_addresses&quot;: [
+    {
+      &quot;id&quot;: 3646,
+      &quot;token&quot;: &quot; Inst&quot;
+    },
+    {
+      &quot;id&quot;: 4793,
+      &quot;token&quot;: &quot; Human&quot;
+    },
+    {
+      &quot;id&quot;: 4119,
+      &quot;token&quot;: &quot; pages&quot;
+    },
+    {
+      &quot;id&quot;: 811,
+      &quot;token&quot;: &quot; tra&quot;
+    },
+    {
+      &quot;id&quot;: 4992,
+      &quot;token&quot;: &quot; UN&quot;
+    },
+    {
+      &quot;id&quot;: 1570,
+      &quot;token&quot;: &quot; try&quot;
+    },
+    {
+      &quot;id&quot;: 4815,
+      &quot;token&quot;: &quot;gment&quot;
+    },
+    {
+      &quot;id&quot;: 3114,
+      &quot;token&quot;: &quot; pretty&quot;
+    },
+    {
+      &quot;id&quot;: 3912,
+      &quot;token&quot;: &quot; rise&quot;
+    },
+    {
+      &quot;id&quot;: 4319,
+      &quot;token&quot;: &quot; models&quot;
+    },
+    {
+      &quot;id&quot;: 2100,
+      &quot;token&quot;: &quot; ri&quot;
+    },
+    {
+      &quot;id&quot;: 1733,
+      &quot;token&quot;: &quot; meas&quot;
+    },
+    {
+      &quot;id&quot;: 1839,
+      &quot;token&quot;: &quot;cing&quot;
+    },
+    {
+      &quot;id&quot;: 1612,
+      &quot;token&quot;: &quot; along&quot;
+    },
+    {
+      &quot;id&quot;: 2672,
+      &quot;token&quot;: &quot; adult&quot;
+    },
+    {
+      &quot;id&quot;: 452,
+      &quot;token&quot;: &quot;all&quot;
+    },
+    {
+      &quot;id&quot;: 3555,
+      &quot;token&quot;: &quot; interesting&quot;
+    },
+    {
+      &quot;id&quot;: 3181,
+      &quot;token&quot;: &quot; Cons&quot;
+    },
+    {
+      &quot;id&quot;: 3371,
+      &quot;token&quot;: &quot;ees&quot;
+    },
+    {
+      &quot;id&quot;: 129,
+      &quot;token&quot;: &quot;�&quot;
+    },
+    {
+      &quot;id&quot;: 2877,
+      &quot;token&quot;: &quot; seemed&quot;
+    },
+    {
+      &quot;id&quot;: 3392,
+      &quot;token&quot;: &quot;aling&quot;
+    },
+    {
+      &quot;id&quot;: 4663,
+      &quot;token&quot;: &quot; Lu&quot;
+    },
+    {
+      &quot;id&quot;: 2360,
+      &quot;token&quot;: &quot; share&quot;
+    },
+    {
+      &quot;id&quot;: 2739,
+      &quot;token&quot;: &quot;atives&quot;
+    },
+    {
+      &quot;id&quot;: 280,
+      &quot;token&quot;: &quot; f&quot;
+    },
+    {
+      &quot;id&quot;: 356,
+      &quot;token&quot;: &quot;ra&quot;
+    },
+    {
+      &quot;id&quot;: 3490,
+      &quot;token&quot;: &quot; box&quot;
+    },
+    {
+      &quot;id&quot;: 3781,
+      &quot;token&quot;: &quot;asion&quot;
+    },
+    {
+      &quot;id&quot;: 819,
+      &quot;token&quot;: &quot; see&quot;
+    },
+    {
+      &quot;id&quot;: 4330,
+      &quot;token&quot;: &quot; objects&quot;
+    },
+    {
+      &quot;id&quot;: 3836,
+      &quot;token&quot;: &quot; powerful&quot;
+    },
+    {
+      &quot;id&quot;: 2839,
+      &quot;token&quot;: &quot; prote&quot;
+    },
+    {
+      &quot;id&quot;: 4920,
+      &quot;token&quot;: &quot; opening&quot;
+    },
+    {
+      &quot;id&quot;: 4434,
+      &quot;token&quot;: &quot;ctors&quot;
+    },
+    {
+      &quot;id&quot;: 2970,
+      &quot;token&quot;: &quot; running&quot;
+    },
+    {
+      &quot;id&quot;: 3299,
+      &quot;token&quot;: &quot;oring&quot;
+    },
+    {
+      &quot;id&quot;: 4277,
+      &quot;token&quot;: &quot; Once&quot;
+    },
+    {
+      &quot;id&quot;: 4705,
+      &quot;token&quot;: &quot; Jewish&quot;
+    },
+    {
+      &quot;id&quot;: 4,
+      &quot;token&quot;: &quot;!&quot;
+    },
+    {
+      &quot;id&quot;: 4600,
+      &quot;token&quot;: &quot;\&quot;,&quot;
+    },
+    {
+      &quot;id&quot;: 3868,
+      &quot;token&quot;: &quot; blog&quot;
+    },
+    {
+      &quot;id&quot;: 1393,
+      &quot;token&quot;: &quot;inal&quot;
+    },
+    {
+      &quot;id&quot;: 1692,
+      &quot;token&quot;: &quot; anim&quot;
+    },
+    {
+      &quot;id&quot;: 679,
+      &quot;token&quot;: &quot; how&quot;
+    },
+    {
+      &quot;id&quot;: 1851,
+      &quot;token&quot;: &quot; signific&quot;
+    },
+    {
+      &quot;id&quot;: 4874,
+      &quot;token&quot;: &quot; discussion&quot;
+    },
+    {
+      &quot;id&quot;: 4666,
+      &quot;token&quot;: &quot; greatest&quot;
+    },
+    {
+      &quot;id&quot;: 1297,
+      &quot;token&quot;: &quot; di&quot;
+    },
+    {
+      &quot;id&quot;: 214,
+      &quot;token&quot;: &quot;\u0016&quot;
+    },
+    {
+      &quot;id&quot;: 3239,
+      &quot;token&quot;: &quot; middle&quot;
+    },
+    {
+      &quot;id&quot;: 2246,
+      &quot;token&quot;: &quot;aged&quot;
+    },
+    {
+      &quot;id&quot;: 1070,
+      &quot;token&quot;: &quot;vern&quot;
+    },
+    {
+      &quot;id&quot;: 2168,
+      &quot;token&quot;: &quot; priv&quot;
+    },
+    {
+      &quot;id&quot;: 3269,
+      &quot;token&quot;: &quot; everyone&quot;
+    },
+    {
+      &quot;id&quot;: 1184,
+      &quot;token&quot;: &quot;ways&quot;
+    },
+    {
+      &quot;id&quot;: 2197,
+      &quot;token&quot;: &quot;rict&quot;
+    },
+    {
+      &quot;id&quot;: 702,
+      &quot;token&quot;: &quot; bl&quot;
+    },
+    {
+      &quot;id&quot;: 4875,
+      &quot;token&quot;: &quot;point&quot;
+    },
+    {
+      &quot;id&quot;: 1635,
+      &quot;token&quot;: &quot;oad&quot;
+    },
+    {
+      &quot;id&quot;: 1578,
+      &quot;token&quot;: &quot; particular&quot;
+    },
+    {
+      &quot;id&quot;: 2599,
+      &quot;token&quot;: &quot; Su&quot;
+    },
+    {
+      &quot;id&quot;: 3051,
+      &quot;token&quot;: &quot; variety&quot;
+    },
+    {
+      &quot;id&quot;: 4442,
+      &quot;token&quot;: &quot; youth&quot;
+    }
+  ],
+  &quot;read_coordinates&quot;: [
+    78,
+    35,
+    45,
+    42,
+    79,
+    125,
+    2,
+    27,
+    95,
+    115,
+    21,
+    111,
+    110,
+    24,
+    0,
+    48,
+    39,
+    57,
+    58,
+    77,
+    25,
+    104,
+    20,
+    56,
+    17,
+    53,
+    16,
+    98,
+    31,
+    40,
+    81,
+    114
+  ],
+  &quot;write_coordinates&quot;: [
+    48,
+    62,
+    11,
+    36,
+    71,
+    21,
+    28,
+    22,
+    42,
+    108,
+    102,
+    109,
+    120,
+    23,
+    0,
+    65,
+    82,
+    5,
+    44,
+    69,
+    35,
+    75,
+    49,
+    86,
+    6,
+    47,
+    76,
+    45,
+    1,
+    9,
+    125,
+    127
+  ]
+}</pre></details>
+<h2 id="block186">Block 186</h2><p>Usage-quantile control</p><table><tr><th>Pass</th><th>Calls</th><th>Write RMS</th><th>Lexical erasure RMS</th><th>Workspace-read erasure RMS</th><th>Interaction RMS</th><th>Mean-vector power / total</th></tr>
+<tr><td>1</td><td>341</td><td>0.1853</td><td>0.1848</td><td>0.0126</td><td>0.0042</td><td>0.0185</td></tr>
+<tr><td>2</td><td>443</td><td>0.0554</td><td>0.0477</td><td>0.0285</td><td>0.0025</td><td>0.0600</td></tr>
+<tr><td>3</td><td>456</td><td>0.0580</td><td>0.0469</td><td>0.0353</td><td>0.0034</td><td>0.0604</td></tr>
+<tr><td>4</td><td>463</td><td>0.0609</td><td>0.0449</td><td>0.0426</td><td>0.0044</td><td>0.0609</td></tr>
+</table><p>Frequent current-token contexts, by pass (raw frequency among calls, not enrichment):</p><pre>[
+  [
+    {
+      &quot;token_id&quot;: 15,
+      &quot;token&quot;: &quot;,&quot;,
+      &quot;count&quot;: 17
+    },
+    {
+      &quot;token_id&quot;: 17,
+      &quot;token&quot;: &quot;.&quot;,
+      &quot;count&quot;: 14
+    },
+    {
+      &quot;token_id&quot;: 1747,
+      &quot;token&quot;: &quot; done&quot;,
+      &quot;count&quot;: 13
+    },
+    {
+      &quot;token_id&quot;: 359,
+      &quot;token&quot;: &quot;if&quot;,
+      &quot;count&quot;: 12
+    },
+    {
+      &quot;token_id&quot;: 86,
+      &quot;token&quot;: &quot;s&quot;,
+      &quot;count&quot;: 10
+    },
+    {
+      &quot;token_id&quot;: 1476,
+      &quot;token&quot;: &quot;ium&quot;,
+      &quot;count&quot;: 9
+    },
+    {
+      &quot;token_id&quot;: 75,
+      &quot;token&quot;: &quot;h&quot;,
+      &quot;count&quot;: 8
+    },
+    {
+      &quot;token_id&quot;: 265,
+      &quot;token&quot;: &quot; the&quot;,
+      &quot;count&quot;: 8
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 265,
+      &quot;token&quot;: &quot; the&quot;,
+      &quot;count&quot;: 146
+    },
+    {
+      &quot;token_id&quot;: 355,
+      &quot;token&quot;: &quot; M&quot;,
+      &quot;count&quot;: 42
+    },
+    {
+      &quot;token_id&quot;: 282,
+      &quot;token&quot;: &quot; p&quot;,
+      &quot;count&quot;: 30
+    },
+    {
+      &quot;token_id&quot;: 493,
+      &quot;token&quot;: &quot; but&quot;,
+      &quot;count&quot;: 28
+    },
+    {
+      &quot;token_id&quot;: 17,
+      &quot;token&quot;: &quot;.&quot;,
+      &quot;count&quot;: 14
+    },
+    {
+      &quot;token_id&quot;: 470,
+      &quot;token&quot;: &quot; your&quot;,
+      &quot;count&quot;: 14
+    },
+    {
+      &quot;token_id&quot;: 332,
+      &quot;token&quot;: &quot; that&quot;,
+      &quot;count&quot;: 12
+    },
+    {
+      &quot;token_id&quot;: 293,
+      &quot;token&quot;: &quot; d&quot;,
+      &quot;count&quot;: 9
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 265,
+      &quot;token&quot;: &quot; the&quot;,
+      &quot;count&quot;: 150
+    },
+    {
+      &quot;token_id&quot;: 355,
+      &quot;token&quot;: &quot; M&quot;,
+      &quot;count&quot;: 43
+    },
+    {
+      &quot;token_id&quot;: 282,
+      &quot;token&quot;: &quot; p&quot;,
+      &quot;count&quot;: 30
+    },
+    {
+      &quot;token_id&quot;: 493,
+      &quot;token&quot;: &quot; but&quot;,
+      &quot;count&quot;: 28
+    },
+    {
+      &quot;token_id&quot;: 17,
+      &quot;token&quot;: &quot;.&quot;,
+      &quot;count&quot;: 14
+    },
+    {
+      &quot;token_id&quot;: 470,
+      &quot;token&quot;: &quot; your&quot;,
+      &quot;count&quot;: 13
+    },
+    {
+      &quot;token_id&quot;: 293,
+      &quot;token&quot;: &quot; d&quot;,
+      &quot;count&quot;: 12
+    },
+    {
+      &quot;token_id&quot;: 332,
+      &quot;token&quot;: &quot; that&quot;,
+      &quot;count&quot;: 12
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 265,
+      &quot;token&quot;: &quot; the&quot;,
+      &quot;count&quot;: 163
+    },
+    {
+      &quot;token_id&quot;: 355,
+      &quot;token&quot;: &quot; M&quot;,
+      &quot;count&quot;: 42
+    },
+    {
+      &quot;token_id&quot;: 282,
+      &quot;token&quot;: &quot; p&quot;,
+      &quot;count&quot;: 30
+    },
+    {
+      &quot;token_id&quot;: 493,
+      &quot;token&quot;: &quot; but&quot;,
+      &quot;count&quot;: 28
+    },
+    {
+      &quot;token_id&quot;: 17,
+      &quot;token&quot;: &quot;.&quot;,
+      &quot;count&quot;: 15
+    },
+    {
+      &quot;token_id&quot;: 293,
+      &quot;token&quot;: &quot; d&quot;,
+      &quot;count&quot;: 13
+    },
+    {
+      &quot;token_id&quot;: 470,
+      &quot;token&quot;: &quot; your&quot;,
+      &quot;count&quot;: 13
+    },
+    {
+      &quot;token_id&quot;: 332,
+      &quot;token&quot;: &quot; that&quot;,
+      &quot;count&quot;: 12
+    }
+  ]
+]</pre>
+<p>Fixed-route removal by pass (ΔNLL): [0.005977619119772727, 5.192450161075613e-05, 5.830482159581153e-05, 5.947340271745816e-05]</p>
+<h3>Largest correct-target effects where block was called locally</h3><p>Whole-window/all-pass fixed-route removal: downstream attention effects are included. Examples were selected for large effects; they do not establish a semantic category.</p>
+<pre> Office of the Comptroller of the Currency.
+Several arguments have been put forward for justifying why central banks are rece ⟶ &#x27;iving&#x27;
+ΔNLL +15.3281; web</pre>
+<pre>, Mohei (Kazuo Hasegawa), in an era when the punishment for adultery was crucif ⟶ &#x27;ix&#x27;
+ΔNLL +8.0338; web</pre>
+<pre> has robbed us of that serene
+confidence in the future which is the most fruitful source of
+decadence, the gif ⟶ &#x27;ts&#x27;
+ΔNLL +8.0190; books</pre>
+<pre> having been replaced decades ago by the bipolar transistor and, more recently, by the field-eff ⟶ &#x27;ect&#x27;
+ΔNLL +7.8391; edu</pre>
+<pre>/Ped playing the anim sDict, – Anim dictionary sAnim – Anim name speedCoef) – New speed coeff ⟶ &#x27;icient&#x27;
+ΔNLL +7.4140; web</pre>
+<details><summary>Exact lexical addresses and workspace ports</summary><pre>{
+  &quot;lexical_addresses&quot;: [
+    {
+      &quot;id&quot;: 3641,
+      &quot;token&quot;: &quot;add&quot;
+    },
+    {
+      &quot;id&quot;: 3267,
+      &quot;token&quot;: &quot; voice&quot;
+    },
+    {
+      &quot;id&quot;: 1791,
+      &quot;token&quot;: &quot;par&quot;
+    },
+    {
+      &quot;id&quot;: 592,
+      &quot;token&quot;: &quot;ree&quot;
+    },
+    {
+      &quot;id&quot;: 4871,
+      &quot;token&quot;: &quot; contrast&quot;
+    },
+    {
+      &quot;id&quot;: 901,
+      &quot;token&quot;: &quot;ited&quot;
+    },
+    {
+      &quot;id&quot;: 269,
+      &quot;token&quot;: &quot;on&quot;
+    },
+    {
+      &quot;id&quot;: 4777,
+      &quot;token&quot;: &quot;hors&quot;
+    },
+    {
+      &quot;id&quot;: 3701,
+      &quot;token&quot;: &quot;eff&quot;
+    },
+    {
+      &quot;id&quot;: 3730,
+      &quot;token&quot;: &quot; constit&quot;
+    },
+    {
+      &quot;id&quot;: 3687,
+      &quot;token&quot;: &quot; changed&quot;
+    },
+    {
+      &quot;id&quot;: 4639,
+      &quot;token&quot;: &quot; remark&quot;
+    },
+    {
+      &quot;id&quot;: 2611,
+      &quot;token&quot;: &quot; Do&quot;
+    },
+    {
+      &quot;id&quot;: 4507,
+      &quot;token&quot;: &quot; install&quot;
+    },
+    {
+      &quot;id&quot;: 4684,
+      &quot;token&quot;: &quot; behavi&quot;
+    },
+    {
+      &quot;id&quot;: 1557,
+      &quot;token&quot;: &quot; rece&quot;
+    },
+    {
+      &quot;id&quot;: 3746,
+      &quot;token&quot;: &quot; CO&quot;
+    },
+    {
+      &quot;id&quot;: 1354,
+      &quot;token&quot;: &quot;here&quot;
+    },
+    {
+      &quot;id&quot;: 2221,
+      &quot;token&quot;: &quot; Cal&quot;
+    },
+    {
+      &quot;id&quot;: 4464,
+      &quot;token&quot;: &quot; La&quot;
+    },
+    {
+      &quot;id&quot;: 1747,
+      &quot;token&quot;: &quot; done&quot;
+    },
+    {
+      &quot;id&quot;: 4427,
+      &quot;token&quot;: &quot; practices&quot;
+    },
+    {
+      &quot;id&quot;: 2501,
+      &quot;token&quot;: &quot; nature&quot;
+    },
+    {
+      &quot;id&quot;: 2279,
+      &quot;token&quot;: &quot; By&quot;
+    },
+    {
+      &quot;id&quot;: 4779,
+      &quot;token&quot;: &quot; solid&quot;
+    },
+    {
+      &quot;id&quot;: 2950,
+      &quot;token&quot;: &quot; lat&quot;
+    },
+    {
+      &quot;id&quot;: 182,
+      &quot;token&quot;: &quot;�&quot;
+    },
+    {
+      &quot;id&quot;: 4202,
+      &quot;token&quot;: &quot; circum&quot;
+    },
+    {
+      &quot;id&quot;: 1037,
+      &quot;token&quot;: &quot;ices&quot;
+    },
+    {
+      &quot;id&quot;: 616,
+      &quot;token&quot;: &quot; 19&quot;
+    },
+    {
+      &quot;id&quot;: 4926,
+      &quot;token&quot;: &quot;ompl&quot;
+    },
+    {
+      &quot;id&quot;: 3514,
+      &quot;token&quot;: &quot; eval&quot;
+    },
+    {
+      &quot;id&quot;: 114,
+      &quot;token&quot;: &quot;�&quot;
+    },
+    {
+      &quot;id&quot;: 3918,
+      &quot;token&quot;: &quot; Science&quot;
+    },
+    {
+      &quot;id&quot;: 2905,
+      &quot;token&quot;: &quot; wall&quot;
+    },
+    {
+      &quot;id&quot;: 3466,
+      &quot;token&quot;: &quot; appropri&quot;
+    },
+    {
+      &quot;id&quot;: 937,
+      &quot;token&quot;: &quot; ent&quot;
+    },
+    {
+      &quot;id&quot;: 152,
+      &quot;token&quot;: &quot;�&quot;
+    },
+    {
+      &quot;id&quot;: 4380,
+      &quot;token&quot;: &quot; fill&quot;
+    },
+    {
+      &quot;id&quot;: 522,
+      &quot;token&quot;: &quot;ib&quot;
+    },
+    {
+      &quot;id&quot;: 1156,
+      &quot;token&quot;: &quot; might&quot;
+    },
+    {
+      &quot;id&quot;: 3723,
+      &quot;token&quot;: &quot; October&quot;
+    },
+    {
+      &quot;id&quot;: 4909,
+      &quot;token&quot;: &quot;iate&quot;
+    },
+    {
+      &quot;id&quot;: 1682,
+      &quot;token&quot;: &quot; thing&quot;
+    },
+    {
+      &quot;id&quot;: 961,
+      &quot;token&quot;: &quot; num&quot;
+    },
+    {
+      &quot;id&quot;: 3607,
+      &quot;token&quot;: &quot;udd&quot;
+    },
+    {
+      &quot;id&quot;: 359,
+      &quot;token&quot;: &quot;if&quot;
+    },
+    {
+      &quot;id&quot;: 2850,
+      &quot;token&quot;: &quot;icles&quot;
+    },
+    {
+      &quot;id&quot;: 3548,
+      &quot;token&quot;: &quot; Add&quot;
+    },
+    {
+      &quot;id&quot;: 304,
+      &quot;token&quot;: &quot; e&quot;
+    },
+    {
+      &quot;id&quot;: 2293,
+      &quot;token&quot;: &quot; growth&quot;
+    },
+    {
+      &quot;id&quot;: 4110,
+      &quot;token&quot;: &quot;olute&quot;
+    },
+    {
+      &quot;id&quot;: 4036,
+      &quot;token&quot;: &quot; settle&quot;
+    },
+    {
+      &quot;id&quot;: 3578,
+      &quot;token&quot;: &quot; Art&quot;
+    },
+    {
+      &quot;id&quot;: 1476,
+      &quot;token&quot;: &quot;ium&quot;
+    },
+    {
+      &quot;id&quot;: 4195,
+      &quot;token&quot;: &quot;apers&quot;
+    },
+    {
+      &quot;id&quot;: 75,
+      &quot;token&quot;: &quot;h&quot;
+    },
+    {
+      &quot;id&quot;: 4364,
+      &quot;token&quot;: &quot;OT&quot;
+    },
+    {
+      &quot;id&quot;: 1999,
+      &quot;token&quot;: &quot; offic&quot;
+    },
+    {
+      &quot;id&quot;: 2573,
+      &quot;token&quot;: &quot; held&quot;
+    },
+    {
+      &quot;id&quot;: 3110,
+      &quot;token&quot;: &quot; ord&quot;
+    },
+    {
+      &quot;id&quot;: 2427,
+      &quot;token&quot;: &quot; types&quot;
+    },
+    {
+      &quot;id&quot;: 3448,
+      &quot;token&quot;: &quot; labor&quot;
+    },
+    {
+      &quot;id&quot;: 4096,
+      &quot;token&quot;: &quot; gun&quot;
+    }
+  ],
+  &quot;read_coordinates&quot;: [
+    80,
+    32,
+    83,
+    74,
+    53,
+    121,
+    90,
+    66,
+    39,
+    8,
+    104,
+    84,
+    72,
+    3,
+    6,
+    85,
+    124,
+    97,
+    65,
+    4,
+    57,
+    118,
+    116,
+    122,
+    13,
+    76,
+    9,
+    14,
+    7,
+    58,
+    109,
+    2
+  ],
+  &quot;write_coordinates&quot;: [
+    97,
+    66,
+    78,
+    15,
+    103,
+    50,
+    0,
+    113,
+    125,
+    76,
+    10,
+    83,
+    81,
+    40,
+    92,
+    107,
+    7,
+    117,
+    9,
+    51,
+    85,
+    126,
+    60,
+    55,
+    115,
+    4,
+    8,
+    42,
+    21,
+    25,
+    100,
+    41
+  ]
+}</pre></details>
+<h2 id="block142">Block 142</h2><p>Usage-quantile control</p><table><tr><th>Pass</th><th>Calls</th><th>Write RMS</th><th>Lexical erasure RMS</th><th>Workspace-read erasure RMS</th><th>Interaction RMS</th><th>Mean-vector power / total</th></tr>
+<tr><td>1</td><td>563</td><td>0.2810</td><td>0.2792</td><td>0.0156</td><td>0.0094</td><td>0.2001</td></tr>
+<tr><td>2</td><td>315</td><td>0.1074</td><td>0.1054</td><td>0.0358</td><td>0.0089</td><td>0.0391</td></tr>
+<tr><td>3</td><td>313</td><td>0.1030</td><td>0.0994</td><td>0.0451</td><td>0.0126</td><td>0.0404</td></tr>
+<tr><td>4</td><td>311</td><td>0.0967</td><td>0.0894</td><td>0.0520</td><td>0.0146</td><td>0.0395</td></tr>
+</table><p>Frequent current-token contexts, by pass (raw frequency among calls, not enrichment):</p><pre>[
+  [
+    {
+      &quot;token_id&quot;: 487,
+      &quot;token&quot;: &quot; his&quot;,
+      &quot;count&quot;: 74
+    },
+    {
+      &quot;token_id&quot;: 86,
+      &quot;token&quot;: &quot;s&quot;,
+      &quot;count&quot;: 73
+    },
+    {
+      &quot;token_id&quot;: 348,
+      &quot;token&quot;: &quot;ll&quot;,
+      &quot;count&quot;: 14
+    },
+    {
+      &quot;token_id&quot;: 775,
+      &quot;token&quot;: &quot; many&quot;,
+      &quot;count&quot;: 12
+    },
+    {
+      &quot;token_id&quot;: 202,
+      &quot;token&quot;: &quot;\n&quot;,
+      &quot;count&quot;: 10
+    },
+    {
+      &quot;token_id&quot;: 1617,
+      &quot;token&quot;: &quot; On&quot;,
+      &quot;count&quot;: 10
+    },
+    {
+      &quot;token_id&quot;: 1206,
+      &quot;token&quot;: &quot;line&quot;,
+      &quot;count&quot;: 9
+    },
+    {
+      &quot;token_id&quot;: 1318,
+      &quot;token&quot;: &quot; called&quot;,
+      &quot;count&quot;: 8
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 286,
+      &quot;token&quot;: &quot; of&quot;,
+      &quot;count&quot;: 119
+    },
+    {
+      &quot;token_id&quot;: 433,
+      &quot;token&quot;: &quot; can&quot;,
+      &quot;count&quot;: 15
+    },
+    {
+      &quot;token_id&quot;: 202,
+      &quot;token&quot;: &quot;\n&quot;,
+      &quot;count&quot;: 13
+    },
+    {
+      &quot;token_id&quot;: 87,
+      &quot;token&quot;: &quot;t&quot;,
+      &quot;count&quot;: 10
+    },
+    {
+      &quot;token_id&quot;: 487,
+      &quot;token&quot;: &quot; his&quot;,
+      &quot;count&quot;: 10
+    },
+    {
+      &quot;token_id&quot;: 523,
+      &quot;token&quot;: &quot; were&quot;,
+      &quot;count&quot;: 9
+    },
+    {
+      &quot;token_id&quot;: 16,
+      &quot;token&quot;: &quot;-&quot;,
+      &quot;count&quot;: 7
+    },
+    {
+      &quot;token_id&quot;: 375,
+      &quot;token&quot;: &quot;th&quot;,
+      &quot;count&quot;: 7
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 286,
+      &quot;token&quot;: &quot; of&quot;,
+      &quot;count&quot;: 118
+    },
+    {
+      &quot;token_id&quot;: 433,
+      &quot;token&quot;: &quot; can&quot;,
+      &quot;count&quot;: 15
+    },
+    {
+      &quot;token_id&quot;: 202,
+      &quot;token&quot;: &quot;\n&quot;,
+      &quot;count&quot;: 14
+    },
+    {
+      &quot;token_id&quot;: 16,
+      &quot;token&quot;: &quot;-&quot;,
+      &quot;count&quot;: 13
+    },
+    {
+      &quot;token_id&quot;: 87,
+      &quot;token&quot;: &quot;t&quot;,
+      &quot;count&quot;: 9
+    },
+    {
+      &quot;token_id&quot;: 487,
+      &quot;token&quot;: &quot; his&quot;,
+      &quot;count&quot;: 9
+    },
+    {
+      &quot;token_id&quot;: 375,
+      &quot;token&quot;: &quot;th&quot;,
+      &quot;count&quot;: 7
+    },
+    {
+      &quot;token_id&quot;: 523,
+      &quot;token&quot;: &quot; were&quot;,
+      &quot;count&quot;: 7
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 286,
+      &quot;token&quot;: &quot; of&quot;,
+      &quot;count&quot;: 119
+    },
+    {
+      &quot;token_id&quot;: 16,
+      &quot;token&quot;: &quot;-&quot;,
+      &quot;count&quot;: 17
+    },
+    {
+      &quot;token_id&quot;: 202,
+      &quot;token&quot;: &quot;\n&quot;,
+      &quot;count&quot;: 15
+    },
+    {
+      &quot;token_id&quot;: 433,
+      &quot;token&quot;: &quot; can&quot;,
+      &quot;count&quot;: 14
+    },
+    {
+      &quot;token_id&quot;: 87,
+      &quot;token&quot;: &quot;t&quot;,
+      &quot;count&quot;: 9
+    },
+    {
+      &quot;token_id&quot;: 375,
+      &quot;token&quot;: &quot;th&quot;,
+      &quot;count&quot;: 7
+    },
+    {
+      &quot;token_id&quot;: 348,
+      &quot;token&quot;: &quot;ll&quot;,
+      &quot;count&quot;: 6
+    },
+    {
+      &quot;token_id&quot;: 413,
+      &quot;token&quot;: &quot; not&quot;,
+      &quot;count&quot;: 6
+    }
+  ]
+]</pre>
+<p>Fixed-route removal by pass (ΔNLL): [0.011265116428944568, -3.408946795389056e-05, -8.119123253891305e-06, 2.123879136206601e-06]</p>
+<h3>Largest correct-target effects where block was called locally</h3><p>Whole-window/all-pass fixed-route removal: downstream attention effects are included. Examples were selected for large effects; they do not establish a semantic category.</p>
+<pre> difficulty to oppose or delay it.
+
+Mrs. Weston, with her baby on her knee, indulging in such reflect ⟶ &#x27;ions&#x27;
+ΔNLL +7.8308; books</pre>
+<pre> free, is approaching dis- order.
+The blacks are an improving race, and the throb of aspiration is quickening. Prog ⟶ &#x27;ress&#x27;
+ΔNLL +7.3487; edu</pre>
+<pre> and college footfall are certainly those) to accept unpaid labor. Many folks who don&#x27;t deal with the Fair Labor Stand ⟶ &#x27;ards&#x27;
+ΔNLL +6.3986; web</pre>
+<pre> obvious. They often present with a neck like a mushroom and vary in size from a tiny speck, smaller than a grain of unc ⟶ &#x27;ook&#x27;
+ΔNLL +6.1090; web</pre>
+<pre> an organiser.
+We knew each other very well but there was a world of difference. I came from a lower-middle class background and was sort ⟶ &#x27; of&#x27;
+ΔNLL +5.4873; edu</pre>
+<details><summary>Exact lexical addresses and workspace ports</summary><pre>{
+  &quot;lexical_addresses&quot;: [
+    {
+      &quot;id&quot;: 2508,
+      &quot;token&quot;: &quot;itting&quot;
+    },
+    {
+      &quot;id&quot;: 4151,
+      &quot;token&quot;: &quot; secret&quot;
+    },
+    {
+      &quot;id&quot;: 282,
+      &quot;token&quot;: &quot; p&quot;
+    },
+    {
+      &quot;id&quot;: 4402,
+      &quot;token&quot;: &quot; France&quot;
+    },
+    {
+      &quot;id&quot;: 3892,
+      &quot;token&quot;: &quot;idel&quot;
+    },
+    {
+      &quot;id&quot;: 775,
+      &quot;token&quot;: &quot; many&quot;
+    },
+    {
+      &quot;id&quot;: 624,
+      &quot;token&quot;: &quot; St&quot;
+    },
+    {
+      &quot;id&quot;: 1499,
+      &quot;token&quot;: &quot; mean&quot;
+    },
+    {
+      &quot;id&quot;: 3911,
+      &quot;token&quot;: &quot; exactly&quot;
+    },
+    {
+      &quot;id&quot;: 4871,
+      &quot;token&quot;: &quot; contrast&quot;
+    },
+    {
+      &quot;id&quot;: 3980,
+      &quot;token&quot;: &quot; strategy&quot;
+    },
+    {
+      &quot;id&quot;: 2935,
+      &quot;token&quot;: &quot; Part&quot;
+    },
+    {
+      &quot;id&quot;: 352,
+      &quot;token&quot;: &quot;’&quot;
+    },
+    {
+      &quot;id&quot;: 4633,
+      &quot;token&quot;: &quot; tradition&quot;
+    },
+    {
+      &quot;id&quot;: 31,
+      &quot;token&quot;: &quot;&lt;&quot;
+    },
+    {
+      &quot;id&quot;: 1869,
+      &quot;token&quot;: &quot; death&quot;
+    },
+    {
+      &quot;id&quot;: 1722,
+      &quot;token&quot;: &quot;err&quot;
+    },
+    {
+      &quot;id&quot;: 3321,
+      &quot;token&quot;: &quot; beg&quot;
+    },
+    {
+      &quot;id&quot;: 3228,
+      &quot;token&quot;: &quot; unc&quot;
+    },
+    {
+      &quot;id&quot;: 3970,
+      &quot;token&quot;: &quot; tiss&quot;
+    },
+    {
+      &quot;id&quot;: 1678,
+      &quot;token&quot;: &quot;icle&quot;
+    },
+    {
+      &quot;id&quot;: 3269,
+      &quot;token&quot;: &quot; everyone&quot;
+    },
+    {
+      &quot;id&quot;: 3360,
+      &quot;token&quot;: &quot; broad&quot;
+    },
+    {
+      &quot;id&quot;: 1827,
+      &quot;token&quot;: &quot; mult&quot;
+    },
+    {
+      &quot;id&quot;: 2345,
+      &quot;token&quot;: &quot;leep&quot;
+    },
+    {
+      &quot;id&quot;: 3091,
+      &quot;token&quot;: &quot; final&quot;
+    },
+    {
+      &quot;id&quot;: 2100,
+      &quot;token&quot;: &quot; ri&quot;
+    },
+    {
+      &quot;id&quot;: 4534,
+      &quot;token&quot;: &quot; philosoph&quot;
+    },
+    {
+      &quot;id&quot;: 1850,
+      &quot;token&quot;: &quot; already&quot;
+    },
+    {
+      &quot;id&quot;: 3244,
+      &quot;token&quot;: &quot; sort&quot;
+    },
+    {
+      &quot;id&quot;: 1617,
+      &quot;token&quot;: &quot; On&quot;
+    },
+    {
+      &quot;id&quot;: 1587,
+      &quot;token&quot;: &quot; air&quot;
+    },
+    {
+      &quot;id&quot;: 948,
+      &quot;token&quot;: &quot; fam&quot;
+    },
+    {
+      &quot;id&quot;: 3150,
+      &quot;token&quot;: &quot; reflect&quot;
+    },
+    {
+      &quot;id&quot;: 4637,
+      &quot;token&quot;: &quot;usiness&quot;
+    },
+    {
+      &quot;id&quot;: 2004,
+      &quot;token&quot;: &quot; prevent&quot;
+    },
+    {
+      &quot;id&quot;: 3230,
+      &quot;token&quot;: &quot;wo&quot;
+    },
+    {
+      &quot;id&quot;: 1318,
+      &quot;token&quot;: &quot; called&quot;
+    },
+    {
+      &quot;id&quot;: 2364,
+      &quot;token&quot;: &quot;eter&quot;
+    },
+    {
+      &quot;id&quot;: 487,
+      &quot;token&quot;: &quot; his&quot;
+    },
+    {
+      &quot;id&quot;: 2416,
+      &quot;token&quot;: &quot;rel&quot;
+    },
+    {
+      &quot;id&quot;: 3870,
+      &quot;token&quot;: &quot; Prog&quot;
+    },
+    {
+      &quot;id&quot;: 2443,
+      &quot;token&quot;: &quot; building&quot;
+    },
+    {
+      &quot;id&quot;: 2222,
+      &quot;token&quot;: &quot; range&quot;
+    },
+    {
+      &quot;id&quot;: 4601,
+      &quot;token&quot;: &quot; forced&quot;
+    },
+    {
+      &quot;id&quot;: 3740,
+      &quot;token&quot;: &quot;part&quot;
+    },
+    {
+      &quot;id&quot;: 2241,
+      &quot;token&quot;: &quot; Act&quot;
+    },
+    {
+      &quot;id&quot;: 276,
+      &quot;token&quot;: &quot;is&quot;
+    },
+    {
+      &quot;id&quot;: 4737,
+      &quot;token&quot;: &quot;ipped&quot;
+    },
+    {
+      &quot;id&quot;: 3048,
+      &quot;token&quot;: &quot;ha&quot;
+    },
+    {
+      &quot;id&quot;: 49,
+      &quot;token&quot;: &quot;N&quot;
+    },
+    {
+      &quot;id&quot;: 4858,
+      &quot;token&quot;: &quot; radio&quot;
+    },
+    {
+      &quot;id&quot;: 169,
+      &quot;token&quot;: &quot;�&quot;
+    },
+    {
+      &quot;id&quot;: 441,
+      &quot;token&quot;: &quot; G&quot;
+    },
+    {
+      &quot;id&quot;: 3441,
+      &quot;token&quot;: &quot; Law&quot;
+    },
+    {
+      &quot;id&quot;: 2809,
+      &quot;token&quot;: &quot; March&quot;
+    },
+    {
+      &quot;id&quot;: 4836,
+      &quot;token&quot;: &quot; Def&quot;
+    },
+    {
+      &quot;id&quot;: 991,
+      &quot;token&quot;: &quot; def&quot;
+    },
+    {
+      &quot;id&quot;: 2692,
+      &quot;token&quot;: &quot; seems&quot;
+    },
+    {
+      &quot;id&quot;: 2411,
+      &quot;token&quot;: &quot; stra&quot;
+    },
+    {
+      &quot;id&quot;: 4765,
+      &quot;token&quot;: &quot; weap&quot;
+    },
+    {
+      &quot;id&quot;: 2417,
+      &quot;token&quot;: &quot;oe&quot;
+    },
+    {
+      &quot;id&quot;: 716,
+      &quot;token&quot;: &quot; under&quot;
+    },
+    {
+      &quot;id&quot;: 3522,
+      &quot;token&quot;: &quot;arter&quot;
+    }
+  ],
+  &quot;read_coordinates&quot;: [
+    54,
+    117,
+    6,
+    20,
+    91,
+    45,
+    26,
+    53,
+    40,
+    87,
+    24,
+    125,
+    120,
+    124,
+    9,
+    112,
+    13,
+    15,
+    55,
+    16,
+    108,
+    101,
+    22,
+    96,
+    59,
+    29,
+    121,
+    32,
+    109,
+    43,
+    41,
+    116
+  ],
+  &quot;write_coordinates&quot;: [
+    47,
+    81,
+    21,
+    49,
+    26,
+    86,
+    44,
+    28,
+    114,
+    112,
+    30,
+    99,
+    84,
+    24,
+    117,
+    64,
+    56,
+    50,
+    2,
+    17,
+    34,
+    85,
+    97,
+    41,
+    110,
+    61,
+    113,
+    76,
+    48,
+    9,
+    55,
+    96
+  ]
+}</pre></details>
+<h2 id="block190">Block 190</h2><p>Usage-quantile control</p><table><tr><th>Pass</th><th>Calls</th><th>Write RMS</th><th>Lexical erasure RMS</th><th>Workspace-read erasure RMS</th><th>Interaction RMS</th><th>Mean-vector power / total</th></tr>
+<tr><td>1</td><td>408</td><td>0.1898</td><td>0.1877</td><td>0.0158</td><td>0.0060</td><td>0.0534</td></tr>
+<tr><td>2</td><td>108</td><td>0.1089</td><td>0.1032</td><td>0.0350</td><td>0.0041</td><td>0.0738</td></tr>
+<tr><td>3</td><td>106</td><td>0.1138</td><td>0.1065</td><td>0.0448</td><td>0.0061</td><td>0.0669</td></tr>
+<tr><td>4</td><td>97</td><td>0.1280</td><td>0.1184</td><td>0.0555</td><td>0.0086</td><td>0.0762</td></tr>
+</table><p>Frequent current-token contexts, by pass (raw frequency among calls, not enrichment):</p><pre>[
+  [
+    {
+      &quot;token_id&quot;: 271,
+      &quot;token&quot;: &quot; w&quot;,
+      &quot;count&quot;: 21
+    },
+    {
+      &quot;token_id&quot;: 630,
+      &quot;token&quot;: &quot; like&quot;,
+      &quot;count&quot;: 21
+    },
+    {
+      &quot;token_id&quot;: 738,
+      &quot;token&quot;: &quot; could&quot;,
+      &quot;count&quot;: 18
+    },
+    {
+      &quot;token_id&quot;: 784,
+      &quot;token&quot;: &quot;ating&quot;,
+      &quot;count&quot;: 17
+    },
+    {
+      &quot;token_id&quot;: 265,
+      &quot;token&quot;: &quot; the&quot;,
+      &quot;count&quot;: 13
+    },
+    {
+      &quot;token_id&quot;: 15,
+      &quot;token&quot;: &quot;,&quot;,
+      &quot;count&quot;: 12
+    },
+    {
+      &quot;token_id&quot;: 17,
+      &quot;token&quot;: &quot;.&quot;,
+      &quot;count&quot;: 12
+    },
+    {
+      &quot;token_id&quot;: 291,
+      &quot;token&quot;: &quot; to&quot;,
+      &quot;count&quot;: 11
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 16,
+      &quot;token&quot;: &quot;-&quot;,
+      &quot;count&quot;: 18
+    },
+    {
+      &quot;token_id&quot;: 1299,
+      &quot;token&quot;: &quot; .&quot;,
+      &quot;count&quot;: 9
+    },
+    {
+      &quot;token_id&quot;: 2599,
+      &quot;token&quot;: &quot; Su&quot;,
+      &quot;count&quot;: 9
+    },
+    {
+      &quot;token_id&quot;: 92,
+      &quot;token&quot;: &quot;y&quot;,
+      &quot;count&quot;: 5
+    },
+    {
+      &quot;token_id&quot;: 1640,
+      &quot;token&quot;: &quot; sw&quot;,
+      &quot;count&quot;: 5
+    },
+    {
+      &quot;token_id&quot;: 408,
+      &quot;token&quot;: &quot;ive&quot;,
+      &quot;count&quot;: 4
+    },
+    {
+      &quot;token_id&quot;: 15,
+      &quot;token&quot;: &quot;,&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;token_id&quot;: 292,
+      &quot;token&quot;: &quot; and&quot;,
+      &quot;count&quot;: 3
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 16,
+      &quot;token&quot;: &quot;-&quot;,
+      &quot;count&quot;: 20
+    },
+    {
+      &quot;token_id&quot;: 1299,
+      &quot;token&quot;: &quot; .&quot;,
+      &quot;count&quot;: 9
+    },
+    {
+      &quot;token_id&quot;: 2599,
+      &quot;token&quot;: &quot; Su&quot;,
+      &quot;count&quot;: 9
+    },
+    {
+      &quot;token_id&quot;: 1640,
+      &quot;token&quot;: &quot; sw&quot;,
+      &quot;count&quot;: 6
+    },
+    {
+      &quot;token_id&quot;: 92,
+      &quot;token&quot;: &quot;y&quot;,
+      &quot;count&quot;: 5
+    },
+    {
+      &quot;token_id&quot;: 408,
+      &quot;token&quot;: &quot;ive&quot;,
+      &quot;count&quot;: 4
+    },
+    {
+      &quot;token_id&quot;: 15,
+      &quot;token&quot;: &quot;,&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;token_id&quot;: 416,
+      &quot;token&quot;: &quot; ne&quot;,
+      &quot;count&quot;: 3
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 16,
+      &quot;token&quot;: &quot;-&quot;,
+      &quot;count&quot;: 18
+    },
+    {
+      &quot;token_id&quot;: 1299,
+      &quot;token&quot;: &quot; .&quot;,
+      &quot;count&quot;: 10
+    },
+    {
+      &quot;token_id&quot;: 2599,
+      &quot;token&quot;: &quot; Su&quot;,
+      &quot;count&quot;: 9
+    },
+    {
+      &quot;token_id&quot;: 1640,
+      &quot;token&quot;: &quot; sw&quot;,
+      &quot;count&quot;: 6
+    },
+    {
+      &quot;token_id&quot;: 92,
+      &quot;token&quot;: &quot;y&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;token_id&quot;: 408,
+      &quot;token&quot;: &quot;ive&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;token_id&quot;: 1996,
+      &quot;token&quot;: &quot; problems&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;token_id&quot;: 15,
+      &quot;token&quot;: &quot;,&quot;,
+      &quot;count&quot;: 2
+    }
+  ]
+]</pre>
+<p>Fixed-route removal by pass (ΔNLL): [0.00264500211678751, -5.193696558762895e-05, -3.7410571144391726e-05, -3.698858415646101e-05]</p>
+<h3>Largest correct-target effects where block was called locally</h3><p>Whole-window/all-pass fixed-route removal: downstream attention effects are included. Examples were selected for large effects; they do not establish a semantic category.</p>
+<pre> Engineer in Diyar United Company From 2016 - 2017 Working as Android Developer in Monument From 2017 - Now Working as . ⟶ &#x27;N&#x27;
+ΔNLL +10.8046; web</pre>
+<pre>? And I think the problem with praying out loud is that there’s now two audiences: God, and the people you’re with . ⟶ &#x27; .&#x27;
+ΔNLL +6.5890; web</pre>
+<pre> remains day to day after hurting his right shoulder while attempting to make a diving catch in Sunday&#x27;s loss. Span is batting . ⟶ &#x27;3&#x27;
+ΔNLL +6.4501; web</pre>
+<pre>roat was cut by the ras . ⟶ &#x27; .&#x27;
+ΔNLL +6.1160; books</pre>
+<pre>ically programme a female baby&#x27;s uterus to be hyper-responsive to oestrogen, increasing the risk of premature puber ⟶ &#x27;ty&#x27;
+ΔNLL +5.8623; edu</pre>
+<details><summary>Exact lexical addresses and workspace ports</summary><pre>{
+  &quot;lexical_addresses&quot;: [
+    {
+      &quot;id&quot;: 4526,
+      &quot;token&quot;: &quot; Sur&quot;
+    },
+    {
+      &quot;id&quot;: 1743,
+      &quot;token&quot;: &quot; company&quot;
+    },
+    {
+      &quot;id&quot;: 1783,
+      &quot;token&quot;: &quot; given&quot;
+    },
+    {
+      &quot;id&quot;: 2170,
+      &quot;token&quot;: &quot;ging&quot;
+    },
+    {
+      &quot;id&quot;: 2168,
+      &quot;token&quot;: &quot; priv&quot;
+    },
+    {
+      &quot;id&quot;: 3931,
+      &quot;token&quot;: &quot; clin&quot;
+    },
+    {
+      &quot;id&quot;: 1475,
+      &quot;token&quot;: &quot;hers&quot;
+    },
+    {
+      &quot;id&quot;: 3708,
+      &quot;token&quot;: &quot; glass&quot;
+    },
+    {
+      &quot;id&quot;: 1954,
+      &quot;token&quot;: &quot;cle&quot;
+    },
+    {
+      &quot;id&quot;: 1551,
+      &quot;token&quot;: &quot; case&quot;
+    },
+    {
+      &quot;id&quot;: 947,
+      &quot;token&quot;: &quot; Al&quot;
+    },
+    {
+      &quot;id&quot;: 4218,
+      &quot;token&quot;: &quot; Use&quot;
+    },
+    {
+      &quot;id&quot;: 1765,
+      &quot;token&quot;: &quot; strong&quot;
+    },
+    {
+      &quot;id&quot;: 1447,
+      &quot;token&quot;: &quot;ination&quot;
+    },
+    {
+      &quot;id&quot;: 2660,
+      &quot;token&quot;: &quot; deb&quot;
+    },
+    {
+      &quot;id&quot;: 420,
+      &quot;token&quot;: &quot;pp&quot;
+    },
+    {
+      &quot;id&quot;: 662,
+      &quot;token&quot;: &quot; work&quot;
+    },
+    {
+      &quot;id&quot;: 630,
+      &quot;token&quot;: &quot; like&quot;
+    },
+    {
+      &quot;id&quot;: 1192,
+      &quot;token&quot;: &quot; grow&quot;
+    },
+    {
+      &quot;id&quot;: 1050,
+      &quot;token&quot;: &quot; ty&quot;
+    },
+    {
+      &quot;id&quot;: 3704,
+      &quot;token&quot;: &quot; stories&quot;
+    },
+    {
+      &quot;id&quot;: 2236,
+      &quot;token&quot;: &quot; 11&quot;
+    },
+    {
+      &quot;id&quot;: 4973,
+      &quot;token&quot;: &quot; Gold&quot;
+    },
+    {
+      &quot;id&quot;: 2424,
+      &quot;token&quot;: &quot;ox&quot;
+    },
+    {
+      &quot;id&quot;: 177,
+      &quot;token&quot;: &quot;�&quot;
+    },
+    {
+      &quot;id&quot;: 2051,
+      &quot;token&quot;: &quot;omes&quot;
+    },
+    {
+      &quot;id&quot;: 1423,
+      &quot;token&quot;: &quot; really&quot;
+    },
+    {
+      &quot;id&quot;: 2225,
+      &quot;token&quot;: &quot; bill&quot;
+    },
+    {
+      &quot;id&quot;: 4208,
+      &quot;token&quot;: &quot; scale&quot;
+    },
+    {
+      &quot;id&quot;: 1690,
+      &quot;token&quot;: &quot; why&quot;
+    },
+    {
+      &quot;id&quot;: 313,
+      &quot;token&quot;: &quot; be&quot;
+    },
+    {
+      &quot;id&quot;: 1468,
+      &quot;token&quot;: &quot;ergy&quot;
+    },
+    {
+      &quot;id&quot;: 1299,
+      &quot;token&quot;: &quot; .&quot;
+    },
+    {
+      &quot;id&quot;: 2769,
+      &quot;token&quot;: &quot;cies&quot;
+    },
+    {
+      &quot;id&quot;: 4519,
+      &quot;token&quot;: &quot; Ev&quot;
+    },
+    {
+      &quot;id&quot;: 4778,
+      &quot;token&quot;: &quot; bear&quot;
+    },
+    {
+      &quot;id&quot;: 26,
+      &quot;token&quot;: &quot;7&quot;
+    },
+    {
+      &quot;id&quot;: 2120,
+      &quot;token&quot;: &quot; gir&quot;
+    },
+    {
+      &quot;id&quot;: 2360,
+      &quot;token&quot;: &quot; share&quot;
+    },
+    {
+      &quot;id&quot;: 3106,
+      &quot;token&quot;: &quot;ica&quot;
+    },
+    {
+      &quot;id&quot;: 587,
+      &quot;token&quot;: &quot;ber&quot;
+    },
+    {
+      &quot;id&quot;: 4813,
+      &quot;token&quot;: &quot; bacteria&quot;
+    },
+    {
+      &quot;id&quot;: 2537,
+      &quot;token&quot;: &quot;oved&quot;
+    },
+    {
+      &quot;id&quot;: 2936,
+      &quot;token&quot;: &quot; select&quot;
+    },
+    {
+      &quot;id&quot;: 3473,
+      &quot;token&quot;: &quot; forest&quot;
+    },
+    {
+      &quot;id&quot;: 271,
+      &quot;token&quot;: &quot; w&quot;
+    },
+    {
+      &quot;id&quot;: 1607,
+      &quot;token&quot;: &quot;over&quot;
+    },
+    {
+      &quot;id&quot;: 2025,
+      &quot;token&quot;: &quot; significant&quot;
+    },
+    {
+      &quot;id&quot;: 3991,
+      &quot;token&quot;: &quot; rot&quot;
+    },
+    {
+      &quot;id&quot;: 4006,
+      &quot;token&quot;: &quot;uild&quot;
+    },
+    {
+      &quot;id&quot;: 3439,
+      &quot;token&quot;: &quot; Pa&quot;
+    },
+    {
+      &quot;id&quot;: 4340,
+      &quot;token&quot;: &quot;phas&quot;
+    },
+    {
+      &quot;id&quot;: 2215,
+      &quot;token&quot;: &quot; custom&quot;
+    },
+    {
+      &quot;id&quot;: 2617,
+      &quot;token&quot;: &quot; someone&quot;
+    },
+    {
+      &quot;id&quot;: 3320,
+      &quot;token&quot;: &quot; application&quot;
+    },
+    {
+      &quot;id&quot;: 3975,
+      &quot;token&quot;: &quot;road&quot;
+    },
+    {
+      &quot;id&quot;: 1059,
+      &quot;token&quot;: &quot; both&quot;
+    },
+    {
+      &quot;id&quot;: 784,
+      &quot;token&quot;: &quot;ating&quot;
+    },
+    {
+      &quot;id&quot;: 2488,
+      &quot;token&quot;: &quot; beaut&quot;
+    },
+    {
+      &quot;id&quot;: 2668,
+      &quot;token&quot;: &quot; built&quot;
+    },
+    {
+      &quot;id&quot;: 3212,
+      &quot;token&quot;: &quot;inks&quot;
+    },
+    {
+      &quot;id&quot;: 738,
+      &quot;token&quot;: &quot; could&quot;
+    },
+    {
+      &quot;id&quot;: 4256,
+      &quot;token&quot;: &quot; option&quot;
+    },
+    {
+      &quot;id&quot;: 2008,
+      &quot;token&quot;: &quot; especially&quot;
+    }
+  ],
+  &quot;read_coordinates&quot;: [
+    89,
+    16,
+    93,
+    96,
+    109,
+    65,
+    76,
+    43,
+    83,
+    85,
+    112,
+    60,
+    22,
+    113,
+    115,
+    104,
+    84,
+    26,
+    63,
+    121,
+    80,
+    18,
+    55,
+    74,
+    24,
+    21,
+    78,
+    87,
+    14,
+    3,
+    31,
+    42
+  ],
+  &quot;write_coordinates&quot;: [
+    125,
+    127,
+    71,
+    105,
+    53,
+    61,
+    85,
+    24,
+    70,
+    72,
+    99,
+    26,
+    34,
+    76,
+    98,
+    83,
+    94,
+    2,
+    106,
+    77,
+    74,
+    12,
+    107,
+    10,
+    67,
+    75,
+    42,
+    108,
+    58,
+    115,
+    91,
+    63
+  ]
+}</pre></details>
+<h2 id="block148">Block 148</h2><p>Usage-quantile control; among largest removal effects on screening documents</p><table><tr><th>Pass</th><th>Calls</th><th>Write RMS</th><th>Lexical erasure RMS</th><th>Workspace-read erasure RMS</th><th>Interaction RMS</th><th>Mean-vector power / total</th></tr>
+<tr><td>1</td><td>929</td><td>0.2039</td><td>0.2072</td><td>0.0253</td><td>0.0117</td><td>0.5537</td></tr>
+<tr><td>2</td><td>1194</td><td>0.1368</td><td>0.1614</td><td>0.0666</td><td>0.0142</td><td>0.4901</td></tr>
+<tr><td>3</td><td>1178</td><td>0.1353</td><td>0.1624</td><td>0.1031</td><td>0.0205</td><td>0.5043</td></tr>
+<tr><td>4</td><td>1135</td><td>0.1455</td><td>0.1652</td><td>0.1433</td><td>0.0265</td><td>0.5207</td></tr>
+</table><p>Frequent current-token contexts, by pass (raw frequency among calls, not enrichment):</p><pre>[
+  [
+    {
+      &quot;token_id&quot;: 17,
+      &quot;token&quot;: &quot;.&quot;,
+      &quot;count&quot;: 664
+    },
+    {
+      &quot;token_id&quot;: 15,
+      &quot;token&quot;: &quot;,&quot;,
+      &quot;count&quot;: 20
+    },
+    {
+      &quot;token_id&quot;: 821,
+      &quot;token&quot;: &quot; ra&quot;,
+      &quot;count&quot;: 13
+    },
+    {
+      &quot;token_id&quot;: 292,
+      &quot;token&quot;: &quot; and&quot;,
+      &quot;count&quot;: 12
+    },
+    {
+      &quot;token_id&quot;: 332,
+      &quot;token&quot;: &quot; that&quot;,
+      &quot;count&quot;: 10
+    },
+    {
+      &quot;token_id&quot;: 386,
+      &quot;token&quot;: &quot; 1&quot;,
+      &quot;count&quot;: 8
+    },
+    {
+      &quot;token_id&quot;: 518,
+      &quot;token&quot;: &quot; had&quot;,
+      &quot;count&quot;: 7
+    },
+    {
+      &quot;token_id&quot;: 16,
+      &quot;token&quot;: &quot;-&quot;,
+      &quot;count&quot;: 6
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 17,
+      &quot;token&quot;: &quot;.&quot;,
+      &quot;count&quot;: 620
+    },
+    {
+      &quot;token_id&quot;: 15,
+      &quot;token&quot;: &quot;,&quot;,
+      &quot;count&quot;: 291
+    },
+    {
+      &quot;token_id&quot;: 332,
+      &quot;token&quot;: &quot; that&quot;,
+      &quot;count&quot;: 52
+    },
+    {
+      &quot;token_id&quot;: 292,
+      &quot;token&quot;: &quot; and&quot;,
+      &quot;count&quot;: 25
+    },
+    {
+      &quot;token_id&quot;: 30,
+      &quot;token&quot;: &quot;;&quot;,
+      &quot;count&quot;: 21
+    },
+    {
+      &quot;token_id&quot;: 282,
+      &quot;token&quot;: &quot; p&quot;,
+      &quot;count&quot;: 16
+    },
+    {
+      &quot;token_id&quot;: 16,
+      &quot;token&quot;: &quot;-&quot;,
+      &quot;count&quot;: 13
+    },
+    {
+      &quot;token_id&quot;: 224,
+      &quot;token&quot;: &quot; &quot;,
+      &quot;count&quot;: 10
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 17,
+      &quot;token&quot;: &quot;.&quot;,
+      &quot;count&quot;: 617
+    },
+    {
+      &quot;token_id&quot;: 15,
+      &quot;token&quot;: &quot;,&quot;,
+      &quot;count&quot;: 286
+    },
+    {
+      &quot;token_id&quot;: 332,
+      &quot;token&quot;: &quot; that&quot;,
+      &quot;count&quot;: 51
+    },
+    {
+      &quot;token_id&quot;: 292,
+      &quot;token&quot;: &quot; and&quot;,
+      &quot;count&quot;: 21
+    },
+    {
+      &quot;token_id&quot;: 30,
+      &quot;token&quot;: &quot;;&quot;,
+      &quot;count&quot;: 20
+    },
+    {
+      &quot;token_id&quot;: 282,
+      &quot;token&quot;: &quot; p&quot;,
+      &quot;count&quot;: 17
+    },
+    {
+      &quot;token_id&quot;: 16,
+      &quot;token&quot;: &quot;-&quot;,
+      &quot;count&quot;: 13
+    },
+    {
+      &quot;token_id&quot;: 224,
+      &quot;token&quot;: &quot; &quot;,
+      &quot;count&quot;: 10
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 17,
+      &quot;token&quot;: &quot;.&quot;,
+      &quot;count&quot;: 613
+    },
+    {
+      &quot;token_id&quot;: 15,
+      &quot;token&quot;: &quot;,&quot;,
+      &quot;count&quot;: 272
+    },
+    {
+      &quot;token_id&quot;: 332,
+      &quot;token&quot;: &quot; that&quot;,
+      &quot;count&quot;: 48
+    },
+    {
+      &quot;token_id&quot;: 30,
+      &quot;token&quot;: &quot;;&quot;,
+      &quot;count&quot;: 18
+    },
+    {
+      &quot;token_id&quot;: 282,
+      &quot;token&quot;: &quot; p&quot;,
+      &quot;count&quot;: 17
+    },
+    {
+      &quot;token_id&quot;: 16,
+      &quot;token&quot;: &quot;-&quot;,
+      &quot;count&quot;: 13
+    },
+    {
+      &quot;token_id&quot;: 224,
+      &quot;token&quot;: &quot; &quot;,
+      &quot;count&quot;: 10
+    },
+    {
+      &quot;token_id&quot;: 292,
+      &quot;token&quot;: &quot; and&quot;,
+      &quot;count&quot;: 10
+    }
+  ]
+]</pre>
+<p>Fixed-route removal by pass (ΔNLL): [0.008546081225540549, 0.0002030869098234689, 0.00023033950064927925, 0.0003390298924387026]</p>
+<h3>Largest correct-target effects where block was called locally</h3><p>Whole-window/all-pass fixed-route removal: downstream attention effects are included. Examples were selected for large effects; they do not establish a semantic category.</p>
+<pre>ary in size from a tiny speck, smaller than a grain of uncooked rice, to the size of a large pea or larger. ⟶ &#x27; They&#x27;
+ΔNLL +11.4878; web</pre>
+<pre>.
+The same did not happen though with the German officers, whose constant visits to our workshop made us interrupt our work quite frequently. ⟶ &#x27; They&#x27;
+ΔNLL +10.9720; edu</pre>
+<pre> a peer experiencing bullying, there are several actions they can take to reduce the harmful effects of the behavior and prevent it from happening again. ⟶ &#x27; Their&#x27;
+ΔNLL +10.7568; edu</pre>
+<pre> current, and when you&#x27;ve got a few hundred million transistors that are supposed to be off but are still using current, power efficiency suffers. ⟶ &#x27; You&#x27;
+ΔNLL +10.7385; edu</pre>
+<pre> consisting of loose fibrous tissue they form single or multiple distributions and are often hyper-pigmented making them more obvious. ⟶ &#x27; They&#x27;
+ΔNLL +10.6358; web</pre>
+<details><summary>Exact lexical addresses and workspace ports</summary><pre>{
+  &quot;lexical_addresses&quot;: [
+    {
+      &quot;id&quot;: 821,
+      &quot;token&quot;: &quot; ra&quot;
+    },
+    {
+      &quot;id&quot;: 2090,
+      &quot;token&quot;: &quot; dam&quot;
+    },
+    {
+      &quot;id&quot;: 1251,
+      &quot;token&quot;: &quot; never&quot;
+    },
+    {
+      &quot;id&quot;: 3937,
+      &quot;token&quot;: &quot; influence&quot;
+    },
+    {
+      &quot;id&quot;: 1945,
+      &quot;token&quot;: &quot; ill&quot;
+    },
+    {
+      &quot;id&quot;: 3783,
+      &quot;token&quot;: &quot; brother&quot;
+    },
+    {
+      &quot;id&quot;: 1935,
+      &quot;token&quot;: &quot; difficult&quot;
+    },
+    {
+      &quot;id&quot;: 3121,
+      &quot;token&quot;: &quot; official&quot;
+    },
+    {
+      &quot;id&quot;: 3972,
+      &quot;token&quot;: &quot; attract&quot;
+    },
+    {
+      &quot;id&quot;: 239,
+      &quot;token&quot;: &quot;�&quot;
+    },
+    {
+      &quot;id&quot;: 2009,
+      &quot;token&quot;: &quot; One&quot;
+    },
+    {
+      &quot;id&quot;: 3187,
+      &quot;token&quot;: &quot; multiple&quot;
+    },
+    {
+      &quot;id&quot;: 583,
+      &quot;token&quot;: &quot; K&quot;
+    },
+    {
+      &quot;id&quot;: 3785,
+      &quot;token&quot;: &quot; advantage&quot;
+    },
+    {
+      &quot;id&quot;: 966,
+      &quot;token&quot;: &quot;arm&quot;
+    },
+    {
+      &quot;id&quot;: 3379,
+      &quot;token&quot;: &quot; Sept&quot;
+    },
+    {
+      &quot;id&quot;: 4682,
+      &quot;token&quot;: &quot; element&quot;
+    },
+    {
+      &quot;id&quot;: 3759,
+      &quot;token&quot;: &quot; consequ&quot;
+    },
+    {
+      &quot;id&quot;: 3632,
+      &quot;token&quot;: &quot; version&quot;
+    },
+    {
+      &quot;id&quot;: 4547,
+      &quot;token&quot;: &quot; remained&quot;
+    },
+    {
+      &quot;id&quot;: 2101,
+      &quot;token&quot;: &quot; ground&quot;
+    },
+    {
+      &quot;id&quot;: 1103,
+      &quot;token&quot;: &quot; during&quot;
+    },
+    {
+      &quot;id&quot;: 232,
+      &quot;token&quot;: &quot;�&quot;
+    },
+    {
+      &quot;id&quot;: 2214,
+      &quot;token&quot;: &quot;fer&quot;
+    },
+    {
+      &quot;id&quot;: 4186,
+      &quot;token&quot;: &quot; therapy&quot;
+    },
+    {
+      &quot;id&quot;: 1095,
+      &quot;token&quot;: &quot;ters&quot;
+    },
+    {
+      &quot;id&quot;: 1482,
+      &quot;token&quot;: &quot;ization&quot;
+    },
+    {
+      &quot;id&quot;: 3575,
+      &quot;token&quot;: &quot;vert&quot;
+    },
+    {
+      &quot;id&quot;: 2460,
+      &quot;token&quot;: &quot; science&quot;
+    },
+    {
+      &quot;id&quot;: 3613,
+      &quot;token&quot;: &quot;aign&quot;
+    },
+    {
+      &quot;id&quot;: 1452,
+      &quot;token&quot;: &quot;ably&quot;
+    },
+    {
+      &quot;id&quot;: 1900,
+      &quot;token&quot;: &quot; la&quot;
+    },
+    {
+      &quot;id&quot;: 3001,
+      &quot;token&quot;: &quot; subst&quot;
+    },
+    {
+      &quot;id&quot;: 2501,
+      &quot;token&quot;: &quot; nature&quot;
+    },
+    {
+      &quot;id&quot;: 715,
+      &quot;token&quot;: &quot;ren&quot;
+    },
+    {
+      &quot;id&quot;: 2967,
+      &quot;token&quot;: &quot; private&quot;
+    },
+    {
+      &quot;id&quot;: 17,
+      &quot;token&quot;: &quot;.&quot;
+    },
+    {
+      &quot;id&quot;: 2616,
+      &quot;token&quot;: &quot; El&quot;
+    },
+    {
+      &quot;id&quot;: 3042,
+      &quot;token&quot;: &quot; standard&quot;
+    },
+    {
+      &quot;id&quot;: 721,
+      &quot;token&quot;: &quot; him&quot;
+    },
+    {
+      &quot;id&quot;: 3856,
+      &quot;token&quot;: &quot; fort&quot;
+    },
+    {
+      &quot;id&quot;: 2738,
+      &quot;token&quot;: &quot; town&quot;
+    },
+    {
+      &quot;id&quot;: 2465,
+      &quot;token&quot;: &quot; Count&quot;
+    },
+    {
+      &quot;id&quot;: 3802,
+      &quot;token&quot;: &quot;uk&quot;
+    },
+    {
+      &quot;id&quot;: 2562,
+      &quot;token&quot;: &quot; coun&quot;
+    },
+    {
+      &quot;id&quot;: 2524,
+      &quot;token&quot;: &quot; offer&quot;
+    },
+    {
+      &quot;id&quot;: 2473,
+      &quot;token&quot;: &quot;rect&quot;
+    },
+    {
+      &quot;id&quot;: 3662,
+      &quot;token&quot;: &quot; offers&quot;
+    },
+    {
+      &quot;id&quot;: 1443,
+      &quot;token&quot;: &quot; 199&quot;
+    },
+    {
+      &quot;id&quot;: 2144,
+      &quot;token&quot;: &quot;        &quot;
+    },
+    {
+      &quot;id&quot;: 4108,
+      &quot;token&quot;: &quot; shop&quot;
+    },
+    {
+      &quot;id&quot;: 4768,
+      &quot;token&quot;: &quot;oving&quot;
+    },
+    {
+      &quot;id&quot;: 1409,
+      &quot;token&quot;: &quot; Con&quot;
+    },
+    {
+      &quot;id&quot;: 1669,
+      &quot;token&quot;: &quot;aken&quot;
+    },
+    {
+      &quot;id&quot;: 1349,
+      &quot;token&quot;: &quot; build&quot;
+    },
+    {
+      &quot;id&quot;: 2880,
+      &quot;token&quot;: &quot;onse&quot;
+    },
+    {
+      &quot;id&quot;: 2657,
+      &quot;token&quot;: &quot; towards&quot;
+    },
+    {
+      &quot;id&quot;: 1572,
+      &quot;token&quot;: &quot;ither&quot;
+    },
+    {
+      &quot;id&quot;: 2907,
+      &quot;token&quot;: &quot; therefore&quot;
+    },
+    {
+      &quot;id&quot;: 4373,
+      &quot;token&quot;: &quot; College&quot;
+    },
+    {
+      &quot;id&quot;: 3323,
+      &quot;token&quot;: &quot;rael&quot;
+    },
+    {
+      &quot;id&quot;: 386,
+      &quot;token&quot;: &quot; 1&quot;
+    },
+    {
+      &quot;id&quot;: 2791,
+      &quot;token&quot;: &quot; stru&quot;
+    },
+    {
+      &quot;id&quot;: 187,
+      &quot;token&quot;: &quot;�&quot;
+    }
+  ],
+  &quot;read_coordinates&quot;: [
+    23,
+    40,
+    113,
+    7,
+    44,
+    75,
+    70,
+    122,
+    33,
+    81,
+    72,
+    59,
+    47,
+    12,
+    62,
+    1,
+    97,
+    61,
+    11,
+    108,
+    76,
+    22,
+    127,
+    125,
+    78,
+    107,
+    5,
+    109,
+    95,
+    55,
+    58,
+    21
+  ],
+  &quot;write_coordinates&quot;: [
+    91,
+    15,
+    54,
+    114,
+    76,
+    123,
+    98,
+    126,
+    66,
+    30,
+    107,
+    72,
+    118,
+    67,
+    109,
+    83,
+    105,
+    62,
+    117,
+    108,
+    56,
+    102,
+    86,
+    70,
+    113,
+    41,
+    74,
+    51,
+    33,
+    61,
+    95,
+    3
+  ]
+}</pre></details>
+<h2 id="block185">Block 185</h2><p>Usage-quantile control; among largest removal effects on screening documents</p><table><tr><th>Pass</th><th>Calls</th><th>Write RMS</th><th>Lexical erasure RMS</th><th>Workspace-read erasure RMS</th><th>Interaction RMS</th><th>Mean-vector power / total</th></tr>
+<tr><td>1</td><td>1358</td><td>0.2550</td><td>0.2484</td><td>0.0345</td><td>0.0147</td><td>0.5766</td></tr>
+<tr><td>2</td><td>780</td><td>0.1540</td><td>0.2489</td><td>0.1320</td><td>0.0476</td><td>0.9165</td></tr>
+<tr><td>3</td><td>780</td><td>0.1304</td><td>0.2398</td><td>0.1601</td><td>0.0588</td><td>0.8622</td></tr>
+<tr><td>4</td><td>768</td><td>0.1142</td><td>0.2337</td><td>0.1823</td><td>0.0675</td><td>0.8012</td></tr>
+</table><p>Frequent current-token contexts, by pass (raw frequency among calls, not enrichment):</p><pre>[
+  [
+    {
+      &quot;token_id&quot;: 15,
+      &quot;token&quot;: &quot;,&quot;,
+      &quot;count&quot;: 803
+    },
+    {
+      &quot;token_id&quot;: 202,
+      &quot;token&quot;: &quot;\n&quot;,
+      &quot;count&quot;: 50
+    },
+    {
+      &quot;token_id&quot;: 350,
+      &quot;token&quot;: &quot; as&quot;,
+      &quot;count&quot;: 18
+    },
+    {
+      &quot;token_id&quot;: 265,
+      &quot;token&quot;: &quot; the&quot;,
+      &quot;count&quot;: 17
+    },
+    {
+      &quot;token_id&quot;: 291,
+      &quot;token&quot;: &quot; to&quot;,
+      &quot;count&quot;: 12
+    },
+    {
+      &quot;token_id&quot;: 444,
+      &quot;token&quot;: &quot;ure&quot;,
+      &quot;count&quot;: 11
+    },
+    {
+      &quot;token_id&quot;: 491,
+      &quot;token&quot;: &quot; “&quot;,
+      &quot;count&quot;: 11
+    },
+    {
+      &quot;token_id&quot;: 413,
+      &quot;token&quot;: &quot; not&quot;,
+      &quot;count&quot;: 10
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 15,
+      &quot;token&quot;: &quot;,&quot;,
+      &quot;count&quot;: 768
+    },
+    {
+      &quot;token_id&quot;: 29,
+      &quot;token&quot;: &quot;:&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;token_id&quot;: 663,
+      &quot;token&quot;: &quot; rec&quot;,
+      &quot;count&quot;: 2
+    },
+    {
+      &quot;token_id&quot;: 413,
+      &quot;token&quot;: &quot; not&quot;,
+      &quot;count&quot;: 1
+    },
+    {
+      &quot;token_id&quot;: 434,
+      &quot;token&quot;: &quot;ould&quot;,
+      &quot;count&quot;: 1
+    },
+    {
+      &quot;token_id&quot;: 719,
+      &quot;token&quot;: &quot;ob&quot;,
+      &quot;count&quot;: 1
+    },
+    {
+      &quot;token_id&quot;: 1299,
+      &quot;token&quot;: &quot; .&quot;,
+      &quot;count&quot;: 1
+    },
+    {
+      &quot;token_id&quot;: 1732,
+      &quot;token&quot;: &quot; tri&quot;,
+      &quot;count&quot;: 1
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 15,
+      &quot;token&quot;: &quot;,&quot;,
+      &quot;count&quot;: 766
+    },
+    {
+      &quot;token_id&quot;: 29,
+      &quot;token&quot;: &quot;:&quot;,
+      &quot;count&quot;: 4
+    },
+    {
+      &quot;token_id&quot;: 413,
+      &quot;token&quot;: &quot; not&quot;,
+      &quot;count&quot;: 2
+    },
+    {
+      &quot;token_id&quot;: 663,
+      &quot;token&quot;: &quot; rec&quot;,
+      &quot;count&quot;: 2
+    },
+    {
+      &quot;token_id&quot;: 434,
+      &quot;token&quot;: &quot;ould&quot;,
+      &quot;count&quot;: 1
+    },
+    {
+      &quot;token_id&quot;: 719,
+      &quot;token&quot;: &quot;ob&quot;,
+      &quot;count&quot;: 1
+    },
+    {
+      &quot;token_id&quot;: 1299,
+      &quot;token&quot;: &quot; .&quot;,
+      &quot;count&quot;: 1
+    },
+    {
+      &quot;token_id&quot;: 1732,
+      &quot;token&quot;: &quot; tri&quot;,
+      &quot;count&quot;: 1
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 15,
+      &quot;token&quot;: &quot;,&quot;,
+      &quot;count&quot;: 757
+    },
+    {
+      &quot;token_id&quot;: 663,
+      &quot;token&quot;: &quot; rec&quot;,
+      &quot;count&quot;: 2
+    },
+    {
+      &quot;token_id&quot;: 3166,
+      &quot;token&quot;: &quot; aware&quot;,
+      &quot;count&quot;: 2
+    },
+    {
+      &quot;token_id&quot;: 29,
+      &quot;token&quot;: &quot;:&quot;,
+      &quot;count&quot;: 1
+    },
+    {
+      &quot;token_id&quot;: 413,
+      &quot;token&quot;: &quot; not&quot;,
+      &quot;count&quot;: 1
+    },
+    {
+      &quot;token_id&quot;: 434,
+      &quot;token&quot;: &quot;ould&quot;,
+      &quot;count&quot;: 1
+    },
+    {
+      &quot;token_id&quot;: 719,
+      &quot;token&quot;: &quot;ob&quot;,
+      &quot;count&quot;: 1
+    },
+    {
+      &quot;token_id&quot;: 1299,
+      &quot;token&quot;: &quot; .&quot;,
+      &quot;count&quot;: 1
+    }
+  ]
+]</pre>
+<p>Fixed-route removal by pass (ΔNLL): [0.00952851064030256, 0.00015395864613765303, 0.00023346255379692594, 0.0003555104031647716]</p>
+<h3>Largest correct-target effects where block was called locally</h3><p>Whole-window/all-pass fixed-route removal: downstream attention effects are included. Examples were selected for large effects; they do not establish a semantic category.</p>
+<pre> and published in English.
+&quot;Those who ignore history are bound to repeat it&quot;
+Edith Stein was one of 6,000, ⟶ &#x27;000&#x27;
+ΔNLL +16.7340; edu</pre>
+<pre> undertake three ambitious projects.
+A branch of the Ford Foundation provided the NAEB an initial grant of $300, ⟶ &#x27;000&#x27;
+ΔNLL +16.7015; edu</pre>
+<pre> who ignore history are bound to repeat it&quot;
+Edith Stein was one of 6,000,000 Jews, and 4,000, ⟶ &#x27;000&#x27;
+ΔNLL +16.0332; edu</pre>
+<pre>lated and published in English.
+&quot;Those who ignore history are bound to repeat it&quot;
+Edith Stein was one of 6, ⟶ &#x27;000&#x27;
+ΔNLL +12.3480; edu</pre>
+<pre> button in Setup Wizard &gt; Activate account to link to First product tab
+1.0.2 – March 15th, ⟶ &#x27; 2016&#x27;
+ΔNLL +10.7012; web</pre>
+<details><summary>Exact lexical addresses and workspace ports</summary><pre>{
+  &quot;lexical_addresses&quot;: [
+    {
+      &quot;id&quot;: 4847,
+      &quot;token&quot;: &quot;ooth&quot;
+    },
+    {
+      &quot;id&quot;: 2525,
+      &quot;token&quot;: &quot; _&quot;
+    },
+    {
+      &quot;id&quot;: 2603,
+      &quot;token&quot;: &quot; Br&quot;
+    },
+    {
+      &quot;id&quot;: 4661,
+      &quot;token&quot;: &quot; yes&quot;
+    },
+    {
+      &quot;id&quot;: 1027,
+      &quot;token&quot;: &quot;ix&quot;
+    },
+    {
+      &quot;id&quot;: 4773,
+      &quot;token&quot;: &quot; generation&quot;
+    },
+    {
+      &quot;id&quot;: 1300,
+      &quot;token&quot;: &quot; Sh&quot;
+    },
+    {
+      &quot;id&quot;: 3740,
+      &quot;token&quot;: &quot;part&quot;
+    },
+    {
+      &quot;id&quot;: 4676,
+      &quot;token&quot;: &quot; Bill&quot;
+    },
+    {
+      &quot;id&quot;: 2464,
+      &quot;token&quot;: &quot; engine&quot;
+    },
+    {
+      &quot;id&quot;: 2497,
+      &quot;token&quot;: &quot; required&quot;
+    },
+    {
+      &quot;id&quot;: 4426,
+      &quot;token&quot;: &quot; techniques&quot;
+    },
+    {
+      &quot;id&quot;: 3229,
+      &quot;token&quot;: &quot; doub&quot;
+    },
+    {
+      &quot;id&quot;: 951,
+      &quot;token&quot;: &quot; count&quot;
+    },
+    {
+      &quot;id&quot;: 2444,
+      &quot;token&quot;: &quot; Sy&quot;
+    },
+    {
+      &quot;id&quot;: 444,
+      &quot;token&quot;: &quot;ure&quot;
+    },
+    {
+      &quot;id&quot;: 3898,
+      &quot;token&quot;: &quot; communication&quot;
+    },
+    {
+      &quot;id&quot;: 494,
+      &quot;token&quot;: &quot; do&quot;
+    },
+    {
+      &quot;id&quot;: 4904,
+      &quot;token&quot;: &quot; Good&quot;
+    },
+    {
+      &quot;id&quot;: 2800,
+      &quot;token&quot;: &quot; affect&quot;
+    },
+    {
+      &quot;id&quot;: 751,
+      &quot;token&quot;: &quot;iss&quot;
+    },
+    {
+      &quot;id&quot;: 3493,
+      &quot;token&quot;: &quot; Cour&quot;
+    },
+    {
+      &quot;id&quot;: 2615,
+      &quot;token&quot;: &quot;ony&quot;
+    },
+    {
+      &quot;id&quot;: 3985,
+      &quot;token&quot;: &quot;Some&quot;
+    },
+    {
+      &quot;id&quot;: 879,
+      &quot;token&quot;: &quot; ear&quot;
+    },
+    {
+      &quot;id&quot;: 4593,
+      &quot;token&quot;: &quot;ogen&quot;
+    },
+    {
+      &quot;id&quot;: 2783,
+      &quot;token&quot;: &quot; thinking&quot;
+    },
+    {
+      &quot;id&quot;: 987,
+      &quot;token&quot;: &quot; does&quot;
+    },
+    {
+      &quot;id&quot;: 307,
+      &quot;token&quot;: &quot;ro&quot;
+    },
+    {
+      &quot;id&quot;: 15,
+      &quot;token&quot;: &quot;,&quot;
+    },
+    {
+      &quot;id&quot;: 4084,
+      &quot;token&quot;: &quot;ciples&quot;
+    },
+    {
+      &quot;id&quot;: 126,
+      &quot;token&quot;: &quot;�&quot;
+    },
+    {
+      &quot;id&quot;: 4702,
+      &quot;token&quot;: &quot;aped&quot;
+    },
+    {
+      &quot;id&quot;: 1271,
+      &quot;token&quot;: &quot; bre&quot;
+    },
+    {
+      &quot;id&quot;: 1507,
+      &quot;token&quot;: &quot; Ph&quot;
+    },
+    {
+      &quot;id&quot;: 4928,
+      &quot;token&quot;: &quot; creation&quot;
+    },
+    {
+      &quot;id&quot;: 1768,
+      &quot;token&quot;: &quot;ream&quot;
+    },
+    {
+      &quot;id&quot;: 395,
+      &quot;token&quot;: &quot;ab&quot;
+    },
+    {
+      &quot;id&quot;: 4009,
+      &quot;token&quot;: &quot; construction&quot;
+    },
+    {
+      &quot;id&quot;: 3591,
+      &quot;token&quot;: &quot; details&quot;
+    },
+    {
+      &quot;id&quot;: 3779,
+      &quot;token&quot;: &quot; enter&quot;
+    },
+    {
+      &quot;id&quot;: 1940,
+      &quot;token&quot;: &quot;unt&quot;
+    },
+    {
+      &quot;id&quot;: 3742,
+      &quot;token&quot;: &quot;oma&quot;
+    },
+    {
+      &quot;id&quot;: 3819,
+      &quot;token&quot;: &quot;equ&quot;
+    },
+    {
+      &quot;id&quot;: 1593,
+      &quot;token&quot;: &quot; At&quot;
+    },
+    {
+      &quot;id&quot;: 2563,
+      &quot;token&quot;: &quot; imag&quot;
+    },
+    {
+      &quot;id&quot;: 3693,
+      &quot;token&quot;: &quot; Africa&quot;
+    },
+    {
+      &quot;id&quot;: 910,
+      &quot;token&quot;: &quot; 200&quot;
+    },
+    {
+      &quot;id&quot;: 3341,
+      &quot;token&quot;: &quot; wrote&quot;
+    },
+    {
+      &quot;id&quot;: 259,
+      &quot;token&quot;: &quot;�&quot;
+    },
+    {
+      &quot;id&quot;: 1459,
+      &quot;token&quot;: &quot; since&quot;
+    },
+    {
+      &quot;id&quot;: 1931,
+      &quot;token&quot;: &quot; crit&quot;
+    },
+    {
+      &quot;id&quot;: 4812,
+      &quot;token&quot;: &quot; conflict&quot;
+    },
+    {
+      &quot;id&quot;: 506,
+      &quot;token&quot;: &quot;ans&quot;
+    },
+    {
+      &quot;id&quot;: 1732,
+      &quot;token&quot;: &quot; tri&quot;
+    },
+    {
+      &quot;id&quot;: 3520,
+      &quot;token&quot;: &quot; London&quot;
+    },
+    {
+      &quot;id&quot;: 4982,
+      &quot;token&quot;: &quot;ipe&quot;
+    },
+    {
+      &quot;id&quot;: 1323,
+      &quot;token&quot;: &quot; gener&quot;
+    },
+    {
+      &quot;id&quot;: 3763,
+      &quot;token&quot;: &quot;itte&quot;
+    },
+    {
+      &quot;id&quot;: 4035,
+      &quot;token&quot;: &quot; overall&quot;
+    },
+    {
+      &quot;id&quot;: 3398,
+      &quot;token&quot;: &quot; costs&quot;
+    },
+    {
+      &quot;id&quot;: 2532,
+      &quot;token&quot;: &quot; arg&quot;
+    },
+    {
+      &quot;id&quot;: 2599,
+      &quot;token&quot;: &quot; Su&quot;
+    },
+    {
+      &quot;id&quot;: 4599,
+      &quot;token&quot;: &quot; historical&quot;
+    }
+  ],
+  &quot;read_coordinates&quot;: [
+    64,
+    91,
+    6,
+    122,
+    72,
+    52,
+    48,
+    98,
+    26,
+    65,
+    7,
+    117,
+    93,
+    8,
+    11,
+    116,
+    54,
+    82,
+    16,
+    14,
+    106,
+    19,
+    56,
+    113,
+    107,
+    92,
+    94,
+    12,
+    4,
+    36,
+    118,
+    81
+  ],
+  &quot;write_coordinates&quot;: [
+    4,
+    75,
+    18,
+    96,
+    126,
+    44,
+    0,
+    52,
+    24,
+    90,
+    48,
+    10,
+    100,
+    107,
+    33,
+    66,
+    21,
+    78,
+    23,
+    76,
+    28,
+    49,
+    50,
+    61,
+    45,
+    30,
+    20,
+    7,
+    62,
+    8,
+    109,
+    123
+  ]
+}</pre></details>
+<h2 id="block106">Block 106</h2><p>Usage-quantile control; most negative removal effect on screening documents</p><table><tr><th>Pass</th><th>Calls</th><th>Write RMS</th><th>Lexical erasure RMS</th><th>Workspace-read erasure RMS</th><th>Interaction RMS</th><th>Mean-vector power / total</th></tr>
+<tr><td>1</td><td>305</td><td>0.1916</td><td>0.1901</td><td>0.0128</td><td>0.0035</td><td>0.0293</td></tr>
+<tr><td>2</td><td>389</td><td>0.0671</td><td>0.0596</td><td>0.0366</td><td>0.0054</td><td>0.0608</td></tr>
+<tr><td>3</td><td>393</td><td>0.0698</td><td>0.0586</td><td>0.0450</td><td>0.0067</td><td>0.0619</td></tr>
+<tr><td>4</td><td>399</td><td>0.0709</td><td>0.0534</td><td>0.0544</td><td>0.0075</td><td>0.0728</td></tr>
+</table><p>Frequent current-token contexts, by pass (raw frequency among calls, not enrichment):</p><pre>[
+  [
+    {
+      &quot;token_id&quot;: 423,
+      &quot;token&quot;: &quot; R&quot;,
+      &quot;count&quot;: 19
+    },
+    {
+      &quot;token_id&quot;: 15,
+      &quot;token&quot;: &quot;,&quot;,
+      &quot;count&quot;: 16
+    },
+    {
+      &quot;token_id&quot;: 17,
+      &quot;token&quot;: &quot;.&quot;,
+      &quot;count&quot;: 15
+    },
+    {
+      &quot;token_id&quot;: 77,
+      &quot;token&quot;: &quot;j&quot;,
+      &quot;count&quot;: 9
+    },
+    {
+      &quot;token_id&quot;: 971,
+      &quot;token&quot;: &quot; think&quot;,
+      &quot;count&quot;: 9
+    },
+    {
+      &quot;token_id&quot;: 71,
+      &quot;token&quot;: &quot;d&quot;,
+      &quot;count&quot;: 8
+    },
+    {
+      &quot;token_id&quot;: 265,
+      &quot;token&quot;: &quot; the&quot;,
+      &quot;count&quot;: 8
+    },
+    {
+      &quot;token_id&quot;: 691,
+      &quot;token&quot;: &quot; 3&quot;,
+      &quot;count&quot;: 7
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 17,
+      &quot;token&quot;: &quot;.&quot;,
+      &quot;count&quot;: 124
+    },
+    {
+      &quot;token_id&quot;: 355,
+      &quot;token&quot;: &quot; M&quot;,
+      &quot;count&quot;: 37
+    },
+    {
+      &quot;token_id&quot;: 15,
+      &quot;token&quot;: &quot;,&quot;,
+      &quot;count&quot;: 31
+    },
+    {
+      &quot;token_id&quot;: 73,
+      &quot;token&quot;: &quot;f&quot;,
+      &quot;count&quot;: 16
+    },
+    {
+      &quot;token_id&quot;: 282,
+      &quot;token&quot;: &quot; p&quot;,
+      &quot;count&quot;: 13
+    },
+    {
+      &quot;token_id&quot;: 423,
+      &quot;token&quot;: &quot; R&quot;,
+      &quot;count&quot;: 13
+    },
+    {
+      &quot;token_id&quot;: 1187,
+      &quot;token&quot;: &quot;less&quot;,
+      &quot;count&quot;: 9
+    },
+    {
+      &quot;token_id&quot;: 1092,
+      &quot;token&quot;: &quot; say&quot;,
+      &quot;count&quot;: 7
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 17,
+      &quot;token&quot;: &quot;.&quot;,
+      &quot;count&quot;: 130
+    },
+    {
+      &quot;token_id&quot;: 355,
+      &quot;token&quot;: &quot; M&quot;,
+      &quot;count&quot;: 38
+    },
+    {
+      &quot;token_id&quot;: 15,
+      &quot;token&quot;: &quot;,&quot;,
+      &quot;count&quot;: 32
+    },
+    {
+      &quot;token_id&quot;: 73,
+      &quot;token&quot;: &quot;f&quot;,
+      &quot;count&quot;: 17
+    },
+    {
+      &quot;token_id&quot;: 282,
+      &quot;token&quot;: &quot; p&quot;,
+      &quot;count&quot;: 13
+    },
+    {
+      &quot;token_id&quot;: 423,
+      &quot;token&quot;: &quot; R&quot;,
+      &quot;count&quot;: 13
+    },
+    {
+      &quot;token_id&quot;: 1187,
+      &quot;token&quot;: &quot;less&quot;,
+      &quot;count&quot;: 8
+    },
+    {
+      &quot;token_id&quot;: 1092,
+      &quot;token&quot;: &quot; say&quot;,
+      &quot;count&quot;: 7
+    }
+  ],
+  [
+    {
+      &quot;token_id&quot;: 17,
+      &quot;token&quot;: &quot;.&quot;,
+      &quot;count&quot;: 136
+    },
+    {
+      &quot;token_id&quot;: 355,
+      &quot;token&quot;: &quot; M&quot;,
+      &quot;count&quot;: 40
+    },
+    {
+      &quot;token_id&quot;: 15,
+      &quot;token&quot;: &quot;,&quot;,
+      &quot;count&quot;: 34
+    },
+    {
+      &quot;token_id&quot;: 73,
+      &quot;token&quot;: &quot;f&quot;,
+      &quot;count&quot;: 16
+    },
+    {
+      &quot;token_id&quot;: 282,
+      &quot;token&quot;: &quot; p&quot;,
+      &quot;count&quot;: 13
+    },
+    {
+      &quot;token_id&quot;: 423,
+      &quot;token&quot;: &quot; R&quot;,
+      &quot;count&quot;: 13
+    },
+    {
+      &quot;token_id&quot;: 1187,
+      &quot;token&quot;: &quot;less&quot;,
+      &quot;count&quot;: 8
+    },
+    {
+      &quot;token_id&quot;: 1092,
+      &quot;token&quot;: &quot; say&quot;,
+      &quot;count&quot;: 7
+    }
+  ]
+]</pre>
+<p>Fixed-route removal by pass (ΔNLL): [0.0018954907124680176, 6.71497123221343e-05, 8.076275898929453e-05, 0.00010831575533529759]</p>
+<h3>Largest correct-target effects where block was called locally</h3><p>Whole-window/all-pass fixed-route removal: downstream attention effects are included. Examples were selected for large effects; they do not establish a semantic category.</p>
+<pre> not go there only to fetch the rings. It even seemed that these were not enough for them. They also wanted us to make them other jew ⟶ &#x27;els&#x27;
+ΔNLL +7.0987; edu</pre>
+<pre>, they had a Vezina Trophy candidate in Craig Anderson between the pipes and they were still in the bottom ⟶ &#x27; half&#x27;
+ΔNLL +4.8123; web</pre>
+<pre> earth “significant damage.”
+“We have to think ⟶ &#x27; about&#x27;
+ΔNLL +4.0648; web</pre>
+<pre> fit the 2mm cords they are sold for… but no.. they were wayyyy too big and the cords kept coming out, regardless ⟶ &#x27; of&#x27;
+ΔNLL +3.4659; web</pre>
+<pre>said, by the ecstasy of the grandfather. A sort of flourish of trumpets
+went on in the R ⟶ &#x27;ue&#x27;
+ΔNLL +3.1751; books</pre>
+<details><summary>Exact lexical addresses and workspace ports</summary><pre>{
+  &quot;lexical_addresses&quot;: [
+    {
+      &quot;id&quot;: 4720,
+      &quot;token&quot;: &quot; daughter&quot;
+    },
+    {
+      &quot;id&quot;: 1967,
+      &quot;token&quot;: &quot; five&quot;
+    },
+    {
+      &quot;id&quot;: 2606,
+      &quot;token&quot;: &quot; weight&quot;
+    },
+    {
+      &quot;id&quot;: 687,
+      &quot;token&quot;: &quot;ons&quot;
+    },
+    {
+      &quot;id&quot;: 934,
+      &quot;token&quot;: &quot; though&quot;
+    },
+    {
+      &quot;id&quot;: 848,
+      &quot;token&quot;: &quot;ew&quot;
+    },
+    {
+      &quot;id&quot;: 1414,
+      &quot;token&quot;: &quot;ior&quot;
+    },
+    {
+      &quot;id&quot;: 4607,
+      &quot;token&quot;: &quot; 2014&quot;
+    },
+    {
+      &quot;id&quot;: 77,
+      &quot;token&quot;: &quot;j&quot;
+    },
+    {
+      &quot;id&quot;: 1802,
+      &quot;token&quot;: &quot; foc&quot;
+    },
+    {
+      &quot;id&quot;: 3728,
+      &quot;token&quot;: &quot; mist&quot;
+    },
+    {
+      &quot;id&quot;: 3730,
+      &quot;token&quot;: &quot; constit&quot;
+    },
+    {
+      &quot;id&quot;: 2382,
+      &quot;token&quot;: &quot;ude&quot;
+    },
+    {
+      &quot;id&quot;: 4122,
+      &quot;token&quot;: &quot; challenge&quot;
+    },
+    {
+      &quot;id&quot;: 971,
+      &quot;token&quot;: &quot; think&quot;
+    },
+    {
+      &quot;id&quot;: 216,
+      &quot;token&quot;: &quot;\u0018&quot;
+    },
+    {
+      &quot;id&quot;: 4980,
+      &quot;token&quot;: &quot; leadership&quot;
+    },
+    {
+      &quot;id&quot;: 3954,
+      &quot;token&quot;: &quot;ube&quot;
+    },
+    {
+      &quot;id&quot;: 1855,
+      &quot;token&quot;: &quot;stit&quot;
+    },
+    {
+      &quot;id&quot;: 3989,
+      &quot;token&quot;: &quot; African&quot;
+    },
+    {
+      &quot;id&quot;: 2753,
+      &quot;token&quot;: &quot; takes&quot;
+    },
+    {
+      &quot;id&quot;: 2566,
+      &quot;token&quot;: &quot; road&quot;
+    },
+    {
+      &quot;id&quot;: 71,
+      &quot;token&quot;: &quot;d&quot;
+    },
+    {
+      &quot;id&quot;: 2178,
+      &quot;token&quot;: &quot;ster&quot;
+    },
+    {
+      &quot;id&quot;: 4129,
+      &quot;token&quot;: &quot; 27&quot;
+    },
+    {
+      &quot;id&quot;: 4673,
+      &quot;token&quot;: &quot;gery&quot;
+    },
+    {
+      &quot;id&quot;: 84,
+      &quot;token&quot;: &quot;q&quot;
+    },
+    {
+      &quot;id&quot;: 2352,
+      &quot;token&quot;: &quot; regard&quot;
+    },
+    {
+      &quot;id&quot;: 4069,
+      &quot;token&quot;: &quot;iot&quot;
+    },
+    {
+      &quot;id&quot;: 4530,
+      &quot;token&quot;: &quot;raw&quot;
+    },
+    {
+      &quot;id&quot;: 3738,
+      &quot;token&quot;: &quot;ibrary&quot;
+    },
+    {
+      &quot;id&quot;: 691,
+      &quot;token&quot;: &quot; 3&quot;
+    },
+    {
+      &quot;id&quot;: 962,
+      &quot;token&quot;: &quot; ref&quot;
+    },
+    {
+      &quot;id&quot;: 1272,
+      &quot;token&quot;: &quot;uss&quot;
+    },
+    {
+      &quot;id&quot;: 4054,
+      &quot;token&quot;: &quot; thousands&quot;
+    },
+    {
+      &quot;id&quot;: 1710,
+      &quot;token&quot;: &quot;There&quot;
+    },
+    {
+      &quot;id&quot;: 440,
+      &quot;token&quot;: &quot;el&quot;
+    },
+    {
+      &quot;id&quot;: 423,
+      &quot;token&quot;: &quot; R&quot;
+    },
+    {
+      &quot;id&quot;: 348,
+      &quot;token&quot;: &quot;ll&quot;
+    },
+    {
+      &quot;id&quot;: 3563,
+      &quot;token&quot;: &quot; girl&quot;
+    },
+    {
+      &quot;id&quot;: 4745,
+      &quot;token&quot;: &quot; 80&quot;
+    },
+    {
+      &quot;id&quot;: 914,
+      &quot;token&quot;: &quot; being&quot;
+    },
+    {
+      &quot;id&quot;: 4752,
+      &quot;token&quot;: &quot; Lat&quot;
+    },
+    {
+      &quot;id&quot;: 4989,
+      &quot;token&quot;: &quot; creative&quot;
+    },
+    {
+      &quot;id&quot;: 225,
+      &quot;token&quot;: &quot;&quot;
+    },
+    {
+      &quot;id&quot;: 4639,
+      &quot;token&quot;: &quot; remark&quot;
+    },
+    {
+      &quot;id&quot;: 1140,
+      &quot;token&quot;: &quot;be&quot;
+    },
+    {
+      &quot;id&quot;: 1319,
+      &quot;token&quot;: &quot;ently&quot;
+    },
+    {
+      &quot;id&quot;: 1104,
+      &quot;token&quot;: &quot; ret&quot;
+    },
+    {
+      &quot;id&quot;: 1681,
+      &quot;token&quot;: &quot;…&quot;
+    },
+    {
+      &quot;id&quot;: 4397,
+      &quot;token&quot;: &quot; Henry&quot;
+    },
+    {
+      &quot;id&quot;: 3137,
+      &quot;token&quot;: &quot; safety&quot;
+    },
+    {
+      &quot;id&quot;: 2847,
+      &quot;token&quot;: &quot;pped&quot;
+    },
+    {
+      &quot;id&quot;: 4646,
+      &quot;token&quot;: &quot; Thus&quot;
+    },
+    {
+      &quot;id&quot;: 1984,
+      &quot;token&quot;: &quot; create&quot;
+    },
+    {
+      &quot;id&quot;: 1173,
+      &quot;token&quot;: &quot;stand&quot;
+    },
+    {
+      &quot;id&quot;: 2500,
+      &quot;token&quot;: &quot; reading&quot;
+    },
+    {
+      &quot;id&quot;: 3203,
+      &quot;token&quot;: &quot;aches&quot;
+    },
+    {
+      &quot;id&quot;: 4318,
+      &quot;token&quot;: &quot; fuel&quot;
+    },
+    {
+      &quot;id&quot;: 4610,
+      &quot;token&quot;: &quot;his&quot;
+    },
+    {
+      &quot;id&quot;: 4289,
+      &quot;token&quot;: &quot; bottom&quot;
+    },
+    {
+      &quot;id&quot;: 4343,
+      &quot;token&quot;: &quot; coast&quot;
+    },
+    {
+      &quot;id&quot;: 3940,
+      &quot;token&quot;: &quot; 2008&quot;
+    },
+    {
+      &quot;id&quot;: 1428,
+      &quot;token&quot;: &quot;ential&quot;
+    }
+  ],
+  &quot;read_coordinates&quot;: [
+    46,
+    1,
+    79,
+    4,
+    73,
+    34,
+    6,
+    16,
+    60,
+    3,
+    102,
+    61,
+    59,
+    50,
+    12,
+    29,
+    104,
+    64,
+    57,
+    91,
+    106,
+    9,
+    38,
+    2,
+    17,
+    33,
+    107,
+    72,
+    96,
+    67,
+    80,
+    100
+  ],
+  &quot;write_coordinates&quot;: [
+    49,
+    72,
+    23,
+    5,
+    16,
+    103,
+    75,
+    18,
+    33,
+    68,
+    105,
+    47,
+    94,
+    66,
+    50,
+    13,
+    14,
+    76,
+    67,
+    91,
+    38,
+    71,
+    7,
+    89,
+    73,
+    99,
+    15,
+    40,
+    24,
+    51,
+    43,
+    48
+  ]
+}</pre></details>
+<p>Machine-readable details: <a href="results.json">results.json</a>, <a href="screen.csv">all-block screen.csv</a>. Hashes and method checks are in results.json.</p>

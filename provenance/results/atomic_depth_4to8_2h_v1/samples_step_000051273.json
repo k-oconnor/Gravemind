@@ -1,0 +1,73 @@
+{
+  "step": 51273,
+  "samples": {
+    "1": [
+      {
+        "prompt": "The purpose of a map is to",
+        "continuation": " the same as the most common sense of and the other hand, and the same thing.\nThe first thing that is the most important thing that is the most important thing to do with the same way of life.\nThe first step is to be a new study of the first time of the world.\nThe first",
+        "eos": false
+      },
+      {
+        "prompt": "The old man",
+        "continuation": ", and the same thing.\n\n\u201cI\u2019m not going to be a good idea,\u201d said the \u201cfree, \u201cI\u2019m not a good-free, but I\u2019m not going to be a good idea to be a good idea to be a good idea to be a good idea to",
+        "eos": false
+      },
+      {
+        "prompt": "She picked up the cup and",
+        "continuation": " the\nsayer, and the\nsayer,\nand\nthere of the\nsurprisingly,\nand\ncommon\nof\nthe\nthere of the\nsome of the\nfree,\nand\ncommon\nof\nthe\nthere",
+        "eos": false
+      }
+    ],
+    "2": [
+      {
+        "prompt": "The purpose of a map is to",
+        "continuation": " the first time of the first time.\nThe first time of the first time, the first time of the year, the first time of the year, the first time of the year, the first time of the year, the first time of the year, the first time of the year, the first time of the",
+        "eos": false
+      },
+      {
+        "prompt": "The old man",
+        "continuation": ", the most importantly, the most common sense of and the people of the world.\nThe most important thing is to be a good idea that the most important thing is to be a good idea to be a good idea to the world.\nThe most important thing is to be a good idea to the best way",
+        "eos": false
+      },
+      {
+        "prompt": "She picked up the cup and",
+        "continuation": " the phenomenon of the phenomena.\nThen the most common of the world is a great deal of the world.\nThe most important thing is to be a good idea to be a good idea to the world.\nThe most important thing is to be a good idea to the best way",
+        "eos": false
+      }
+    ],
+    "4": [
+      {
+        "prompt": "The purpose of a map is to",
+        "continuation": " be used to determine the use of the data.\nThe data is used to determine the data that the data is used to determine the data.\nThe data is used to determine the data to determine the data.\nThe data is used to determine the data analysis of data.\nThe data is used to determine the",
+        "eos": false
+      },
+      {
+        "prompt": "The old man",
+        "continuation": ", the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time",
+        "eos": false
+      },
+      {
+        "prompt": "She picked up the cup and",
+        "continuation": " the bread.\nThe first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time",
+        "eos": false
+      }
+    ],
+    "8": [
+      {
+        "prompt": "The purpose of a map is to",
+        "continuation": " be used in the form of the text.ations.\nThe original version of the text.ations.\nThe original version of the text.\nThe original version of the text.\nThe original version of the text.\nThe original version of the text.ms.\nThe original version of the text.\n",
+        "eos": false
+      },
+      {
+        "prompt": "The old man",
+        "continuation": "usul and the piano, the piano, and the piano, and the piano, and the piano, and the piano.\nThe pivota the piano of the piano.\nThe pivota the piano of",
+        "eos": false
+      },
+      {
+        "prompt": "She picked up the cup and",
+        "continuation": " then, and then, and with the\nfour\ntook\ntwo\ntwo\ntwo\ntwo\ntwo\ntwo\ntwo\nthem\nthere\ntwo\nthere\ntwo\ntheir\nlast\ntwo\ntheir\nl",
+        "eos": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "prompt": "The purpose of a map is to",
+    "continuation": " the the the the the the the the most of the the the most of the the the most of the the the most of the the the most of the the the most of the the the most of the the the most of the the the most of the the the most of the the the most of the the the most",
+    "eos": false
+  },
+  {
+    "prompt": "The old man",
+    "continuation": ", the the the first of the first of the first of the the the the first of the first of the first of the first of the first of the most the most the most the most the most the most the the most the most the most the most the most the most the most the most the most the most the",
+    "eos": false
+  },
+  {
+    "prompt": "She picked up the cup and",
+    "continuation": " the first.\nIs, the first, and the the first of the first of the first of the first of the first of the first of the the the first of the most the first of the most the first of the most the most of the most the most of the the most of the most the most of",
+    "eos": false
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "checkpoint_step": 4904,
+  "checkpoint_tokens": 10043392,
+  "active_seconds": 120.01600000000326,
+  "fresh_start": true,
+  "optimizer_state_entries": 15,
+  "routing_dispatch_count": 40173568,
+  "manifest_sha256": "958c955fdd61412d85647cfd16c39ae3c92f5581f8beca54c1c39f8ad8a5c1a5"
+}

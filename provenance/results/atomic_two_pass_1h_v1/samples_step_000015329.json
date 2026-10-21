@@ -1,0 +1,39 @@
+{
+  "step": 15329,
+  "samples": {
+    "one_pass": [
+      {
+        "prompt": "The purpose of a map is to",
+        "continuation": " the same.\nThe first step is to be a new way of the first time of the world.\nThe first step is to be a new way of the first time of the world.\nThe first step is to be a new way of the first time of the first time, the first time of the first",
+        "eos": false
+      },
+      {
+        "prompt": "The old man",
+        "continuation": ", the most importantly, the most common of the world, and the world is the most important thing to do with the world.\nThe most important thing is to be a good idea of the world.\nThe first thing that is to be a good idea of the world\u2019s largest-free, and",
+        "eos": false
+      },
+      {
+        "prompt": "She picked up the cup and",
+        "continuation": " the phenomenon of the world.\nThe first time of the world is a great deal of the world.\nThe first step is to be a very important thing to do with the body.\nThe first step is to be a very important to the body.\nThe first step is to be a very",
+        "eos": false
+      }
+    ],
+    "full_two": [
+      {
+        "prompt": "The purpose of a map is to",
+        "continuation": " be used to be used to be used to be used to determine the same.\nThe first step is to be used to determine the same.\nThe first step is to be used to determine the correct of the brain.\nThe brain is a specific brain.\nThe brain is a very important to the brain is",
+        "eos": false
+      },
+      {
+        "prompt": "The old man",
+        "continuation": " who are not only to the same thing that is the most important thing that is to be a good idea that the idea of the world is that the most important thing is that is that is that is that is that is that is not only to the most important to the most common in the world is that the most common",
+        "eos": false
+      },
+      {
+        "prompt": "She picked up the cup and",
+        "continuation": " the eggs of the eggs.\nThe eggs of eggs are also used to eggs, and eggs in eggs.\nThe eggs of eggs, eggs, eggs, eggs, eggs, eggs, eggs, eggs, eggs, eggs,",
+        "eos": false
+      }
+    ]
+  }
+}

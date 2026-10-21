@@ -1,0 +1,429 @@
+{
+  "schema": 1,
+  "source_manifest_sha256": "73bdd64b1f1353ad1ba546cc8e5ecc5b7be411ad149a8596da219eb27d75c7a7",
+  "script_sha256": "dc4b1913417f65afeca59fdf2c4a1ce0cfc419f3d181e77cec56fddbe9dbccf4",
+  "scope": "Frozen checkpoint audit on 64 validation windows / 8192 targets; no training or held-out test reevaluation",
+  "timings": [
+    {
+      "arm": "routed",
+      "train_validation_seconds": 33.84703639999498,
+      "arm_total_seconds": 35.565458600001875,
+      "target_tokens_per_second": 30979.846731873862,
+      "peak_allocated_mib": 373.6865234375,
+      "training_targets": 1048576,
+      "parameters": 2485672,
+      "trainable_parameters": 2485672
+    },
+    {
+      "arm": "one_pass",
+      "train_validation_seconds": 12.019561799999792,
+      "arm_total_seconds": 12.998042399995029,
+      "target_tokens_per_second": 87239.1204810826,
+      "peak_allocated_mib": 231.7119140625,
+      "training_targets": 1048576,
+      "parameters": 2485672,
+      "trainable_parameters": 2485672
+    },
+    {
+      "arm": "fixed",
+      "train_validation_seconds": 30.531093399971724,
+      "arm_total_seconds": 32.17955979995895,
+      "target_tokens_per_second": 34344.52825724778,
+      "peak_allocated_mib": 369.86962890625,
+      "training_targets": 1048576,
+      "parameters": 2485672,
+      "trainable_parameters": 2312328
+    },
+    {
+      "arm": "dense",
+      "train_validation_seconds": 13.235719499993138,
+      "arm_total_seconds": 13.937561600003392,
+      "target_tokens_per_second": 79223.19598874422,
+      "peak_allocated_mib": 204.94580078125,
+      "training_targets": 1048576,
+      "parameters": 2485688,
+      "trainable_parameters": 2485688
+    }
+  ],
+  "unigram_validation_nll": 6.542644339537423,
+  "arms": {
+    "routed": {
+      "noop_max_logit_gap": 0.0,
+      "conditions": {
+        "baseline": {
+          "nll": 6.207491755485535,
+          "targets": 8192,
+          "delta_nll": 0.0
+        },
+        "cached_routes_noop": {
+          "nll": 6.207491755485535,
+          "targets": 8192,
+          "delta_nll": 0.0
+        },
+        "no_lexical_frozen_routes": {
+          "nll": 6.217375040054321,
+          "targets": 8192,
+          "delta_nll": 0.009883284568786621
+        },
+        "no_workspace_reads_frozen_routes": {
+          "nll": 6.852822005748749,
+          "targets": 8192,
+          "delta_nll": 0.6453302502632141
+        },
+        "no_lexical_dynamic_routes": {
+          "nll": 6.21994411945343,
+          "targets": 8192,
+          "delta_nll": 0.012452363967895508
+        }
+      },
+      "passes": [
+        {
+          "executed_blocks_with_current_token": 0.360748291015625,
+          "executed_blocks_with_any_local_token": 0.996917724609375,
+          "weight_on_blocks_with_local_token": 0.9992251843214035,
+          "mean_expert_update_norm": 0.04731539823114872,
+          "mean_input_workspace_norm": 0.22246655821800232,
+          "mean_attention_update_norm": 5.020301908254623,
+          "mean_workspace_write_coverage": 0.6834373474121094,
+          "used_blocks": 192,
+          "top10_share": 0.14483642578125,
+          "top10_block_ids": [
+            154,
+            84,
+            23,
+            50,
+            148,
+            115,
+            191,
+            85,
+            96,
+            20
+          ],
+          "routing_entropy_effective_blocks": 169.9458458135319,
+          "current_token_available_by_frequency": {
+            "rare": {
+              "fraction": 0.954337899543379,
+              "positions": 219
+            },
+            "middle": {
+              "fraction": 0.9354545454545454,
+              "positions": 1100
+            },
+            "frequent": {
+              "fraction": 0.8868034337261749,
+              "positions": 6873
+            }
+          }
+        },
+        {
+          "executed_blocks_with_current_token": 0.02130126953125,
+          "executed_blocks_with_any_local_token": 0.040557861328125,
+          "weight_on_blocks_with_local_token": 0.03903487080242485,
+          "mean_expert_update_norm": 1.3538193851709366,
+          "mean_input_workspace_norm": 5.035393983125687,
+          "mean_attention_update_norm": 6.474872350692749,
+          "mean_workspace_write_coverage": 0.6886062622070312,
+          "used_blocks": 166,
+          "top10_share": 0.55999755859375,
+          "top10_block_ids": [
+            8,
+            71,
+            16,
+            97,
+            38,
+            6,
+            84,
+            80,
+            79,
+            113
+          ],
+          "routing_entropy_effective_blocks": 35.6198675562619,
+          "current_token_available_by_frequency": {
+            "rare": {
+              "fraction": 0.0502283105022831,
+              "positions": 219
+            },
+            "middle": {
+              "fraction": 0.04909090909090909,
+              "positions": 1100
+            },
+            "frequent": {
+              "fraction": 0.09166302924487124,
+              "positions": 6873
+            }
+          }
+        },
+        {
+          "executed_blocks_with_current_token": 0.023895263671875,
+          "executed_blocks_with_any_local_token": 0.044281005859375,
+          "weight_on_blocks_with_local_token": 0.042298219865188,
+          "mean_expert_update_norm": 2.5886788070201874,
+          "mean_input_workspace_norm": 9.431431770324707,
+          "mean_attention_update_norm": 4.120713084936142,
+          "mean_workspace_write_coverage": 0.6820049285888672,
+          "used_blocks": 160,
+          "top10_share": 0.625885009765625,
+          "top10_block_ids": [
+            8,
+            71,
+            84,
+            16,
+            79,
+            97,
+            136,
+            113,
+            30,
+            38
+          ],
+          "routing_entropy_effective_blocks": 28.775814040399652,
+          "current_token_available_by_frequency": {
+            "rare": {
+              "fraction": 0.0502283105022831,
+              "positions": 219
+            },
+            "middle": {
+              "fraction": 0.053636363636363635,
+              "positions": 1100
+            },
+            "frequent": {
+              "fraction": 0.10112032591299287,
+              "positions": 6873
+            }
+          }
+        }
+      ],
+      "train_frequency_cutoffs": {
+        "rare_at_most": 237.75,
+        "frequent_at_least": 769.0
+      },
+      "checkpoint_sha256": "ef2cf41997bf21ecfa6fbca342ca5d4c896ca13219963aedccaa908c7f374a8e"
+    },
+    "one_pass": {
+      "noop_max_logit_gap": 0.0,
+      "conditions": {
+        "baseline": {
+          "nll": 6.180653750896454,
+          "targets": 8192,
+          "delta_nll": 0.0
+        },
+        "cached_routes_noop": {
+          "nll": 6.180653750896454,
+          "targets": 8192,
+          "delta_nll": 0.0
+        },
+        "no_lexical_frozen_routes": {
+          "nll": 6.504698038101196,
+          "targets": 8192,
+          "delta_nll": 0.32404428720474243
+        },
+        "no_workspace_reads_frozen_routes": {
+          "nll": 6.180459678173065,
+          "targets": 8192,
+          "delta_nll": -0.00019407272338867188
+        },
+        "no_lexical_dynamic_routes": {
+          "nll": 6.504698038101196,
+          "targets": 8192,
+          "delta_nll": 0.32404428720474243
+        }
+      },
+      "passes": [
+        {
+          "executed_blocks_with_current_token": 0.39874267578125,
+          "executed_blocks_with_any_local_token": 0.996917724609375,
+          "weight_on_blocks_with_local_token": 0.9992352463304996,
+          "mean_expert_update_norm": 0.06305005098693073,
+          "mean_input_workspace_norm": 0.21445846557617188,
+          "mean_attention_update_norm": 2.8661978989839554,
+          "mean_workspace_write_coverage": 0.6836776733398438,
+          "used_blocks": 192,
+          "top10_share": 0.14447021484375,
+          "top10_block_ids": [
+            23,
+            154,
+            115,
+            148,
+            191,
+            36,
+            185,
+            56,
+            189,
+            45
+          ],
+          "routing_entropy_effective_blocks": 173.03836079031998,
+          "current_token_available_by_frequency": {
+            "rare": {
+              "fraction": 0.9680365296803652,
+              "positions": 219
+            },
+            "middle": {
+              "fraction": 0.9427272727272727,
+              "positions": 1100
+            },
+            "frequent": {
+              "fraction": 0.938018332605849,
+              "positions": 6873
+            }
+          }
+        }
+      ],
+      "train_frequency_cutoffs": {
+        "rare_at_most": 237.75,
+        "frequent_at_least": 769.0
+      },
+      "checkpoint_sha256": "0a7cb39f9b7ceb315c7f3497e2344817147e27b7a75991256d0a7586d38de344"
+    },
+    "fixed": {
+      "noop_max_logit_gap": 0.0,
+      "conditions": {
+        "baseline": {
+          "nll": 6.482298016548157,
+          "targets": 8192,
+          "delta_nll": 0.0
+        },
+        "cached_routes_noop": {
+          "nll": 6.482298016548157,
+          "targets": 8192,
+          "delta_nll": 0.0
+        },
+        "no_lexical_frozen_routes": {
+          "nll": 6.513295531272888,
+          "targets": 8192,
+          "delta_nll": 0.030997514724731445
+        },
+        "no_workspace_reads_frozen_routes": {
+          "nll": 6.491466522216797,
+          "targets": 8192,
+          "delta_nll": 0.009168505668640137
+        },
+        "no_lexical_dynamic_routes": {
+          "nll": 6.513295531272888,
+          "targets": 8192,
+          "delta_nll": 0.030997514724731445
+        }
+      },
+      "passes": [
+        {
+          "executed_blocks_with_current_token": 0.346923828125,
+          "executed_blocks_with_any_local_token": 0.996917724609375,
+          "weight_on_blocks_with_local_token": 0.996917724609375,
+          "mean_expert_update_norm": 0.044128077337518334,
+          "mean_input_workspace_norm": 0.22026821970939636,
+          "mean_attention_update_norm": 1.7376156747341156,
+          "mean_workspace_write_coverage": 0.6831645965576172,
+          "used_blocks": 192,
+          "top10_share": 0.2237548828125,
+          "top10_block_ids": [
+            191,
+            20,
+            23,
+            185,
+            84,
+            115,
+            50,
+            154,
+            148,
+            183
+          ],
+          "routing_entropy_effective_blocks": 148.32249088741779,
+          "current_token_available_by_frequency": {
+            "rare": {
+              "fraction": 0.9497716894977168,
+              "positions": 219
+            },
+            "middle": {
+              "fraction": 0.9618181818181818,
+              "positions": 1100
+            },
+            "frequent": {
+              "fraction": 0.9614433289684272,
+              "positions": 6873
+            }
+          }
+        },
+        {
+          "executed_blocks_with_current_token": 0.013763427734375,
+          "executed_blocks_with_any_local_token": 0.037994384765625,
+          "weight_on_blocks_with_local_token": 0.037994384765625,
+          "mean_expert_update_norm": 0.0443002434913069,
+          "mean_input_workspace_norm": 1.762085497379303,
+          "mean_attention_update_norm": 9.939635694026947,
+          "mean_workspace_write_coverage": 0.6836452484130859,
+          "used_blocks": 192,
+          "top10_share": 0.06597900390625,
+          "top10_block_ids": [
+            43,
+            7,
+            44,
+            45,
+            6,
+            9,
+            8,
+            46,
+            88,
+            178
+          ],
+          "routing_entropy_effective_blocks": 191.0035362945439,
+          "current_token_available_by_frequency": {
+            "rare": {
+              "fraction": 0.0730593607305936,
+              "positions": 219
+            },
+            "middle": {
+              "fraction": 0.042727272727272725,
+              "positions": 1100
+            },
+            "frequent": {
+              "fraction": 0.0564527862650953,
+              "positions": 6873
+            }
+          }
+        },
+        {
+          "executed_blocks_with_current_token": 0.014617919921875,
+          "executed_blocks_with_any_local_token": 0.039520263671875,
+          "weight_on_blocks_with_local_token": 0.039520263671875,
+          "mean_expert_update_norm": 0.7046834975481033,
+          "mean_input_workspace_norm": 10.137688279151917,
+          "mean_attention_update_norm": 3.730713650584221,
+          "mean_workspace_write_coverage": 0.6837701797485352,
+          "used_blocks": 192,
+          "top10_share": 0.06597900390625,
+          "top10_block_ids": [
+            60,
+            24,
+            61,
+            62,
+            23,
+            26,
+            25,
+            63,
+            105,
+            3
+          ],
+          "routing_entropy_effective_blocks": 191.0035362945439,
+          "current_token_available_by_frequency": {
+            "rare": {
+              "fraction": 0.0502283105022831,
+              "positions": 219
+            },
+            "middle": {
+              "fraction": 0.045454545454545456,
+              "positions": 1100
+            },
+            "frequent": {
+              "fraction": 0.060817692419612976,
+              "positions": 6873
+            }
+          }
+        }
+      ],
+      "train_frequency_cutoffs": {
+        "rare_at_most": 237.75,
+        "frequent_at_least": 769.0
+      },
+      "checkpoint_sha256": "c7cb2afc5961bb213d5dbb2b0cabd933e94a5ba0fde094542e1f9c444965c5ff"
+    }
+  },
+  "seconds": 1.5485650000046007
+}

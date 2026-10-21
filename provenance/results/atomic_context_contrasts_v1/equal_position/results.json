@@ -1,0 +1,4429 @@
+{
+  "checkpoint_sha256": "0128b3803ce6cdc2ca2bc64956c22134cf099923c3c8ab1979d4af764a30d330",
+  "archived_files_verified_before_after": 722,
+  "script_sha256": "d9e6bec5045985bc7ccccab00f273848873713e672ea657f4aa91ce7cdc8ed64",
+  "protocol_sha256": "7760da5a489ba045435845ca37528ec4063a10200162cd161fd976d66ff16498",
+  "read_only": true,
+  "checks": [
+    "production baseline bitwise exact",
+    "fixed-route replay bitwise exact",
+    "self-patch bitwise exact",
+    "paired final three token IDs identical"
+  ],
+  "limitations": [
+    "Small hand-written ambiguous prompts, repeated templates; bootstrap descriptive, not an independent-sample claim.",
+    "Fixed recipient routes and weights; patch raw writes only when block is already selected.",
+    "Earlier tokens and position differ. Cross-context writes can be out of distribution.",
+    "Target sets describe formatting preferences; this is not proof of abstract semantics."
+  ],
+  "summary": {
+    "grouping": {
+      "pairs": 12,
+      "mean_context_contrast": 1.2270573774973552,
+      "positive_pairs": 11,
+      "exploratory_pair_bootstrap_interval": [
+        0.5946580827236176,
+        1.9560971863567822
+      ],
+      "contrasts": [
+        1.7890424728393555,
+        0.3495957851409912,
+        0.7125210762023926,
+        -0.8258299827575684,
+        3.0870155692100525,
+        0.9384156465530396,
+        0.9875469207763672,
+        0.5111812949180603,
+        3.7359968423843384,
+        1.498482584953308,
+        1.4680827856063843,
+        0.4726375341415405
+      ],
+      "called_fraction_by_pass": [
+        1.0,
+        1.0,
+        1.0,
+        0.8333333333333334
+      ],
+      "effects": {
+        "erase_all": {
+          "mean_toward_opposite_label": 0.2785065273443858,
+          "count_positive": 12,
+          "n": 24,
+          "mean_absolute_score_change": 4.418355812629064
+        },
+        "erase_late": {
+          "mean_toward_opposite_label": 0.39047866066296893,
+          "count_positive": 12,
+          "n": 24,
+          "mean_absolute_score_change": 1.3480796366930008
+        },
+        "opposite_patch_all": {
+          "mean_toward_opposite_label": 1.2495800604422886,
+          "count_positive": 24,
+          "n": 24,
+          "mean_absolute_score_change": 1.2495800604422886
+        },
+        "opposite_patch_late": {
+          "mean_toward_opposite_label": 1.2495800604422886,
+          "count_positive": 24,
+          "n": 24,
+          "mean_absolute_score_change": 1.2495800604422886
+        },
+        "same_label_patch_late": {
+          "mean_toward_opposite_label": 0.02117437869310379,
+          "count_positive": 12,
+          "n": 24,
+          "mean_absolute_score_change": 0.14889580259720483
+        },
+        "erase_control_106": {
+          "mean_toward_opposite_label": -0.03789076954126358,
+          "count_positive": 4,
+          "n": 24,
+          "mean_absolute_score_change": 0.24247941623131433
+        }
+      }
+    },
+    "period": {
+      "pairs": 12,
+      "mean_context_contrast": 0.8273245195547739,
+      "positive_pairs": 12,
+      "exploratory_pair_bootstrap_interval": [
+        0.6424650368591149,
+        1.0248373838762443
+      ],
+      "contrasts": [
+        1.4107563495635986,
+        0.48042547702789307,
+        0.98343825340271,
+        0.9424320459365845,
+        1.3475576639175415,
+        0.5279421806335449,
+        0.8507722616195679,
+        1.0067393779754639,
+        0.9198393821716309,
+        0.2790762186050415,
+        0.4824824333190918,
+        0.6964325904846191
+      ],
+      "called_fraction_by_pass": [
+        1.0,
+        0.4166666666666667,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "effects": {
+        "erase_all": {
+          "mean_toward_opposite_label": -0.4470934172471364,
+          "count_positive": 9,
+          "n": 24,
+          "mean_absolute_score_change": 0.9169530967871348
+        },
+        "erase_late": {
+          "mean_toward_opposite_label": -0.024169594049453735,
+          "count_positive": 5,
+          "n": 24,
+          "mean_absolute_score_change": 0.3173697292804718
+        },
+        "opposite_patch_all": {
+          "mean_toward_opposite_label": -0.015430922309557596,
+          "count_positive": 1,
+          "n": 24,
+          "mean_absolute_score_change": 0.015452479322751364
+        },
+        "opposite_patch_late": {
+          "mean_toward_opposite_label": -0.015430922309557596,
+          "count_positive": 1,
+          "n": 24,
+          "mean_absolute_score_change": 0.015452479322751364
+        },
+        "same_label_patch_late": {
+          "mean_toward_opposite_label": 0.00029995540777842206,
+          "count_positive": 6,
+          "n": 24,
+          "mean_absolute_score_change": 0.016060128808021545
+        },
+        "erase_control_106": {
+          "mean_toward_opposite_label": 0.04660636683305105,
+          "count_positive": 8,
+          "n": 24,
+          "mean_absolute_score_change": 0.2810700287421544
+        }
+      }
+    }
+  },
+  "examples": [
+    {
+      "pair": 0,
+      "family": "grouping",
+      "block": 185,
+      "label": 0,
+      "prompt": "The relief fund received a generous donation of 300,",
+      "local_token_ids": [
+        691,
+        475,
+        15
+      ],
+      "local_tokens": [
+        " 3",
+        "00",
+        ","
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 3.297356367111206,
+          "positive_mass": 0.9234139323234558,
+          "negative_mass": 0.03414859250187874,
+          "p_000": 0.8804129958152771
+        },
+        "erase_all": {
+          "score": -1.3648757934570312,
+          "positive_mass": 0.003512999042868614,
+          "negative_mass": 0.013754223473370075,
+          "p_000": 0.0001507524575572461
+        },
+        "erase_late": {
+          "score": 1.7818944454193115,
+          "positive_mass": 0.7366184592247009,
+          "negative_mass": 0.1239868551492691,
+          "p_000": 0.6049555540084839
+        },
+        "opposite_patch_all": {
+          "score": 2.4039220809936523,
+          "positive_mass": 0.8503300547599792,
+          "negative_mass": 0.07683825492858887,
+          "p_000": 0.7697189450263977
+        },
+        "opposite_patch_late": {
+          "score": 2.4039220809936523,
+          "positive_mass": 0.8503300547599792,
+          "negative_mass": 0.07683825492858887,
+          "p_000": 0.7697189450263977
+        },
+        "same_label_patch_late": {
+          "score": 3.4737205505371094,
+          "positive_mass": 0.9298078417778015,
+          "negative_mass": 0.028825415298342705,
+          "p_000": 0.8745682239532471
+        },
+        "erase_control_106": {
+          "score": 2.7197794914245605,
+          "positive_mass": 0.8575654625892639,
+          "negative_mass": 0.056504376232624054,
+          "p_000": 0.8168671727180481
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "000",
+          "probability": 0.8804130554199219
+        },
+        {
+          "token": "5",
+          "probability": 0.009893389418721199
+        },
+        {
+          "token": "4",
+          "probability": 0.003919587004929781
+        },
+        {
+          "token": "200",
+          "probability": 0.003502009203657508
+        },
+        {
+          "token": " and",
+          "probability": 0.003134549828246236
+        }
+      ]
+    },
+    {
+      "pair": 0,
+      "family": "grouping",
+      "block": 185,
+      "label": 1,
+      "prompt": "The final recorded counts were 100, 200, 300,",
+      "local_token_ids": [
+        691,
+        475,
+        15
+      ],
+      "local_tokens": [
+        " 3",
+        "00",
+        ","
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 1.5083138942718506,
+          "positive_mass": 0.7795753479003906,
+          "negative_mass": 0.17250658571720123,
+          "p_000": 0.69535893201828
+        },
+        "erase_all": {
+          "score": -3.334676742553711,
+          "positive_mass": 0.004608049988746643,
+          "negative_mass": 0.12934477627277374,
+          "p_000": 0.00011536709644133225
+        },
+        "erase_late": {
+          "score": 0.008514702320098877,
+          "positive_mass": 0.44938620924949646,
+          "negative_mass": 0.44557610154151917,
+          "p_000": 0.30746471881866455
+        },
+        "opposite_patch_all": {
+          "score": 2.511950969696045,
+          "positive_mass": 0.9005021452903748,
+          "negative_mass": 0.07303959131240845,
+          "p_000": 0.8544937968254089
+        },
+        "opposite_patch_late": {
+          "score": 2.511950969696045,
+          "positive_mass": 0.9005021452903748,
+          "negative_mass": 0.07303959131240845,
+          "p_000": 0.8544937968254089
+        },
+        "same_label_patch_late": {
+          "score": 1.4078538417816162,
+          "positive_mass": 0.7634589672088623,
+          "negative_mass": 0.18679386377334595,
+          "p_000": 0.6785037517547607
+        },
+        "erase_control_106": {
+          "score": 0.6529797315597534,
+          "positive_mass": 0.5984107255935669,
+          "negative_mass": 0.31146830320358276,
+          "p_000": 0.5227522850036621
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "000",
+          "probability": 0.6953589916229248
+        },
+        {
+          "token": "5",
+          "probability": 0.014128211885690689
+        },
+        {
+          "token": " 3",
+          "probability": 0.013211144134402275
+        },
+        {
+          "token": " 4",
+          "probability": 0.012613186612725258
+        },
+        {
+          "token": "0",
+          "probability": 0.010271947830915451
+        }
+      ]
+    },
+    {
+      "pair": 1,
+      "family": "grouping",
+      "block": 185,
+      "label": 0,
+      "prompt": "The total purchase price for the large old office building was 300,",
+      "local_token_ids": [
+        691,
+        475,
+        15
+      ],
+      "local_tokens": [
+        " 3",
+        "00",
+        ","
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 2.105118751525879,
+          "positive_mass": 0.7185125946998596,
+          "negative_mass": 0.0875372514128685,
+          "p_000": 0.6496217846870422
+        },
+        "erase_all": {
+          "score": -2.0831923484802246,
+          "positive_mass": 0.0032279854640364647,
+          "negative_mass": 0.0259209256619215,
+          "p_000": 7.247060420922935e-05
+        },
+        "erase_late": {
+          "score": 0.15433835983276367,
+          "positive_mass": 0.2867375612258911,
+          "negative_mass": 0.24572890996932983,
+          "p_000": 0.1820322573184967
+        },
+        "opposite_patch_all": {
+          "score": 0.9109007716178894,
+          "positive_mass": 0.4965774416923523,
+          "negative_mass": 0.19970446825027466,
+          "p_000": 0.41486161947250366
+        },
+        "opposite_patch_late": {
+          "score": 0.9109007716178894,
+          "positive_mass": 0.4965774416923523,
+          "negative_mass": 0.19970446825027466,
+          "p_000": 0.41486161947250366
+        },
+        "same_label_patch_late": {
+          "score": 1.9733898639678955,
+          "positive_mass": 0.7030869722366333,
+          "negative_mass": 0.0977184846997261,
+          "p_000": 0.6305196285247803
+        },
+        "erase_control_106": {
+          "score": 1.3936307430267334,
+          "positive_mass": 0.5275536775588989,
+          "negative_mass": 0.13092437386512756,
+          "p_000": 0.4704023599624634
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "000",
+          "probability": 0.6496217846870422
+        },
+        {
+          "token": " and",
+          "probability": 0.024068521335721016
+        },
+        {
+          "token": "5",
+          "probability": 0.015564707107841969
+        },
+        {
+          "token": " $",
+          "probability": 0.011638903990387917
+        },
+        {
+          "token": " but",
+          "probability": 0.009733185172080994
+        }
+      ]
+    },
+    {
+      "pair": 1,
+      "family": "grouping",
+      "block": 185,
+      "label": 1,
+      "prompt": "The inventory sizes were 100, 200, 300,",
+      "local_token_ids": [
+        691,
+        475,
+        15
+      ],
+      "local_tokens": [
+        " 3",
+        "00",
+        ","
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 1.7555229663848877,
+          "positive_mass": 0.8074893355369568,
+          "negative_mass": 0.13954775035381317,
+          "p_000": 0.701963484287262
+        },
+        "erase_all": {
+          "score": -1.8498616218566895,
+          "positive_mass": 0.004285009577870369,
+          "negative_mass": 0.027248119935393333,
+          "p_000": 0.00014630600344389677
+        },
+        "erase_late": {
+          "score": 0.6179764270782471,
+          "positive_mass": 0.5743069052696228,
+          "negative_mass": 0.3095709979534149,
+          "p_000": 0.3813530504703522
+        },
+        "opposite_patch_all": {
+          "score": 3.196277618408203,
+          "positive_mass": 0.9369398355484009,
+          "negative_mass": 0.038334161043167114,
+          "p_000": 0.8707456588745117
+        },
+        "opposite_patch_late": {
+          "score": 3.196277618408203,
+          "positive_mass": 0.9369398355484009,
+          "negative_mass": 0.038334161043167114,
+          "p_000": 0.8707456588745117
+        },
+        "same_label_patch_late": {
+          "score": 1.8214832544326782,
+          "positive_mass": 0.8160015940666199,
+          "negative_mass": 0.13201729953289032,
+          "p_000": 0.7106487154960632
+        },
+        "erase_control_106": {
+          "score": 0.9028434753417969,
+          "positive_mass": 0.6389442086219788,
+          "negative_mass": 0.25903767347335815,
+          "p_000": 0.5459388494491577
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "000",
+          "probability": 0.7019635438919067
+        },
+        {
+          "token": "5",
+          "probability": 0.019613424316048622
+        },
+        {
+          "token": "0",
+          "probability": 0.016832180321216583
+        },
+        {
+          "token": " 3",
+          "probability": 0.013065393082797527
+        },
+        {
+          "token": " 4",
+          "probability": 0.010974856093525887
+        }
+      ]
+    },
+    {
+      "pair": 2,
+      "family": "grouping",
+      "block": 185,
+      "label": 0,
+      "prompt": "The total cost of the new stadium project was 300,",
+      "local_token_ids": [
+        691,
+        475,
+        15
+      ],
+      "local_tokens": [
+        " 3",
+        "00",
+        ","
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 2.419332504272461,
+          "positive_mass": 0.798508882522583,
+          "negative_mass": 0.07105211168527603,
+          "p_000": 0.697516679763794
+        },
+        "erase_all": {
+          "score": -1.14017915725708,
+          "positive_mass": 0.00826605036854744,
+          "negative_mass": 0.025850655511021614,
+          "p_000": 0.0001767281792126596
+        },
+        "erase_late": {
+          "score": 0.8754209280014038,
+          "positive_mass": 0.4688740372657776,
+          "negative_mass": 0.1953735053539276,
+          "p_000": 0.26924794912338257
+        },
+        "opposite_patch_all": {
+          "score": 1.4754722118377686,
+          "positive_mass": 0.6466812491416931,
+          "negative_mass": 0.1478770524263382,
+          "p_000": 0.5188025832176208
+        },
+        "opposite_patch_late": {
+          "score": 1.4754722118377686,
+          "positive_mass": 0.6466812491416931,
+          "negative_mass": 0.1478770524263382,
+          "p_000": 0.5188025832176208
+        },
+        "same_label_patch_late": {
+          "score": 2.5896952152252197,
+          "positive_mass": 0.8084163665771484,
+          "negative_mass": 0.06066591665148735,
+          "p_000": 0.7074438333511353
+        },
+        "erase_control_106": {
+          "score": 1.745816946029663,
+          "positive_mass": 0.6456571817398071,
+          "negative_mass": 0.11266870051622391,
+          "p_000": 0.5534272789955139
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "000",
+          "probability": 0.6975167393684387
+        },
+        {
+          "token": "5",
+          "probability": 0.02375788614153862
+        },
+        {
+          "token": " and",
+          "probability": 0.015458489768207073
+        },
+        {
+          "token": "0",
+          "probability": 0.012992598116397858
+        },
+        {
+          "token": "4",
+          "probability": 0.009858603589236736
+        }
+      ]
+    },
+    {
+      "pair": 2,
+      "family": "grouping",
+      "block": 185,
+      "label": 1,
+      "prompt": "The numbered seats were 100, 200, 300,",
+      "local_token_ids": [
+        691,
+        475,
+        15
+      ],
+      "local_tokens": [
+        " 3",
+        "00",
+        ","
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 1.7068114280700684,
+          "positive_mass": 0.7961328029632568,
+          "negative_mass": 0.14445306360721588,
+          "p_000": 0.6842790842056274
+        },
+        "erase_all": {
+          "score": -2.5356826782226562,
+          "positive_mass": 0.0020118881948292255,
+          "negative_mass": 0.025400184094905853,
+          "p_000": 2.2483212887891568e-05
+        },
+        "erase_late": {
+          "score": 0.3946452736854553,
+          "positive_mass": 0.5215493440628052,
+          "negative_mass": 0.3514820635318756,
+          "p_000": 0.31819555163383484
+        },
+        "opposite_patch_all": {
+          "score": 2.861884832382202,
+          "positive_mass": 0.9155237078666687,
+          "negative_mass": 0.052332181483507156,
+          "p_000": 0.8376215696334839
+        },
+        "opposite_patch_late": {
+          "score": 2.861884832382202,
+          "positive_mass": 0.9155237078666687,
+          "negative_mass": 0.052332181483507156,
+          "p_000": 0.8376215696334839
+        },
+        "same_label_patch_late": {
+          "score": 1.5907186269760132,
+          "positive_mass": 0.7798359990119934,
+          "negative_mass": 0.15891429781913757,
+          "p_000": 0.666773796081543
+        },
+        "erase_control_106": {
+          "score": 0.8949206471443176,
+          "positive_mass": 0.6305835843086243,
+          "negative_mass": 0.2576816976070404,
+          "p_000": 0.5318593382835388
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "000",
+          "probability": 0.6842790842056274
+        },
+        {
+          "token": "5",
+          "probability": 0.02141193486750126
+        },
+        {
+          "token": "0",
+          "probability": 0.015495059080421925
+        },
+        {
+          "token": " 3",
+          "probability": 0.013057571835815907
+        },
+        {
+          "token": " 4",
+          "probability": 0.012022328563034534
+        }
+      ]
+    },
+    {
+      "pair": 3,
+      "family": "grouping",
+      "block": 185,
+      "label": 0,
+      "prompt": "The population of the largest city was officially estimated at 300,",
+      "local_token_ids": [
+        691,
+        475,
+        15
+      ],
+      "local_tokens": [
+        " 3",
+        "00",
+        ","
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 0.7853240966796875,
+          "positive_mass": 0.569378674030304,
+          "negative_mass": 0.25962069630622864,
+          "p_000": 0.4770585894584656
+        },
+        "erase_all": {
+          "score": -2.9803926944732666,
+          "positive_mass": 0.005647085607051849,
+          "negative_mass": 0.11122244596481323,
+          "p_000": 0.00011878304940182716
+        },
+        "erase_late": {
+          "score": -1.3221385478973389,
+          "positive_mass": 0.1596469134092331,
+          "negative_mass": 0.598905086517334,
+          "p_000": 0.07986990362405777
+        },
+        "opposite_patch_all": {
+          "score": -0.4777402877807617,
+          "positive_mass": 0.3082464635372162,
+          "negative_mass": 0.4970248341560364,
+          "p_000": 0.22901923954486847
+        },
+        "opposite_patch_late": {
+          "score": -0.4777402877807617,
+          "positive_mass": 0.3082464635372162,
+          "negative_mass": 0.4970248341560364,
+          "p_000": 0.22901923954486847
+        },
+        "same_label_patch_late": {
+          "score": 0.41540229320526123,
+          "positive_mass": 0.49669119715690613,
+          "negative_mass": 0.3278532922267914,
+          "p_000": 0.42659828066825867
+        },
+        "erase_control_106": {
+          "score": 0.29284077882766724,
+          "positive_mass": 0.4436158537864685,
+          "negative_mass": 0.3309999406337738,
+          "p_000": 0.3680005371570587
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "000",
+          "probability": 0.4770585894584656
+        },
+        {
+          "token": "5",
+          "probability": 0.025837302207946777
+        },
+        {
+          "token": " 4",
+          "probability": 0.0162931140512228
+        },
+        {
+          "token": " and",
+          "probability": 0.015188978984951973
+        },
+        {
+          "token": " 3",
+          "probability": 0.01514335349202156
+        }
+      ]
+    },
+    {
+      "pair": 3,
+      "family": "grouping",
+      "block": 185,
+      "label": 1,
+      "prompt": "The possible sample sizes were 100, 200, 300,",
+      "local_token_ids": [
+        691,
+        475,
+        15
+      ],
+      "local_tokens": [
+        " 3",
+        "00",
+        ","
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 1.6111540794372559,
+          "positive_mass": 0.7841485142707825,
+          "negative_mass": 0.1565607786178589,
+          "p_000": 0.6830130815505981
+        },
+        "erase_all": {
+          "score": -2.135615587234497,
+          "positive_mass": 0.0035381149500608444,
+          "negative_mass": 0.029940428212285042,
+          "p_000": 0.00010250877676298842
+        },
+        "erase_late": {
+          "score": 0.48006951808929443,
+          "positive_mass": 0.5378328561782837,
+          "negative_mass": 0.3327789008617401,
+          "p_000": 0.356882780790329
+        },
+        "opposite_patch_all": {
+          "score": 3.1673805713653564,
+          "positive_mass": 0.9315916895866394,
+          "negative_mass": 0.03923283889889717,
+          "p_000": 0.8630057573318481
+        },
+        "opposite_patch_late": {
+          "score": 3.1673805713653564,
+          "positive_mass": 0.9315916895866394,
+          "negative_mass": 0.03923283889889717,
+          "p_000": 0.8630057573318481
+        },
+        "same_label_patch_late": {
+          "score": 1.7646236419677734,
+          "positive_mass": 0.8058992028236389,
+          "negative_mass": 0.13801121711730957,
+          "p_000": 0.7067312002182007
+        },
+        "erase_control_106": {
+          "score": 0.7666162848472595,
+          "positive_mass": 0.6068417429924011,
+          "negative_mass": 0.28192803263664246,
+          "p_000": 0.5194712281227112
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "000",
+          "probability": 0.6830130815505981
+        },
+        {
+          "token": "5",
+          "probability": 0.019982896745204926
+        },
+        {
+          "token": "0",
+          "probability": 0.016173863783478737
+        },
+        {
+          "token": " 3",
+          "probability": 0.014106692746281624
+        },
+        {
+          "token": " 4",
+          "probability": 0.011836256831884384
+        }
+      ]
+    },
+    {
+      "pair": 4,
+      "family": "grouping",
+      "block": 185,
+      "label": 0,
+      "prompt": "The relief fund received a generous donation of 400,",
+      "local_token_ids": [
+        842,
+        475,
+        15
+      ],
+      "local_tokens": [
+        " 4",
+        "00",
+        ","
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 3.8912172317504883,
+          "positive_mass": 0.9149536490440369,
+          "negative_mass": 0.01868378557264805,
+          "p_000": 0.9000378251075745
+        },
+        "erase_all": {
+          "score": -2.1334495544433594,
+          "positive_mass": 0.0008510859915986657,
+          "negative_mass": 0.0071865227073431015,
+          "p_000": 6.688565918011591e-05
+        },
+        "erase_late": {
+          "score": 2.767502546310425,
+          "positive_mass": 0.8096228837966919,
+          "negative_mass": 0.05085945874452591,
+          "p_000": 0.7745155096054077
+        },
+        "opposite_patch_all": {
+          "score": 2.83591365814209,
+          "positive_mass": 0.8225899934768677,
+          "negative_mass": 0.048257168382406235,
+          "p_000": 0.7924851775169373
+        },
+        "opposite_patch_late": {
+          "score": 2.83591365814209,
+          "positive_mass": 0.8225899934768677,
+          "negative_mass": 0.048257168382406235,
+          "p_000": 0.7924851775169373
+        },
+        "same_label_patch_late": {
+          "score": 4.045961380004883,
+          "positive_mass": 0.9181339144706726,
+          "negative_mass": 0.016060804948210716,
+          "p_000": 0.8988769054412842
+        },
+        "erase_control_106": {
+          "score": 3.8912172317504883,
+          "positive_mass": 0.9149536490440369,
+          "negative_mass": 0.01868378557264805,
+          "p_000": 0.9000378251075745
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "000",
+          "probability": 0.9000378251075745
+        },
+        {
+          "token": " and",
+          "probability": 0.00660393200814724
+        },
+        {
+          "token": " but",
+          "probability": 0.0032298900187015533
+        },
+        {
+          "token": "5",
+          "probability": 0.0030068957712501287
+        },
+        {
+          "token": " the",
+          "probability": 0.0026030815206468105
+        }
+      ]
+    },
+    {
+      "pair": 4,
+      "family": "grouping",
+      "block": 185,
+      "label": 1,
+      "prompt": "The final recorded counts were 100, 200, 400,",
+      "local_token_ids": [
+        842,
+        475,
+        15
+      ],
+      "local_tokens": [
+        " 4",
+        "00",
+        ","
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 0.8042016625404358,
+          "positive_mass": 0.6321344971656799,
+          "negative_mass": 0.2828454077243805,
+          "p_000": 0.5544302463531494
+        },
+        "erase_all": {
+          "score": -4.134682655334473,
+          "positive_mass": 0.0022265994921326637,
+          "negative_mass": 0.13909509778022766,
+          "p_000": 6.38351048110053e-05
+        },
+        "erase_late": {
+          "score": -0.2131284475326538,
+          "positive_mass": 0.3944038152694702,
+          "negative_mass": 0.48809191584587097,
+          "p_000": 0.29455405473709106
+        },
+        "opposite_patch_all": {
+          "score": 1.968199610710144,
+          "positive_mass": 0.8383453488349915,
+          "negative_mass": 0.11712367832660675,
+          "p_000": 0.7942135334014893
+        },
+        "opposite_patch_late": {
+          "score": 1.968199610710144,
+          "positive_mass": 0.8383453488349915,
+          "negative_mass": 0.11712367832660675,
+          "p_000": 0.7942135334014893
+        },
+        "same_label_patch_late": {
+          "score": 0.6771239638328552,
+          "positive_mass": 0.604360044002533,
+          "negative_mass": 0.30706092715263367,
+          "p_000": 0.5265076756477356
+        },
+        "erase_control_106": {
+          "score": 0.8042016625404358,
+          "positive_mass": 0.6321344971656799,
+          "negative_mass": 0.2828454077243805,
+          "p_000": 0.5544302463531494
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "000",
+          "probability": 0.5544302463531494
+        },
+        {
+          "token": " 3",
+          "probability": 0.0230612400919199
+        },
+        {
+          "token": " 4",
+          "probability": 0.022599004209041595
+        },
+        {
+          "token": " 6",
+          "probability": 0.019437966868281364
+        },
+        {
+          "token": " 7",
+          "probability": 0.01753809303045273
+        }
+      ]
+    },
+    {
+      "pair": 5,
+      "family": "grouping",
+      "block": 185,
+      "label": 0,
+      "prompt": "The total purchase price for the large old office building was 400,",
+      "local_token_ids": [
+        842,
+        475,
+        15
+      ],
+      "local_tokens": [
+        " 4",
+        "00",
+        ","
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 1.91374671459198,
+          "positive_mass": 0.6151410937309265,
+          "negative_mass": 0.09074968099594116,
+          "p_000": 0.5808680057525635
+        },
+        "erase_all": {
+          "score": -2.8750853538513184,
+          "positive_mass": 0.0008123218431137502,
+          "negative_mass": 0.014399979263544083,
+          "p_000": 2.2104371964815073e-05
+        },
+        "erase_late": {
+          "score": 0.019881844520568848,
+          "positive_mass": 0.21614201366901398,
+          "negative_mass": 0.21188712120056152,
+          "p_000": 0.17584103345870972
+        },
+        "opposite_patch_all": {
+          "score": 0.5046944618225098,
+          "positive_mass": 0.33167213201522827,
+          "negative_mass": 0.20022714138031006,
+          "p_000": 0.2947506606578827
+        },
+        "opposite_patch_late": {
+          "score": 0.5046944618225098,
+          "positive_mass": 0.33167213201522827,
+          "negative_mass": 0.20022714138031006,
+          "p_000": 0.2947506606578827
+        },
+        "same_label_patch_late": {
+          "score": 1.7472314834594727,
+          "positive_mass": 0.5910153388977051,
+          "negative_mass": 0.10298779606819153,
+          "p_000": 0.5554333925247192
+        },
+        "erase_control_106": {
+          "score": 1.91374671459198,
+          "positive_mass": 0.6151410937309265,
+          "negative_mass": 0.09074968099594116,
+          "p_000": 0.5808680057525635
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "000",
+          "probability": 0.5808680057525635
+        },
+        {
+          "token": " and",
+          "probability": 0.030214617028832436
+        },
+        {
+          "token": " $",
+          "probability": 0.016974834725260735
+        },
+        {
+          "token": " but",
+          "probability": 0.01114494539797306
+        },
+        {
+          "token": " the",
+          "probability": 0.00971902348101139
+        }
+      ]
+    },
+    {
+      "pair": 5,
+      "family": "grouping",
+      "block": 185,
+      "label": 1,
+      "prompt": "The inventory sizes were 100, 200, 400,",
+      "local_token_ids": [
+        842,
+        475,
+        15
+      ],
+      "local_tokens": [
+        " 4",
+        "00",
+        ","
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 0.9753310680389404,
+          "positive_mass": 0.6524510979652405,
+          "negative_mass": 0.24601809680461884,
+          "p_000": 0.552681565284729
+        },
+        "erase_all": {
+          "score": -2.8928933143615723,
+          "positive_mass": 0.0013041866477578878,
+          "negative_mass": 0.023534629493951797,
+          "p_000": 5.502914063981734e-05
+        },
+        "erase_late": {
+          "score": 0.29367130994796753,
+          "positive_mass": 0.49452096223831177,
+          "negative_mass": 0.36867600679397583,
+          "p_000": 0.3579629361629486
+        },
+        "opposite_patch_all": {
+          "score": 2.6044230461120605,
+          "positive_mass": 0.891108512878418,
+          "negative_mass": 0.0658937320113182,
+          "p_000": 0.8295091986656189
+        },
+        "opposite_patch_late": {
+          "score": 2.6044230461120605,
+          "positive_mass": 0.891108512878418,
+          "negative_mass": 0.0658937320113182,
+          "p_000": 0.8295091986656189
+        },
+        "same_label_patch_late": {
+          "score": 1.0721986293792725,
+          "positive_mass": 0.6719136834144592,
+          "negative_mass": 0.2299659252166748,
+          "p_000": 0.5728887915611267
+        },
+        "erase_control_106": {
+          "score": 0.9753310680389404,
+          "positive_mass": 0.6524510979652405,
+          "negative_mass": 0.24601809680461884,
+          "p_000": 0.552681565284729
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "000",
+          "probability": 0.552681565284729
+        },
+        {
+          "token": " 3",
+          "probability": 0.023584643378853798
+        },
+        {
+          "token": " 4",
+          "probability": 0.020710669457912445
+        },
+        {
+          "token": "5",
+          "probability": 0.01881653629243374
+        },
+        {
+          "token": " 6",
+          "probability": 0.0170922689139843
+        }
+      ]
+    },
+    {
+      "pair": 6,
+      "family": "grouping",
+      "block": 185,
+      "label": 0,
+      "prompt": "The total cost of the new stadium project was 400,",
+      "local_token_ids": [
+        842,
+        475,
+        15
+      ],
+      "local_tokens": [
+        " 4",
+        "00",
+        ","
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 2.035829544067383,
+          "positive_mass": 0.6953828930854797,
+          "negative_mass": 0.09079761803150177,
+          "p_000": 0.6373786330223083
+        },
+        "erase_all": {
+          "score": -1.8520817756652832,
+          "positive_mass": 0.0026812783908098936,
+          "negative_mass": 0.01708798296749592,
+          "p_000": 6.709712761221454e-05
+        },
+        "erase_late": {
+          "score": 0.532007098197937,
+          "positive_mass": 0.3614603281021118,
+          "negative_mass": 0.21233074367046356,
+          "p_000": 0.2684985101222992
+        },
+        "opposite_patch_all": {
+          "score": 0.9352698922157288,
+          "positive_mass": 0.4719661772251129,
+          "negative_mass": 0.18523722887039185,
+          "p_000": 0.40133556723594666
+        },
+        "opposite_patch_late": {
+          "score": 0.9352698922157288,
+          "positive_mass": 0.4719661772251129,
+          "negative_mass": 0.18523722887039185,
+          "p_000": 0.40133556723594666
+        },
+        "same_label_patch_late": {
+          "score": 2.176462173461914,
+          "positive_mass": 0.704437792301178,
+          "negative_mass": 0.0799129530787468,
+          "p_000": 0.6447373628616333
+        },
+        "erase_control_106": {
+          "score": 2.035829544067383,
+          "positive_mass": 0.6953828930854797,
+          "negative_mass": 0.09079761803150177,
+          "p_000": 0.6373786330223083
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "000",
+          "probability": 0.6373786330223083
+        },
+        {
+          "token": " and",
+          "probability": 0.02079731971025467
+        },
+        {
+          "token": "5",
+          "probability": 0.013539432547986507
+        },
+        {
+          "token": " the",
+          "probability": 0.009308564476668835
+        },
+        {
+          "token": " $",
+          "probability": 0.009050500579178333
+        }
+      ]
+    },
+    {
+      "pair": 6,
+      "family": "grouping",
+      "block": 185,
+      "label": 1,
+      "prompt": "The numbered seats were 100, 200, 400,",
+      "local_token_ids": [
+        842,
+        475,
+        15
+      ],
+      "local_tokens": [
+        " 4",
+        "00",
+        ","
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 1.0482826232910156,
+          "positive_mass": 0.6662027835845947,
+          "negative_mass": 0.23353025317192078,
+          "p_000": 0.5665950179100037
+        },
+        "erase_all": {
+          "score": -3.218383550643921,
+          "positive_mass": 0.0010168631561100483,
+          "negative_mass": 0.025409068912267685,
+          "p_000": 1.4833678505965509e-05
+        },
+        "erase_late": {
+          "score": 0.17404085397720337,
+          "positive_mass": 0.468097060918808,
+          "negative_mass": 0.39332443475723267,
+          "p_000": 0.32806506752967834
+        },
+        "opposite_patch_all": {
+          "score": 2.3174333572387695,
+          "positive_mass": 0.8636955618858337,
+          "negative_mass": 0.08509659022092819,
+          "p_000": 0.7952239513397217
+        },
+        "opposite_patch_late": {
+          "score": 2.3174333572387695,
+          "positive_mass": 0.8636955618858337,
+          "negative_mass": 0.08509659022092819,
+          "p_000": 0.7952239513397217
+        },
+        "same_label_patch_late": {
+          "score": 0.9112899303436279,
+          "positive_mass": 0.6390116810798645,
+          "negative_mass": 0.2568860948085785,
+          "p_000": 0.5388444066047668
+        },
+        "erase_control_106": {
+          "score": 1.0482826232910156,
+          "positive_mass": 0.6662027835845947,
+          "negative_mass": 0.23353025317192078,
+          "p_000": 0.5665950179100037
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "000",
+          "probability": 0.5665950179100037
+        },
+        {
+          "token": " 3",
+          "probability": 0.021520690992474556
+        },
+        {
+          "token": " 4",
+          "probability": 0.020523952320218086
+        },
+        {
+          "token": "5",
+          "probability": 0.018811916932463646
+        },
+        {
+          "token": " 6",
+          "probability": 0.016841912642121315
+        }
+      ]
+    },
+    {
+      "pair": 7,
+      "family": "grouping",
+      "block": 185,
+      "label": 0,
+      "prompt": "The population of the largest city was officially estimated at 400,",
+      "local_token_ids": [
+        842,
+        475,
+        15
+      ],
+      "local_tokens": [
+        " 4",
+        "00",
+        ","
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 1.3757895231246948,
+          "positive_mass": 0.6402008533477783,
+          "negative_mass": 0.16174039244651794,
+          "p_000": 0.5798372030258179
+        },
+        "erase_all": {
+          "score": -3.5758888721466064,
+          "positive_mass": 0.00249609281308949,
+          "negative_mass": 0.08917631953954697,
+          "p_000": 5.427512951428071e-05
+        },
+        "erase_late": {
+          "score": -0.7274651527404785,
+          "positive_mass": 0.2207494080066681,
+          "negative_mass": 0.45691314339637756,
+          "p_000": 0.15084579586982727
+        },
+        "opposite_patch_all": {
+          "score": -0.032669782638549805,
+          "positive_mass": 0.35963019728660583,
+          "negative_mass": 0.37157323956489563,
+          "p_000": 0.29888996481895447
+        },
+        "opposite_patch_late": {
+          "score": -0.032669782638549805,
+          "positive_mass": 0.35963019728660583,
+          "negative_mass": 0.37157323956489563,
+          "p_000": 0.29888996481895447
+        },
+        "same_label_patch_late": {
+          "score": 1.0761464834213257,
+          "positive_mass": 0.5919337868690491,
+          "negative_mass": 0.20179416239261627,
+          "p_000": 0.5444525480270386
+        },
+        "erase_control_106": {
+          "score": 1.3757895231246948,
+          "positive_mass": 0.6402008533477783,
+          "negative_mass": 0.16174039244651794,
+          "p_000": 0.5798372030258179
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "000",
+          "probability": 0.5798372030258179
+        },
+        {
+          "token": " and",
+          "probability": 0.018810002133250237
+        },
+        {
+          "token": "5",
+          "probability": 0.015068314969539642
+        },
+        {
+          "token": " 4",
+          "probability": 0.010896923020482063
+        },
+        {
+          "token": " the",
+          "probability": 0.01067680586129427
+        }
+      ]
+    },
+    {
+      "pair": 7,
+      "family": "grouping",
+      "block": 185,
+      "label": 1,
+      "prompt": "The possible sample sizes were 100, 200, 400,",
+      "local_token_ids": [
+        842,
+        475,
+        15
+      ],
+      "local_tokens": [
+        " 4",
+        "00",
+        ","
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 0.8646082282066345,
+          "positive_mass": 0.6277141571044922,
+          "negative_mass": 0.2644035816192627,
+          "p_000": 0.5334915518760681
+        },
+        "erase_all": {
+          "score": -3.1934115886688232,
+          "positive_mass": 0.0011450543534010649,
+          "negative_mass": 0.027906617149710655,
+          "p_000": 4.1967254219343886e-05
+        },
+        "erase_late": {
+          "score": 0.19442909955978394,
+          "positive_mass": 0.4681524932384491,
+          "negative_mass": 0.38543206453323364,
+          "p_000": 0.3394837975502014
+        },
+        "opposite_patch_all": {
+          "score": 2.515045642852783,
+          "positive_mass": 0.878486692905426,
+          "negative_mass": 0.07103374600410461,
+          "p_000": 0.8126633763313293
+        },
+        "opposite_patch_late": {
+          "score": 2.515045642852783,
+          "positive_mass": 0.878486692905426,
+          "negative_mass": 0.07103374600410461,
+          "p_000": 0.8126633763313293
+        },
+        "same_label_patch_late": {
+          "score": 1.0329666137695312,
+          "positive_mass": 0.6618921160697937,
+          "negative_mass": 0.23560012876987457,
+          "p_000": 0.56802898645401
+        },
+        "erase_control_106": {
+          "score": 0.8646082282066345,
+          "positive_mass": 0.6277141571044922,
+          "negative_mass": 0.2644035816192627,
+          "p_000": 0.5334915518760681
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "000",
+          "probability": 0.5334915518760681
+        },
+        {
+          "token": " 3",
+          "probability": 0.02468842640519142
+        },
+        {
+          "token": " 4",
+          "probability": 0.02163628488779068
+        },
+        {
+          "token": "5",
+          "probability": 0.018966959789395332
+        },
+        {
+          "token": " 6",
+          "probability": 0.018238721415400505
+        }
+      ]
+    },
+    {
+      "pair": 8,
+      "family": "grouping",
+      "block": 185,
+      "label": 0,
+      "prompt": "The relief fund received a generous donation of 600,",
+      "local_token_ids": [
+        1055,
+        475,
+        15
+      ],
+      "local_tokens": [
+        " 6",
+        "00",
+        ","
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 3.9663751125335693,
+          "positive_mass": 0.9334115982055664,
+          "negative_mass": 0.017680656164884567,
+          "p_000": 0.9174548983573914
+        },
+        "erase_all": {
+          "score": -2.291492462158203,
+          "positive_mass": 0.0004475738387554884,
+          "negative_mass": 0.004426365252584219,
+          "p_000": 3.264662154833786e-05
+        },
+        "erase_late": {
+          "score": 2.524445056915283,
+          "positive_mass": 0.8004732728004456,
+          "negative_mass": 0.06412011384963989,
+          "p_000": 0.7579713463783264
+        },
+        "opposite_patch_all": {
+          "score": 2.647768020629883,
+          "positive_mass": 0.8299319744110107,
+          "negative_mass": 0.058766718953847885,
+          "p_000": 0.7920082211494446
+        },
+        "opposite_patch_late": {
+          "score": 2.647768020629883,
+          "positive_mass": 0.8299319744110107,
+          "negative_mass": 0.058766718953847885,
+          "p_000": 0.7920082211494446
+        },
+        "same_label_patch_late": {
+          "score": 4.067229747772217,
+          "positive_mass": 0.9331366419792175,
+          "negative_mass": 0.015979740768671036,
+          "p_000": 0.9114529490470886
+        },
+        "erase_control_106": {
+          "score": 3.9663751125335693,
+          "positive_mass": 0.9334115982055664,
+          "negative_mass": 0.017680656164884567,
+          "p_000": 0.9174548983573914
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "000",
+          "probability": 0.9174548387527466
+        },
+        {
+          "token": " and",
+          "probability": 0.006622885353863239
+        },
+        {
+          "token": " but",
+          "probability": 0.0031784633174538612
+        },
+        {
+          "token": "5",
+          "probability": 0.002645933534950018
+        },
+        {
+          "token": "200",
+          "probability": 0.0018827811582013965
+        }
+      ]
+    },
+    {
+      "pair": 8,
+      "family": "grouping",
+      "block": 185,
+      "label": 1,
+      "prompt": "The final recorded counts were 100, 200, 600,",
+      "local_token_ids": [
+        1055,
+        475,
+        15
+      ],
+      "local_tokens": [
+        " 6",
+        "00",
+        ","
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "scores": {
+        "baseline": {
+          "score": 0.23037827014923096,
+          "positive_mass": 0.5075303912162781,
+          "negative_mass": 0.4030974507331848,
+          "p_000": 0.42210063338279724
+        },
+        "erase_all": {
+          "score": -4.33154296875,
+          "positive_mass": 0.00080588657874614,
+          "negative_mass": 0.061296988278627396,
+          "p_000": 1.775897544575855e-05
+        },
+        "erase_late": {
+          "score": -0.6640417575836182,
+          "positive_mass": 0.2985571324825287,
+          "negative_mass": 0.5799855589866638,
+          "p_000": 0.20206233859062195
+        },
+        "opposite_patch_all": {
+          "score": 1.096777081489563,
+          "positive_mass": 0.7023686766624451,
+          "negative_mass": 0.23455293476581573,
+          "p_000": 0.6362176537513733
+        },
+        "opposite_patch_late": {
+          "score": 1.096777081489563,
+          "positive_mass": 0.7023686766624451,
+          "negative_mass": 0.23455293476581573,
+          "p_000": 0.6362176537513733
+        },
+        "same_label_patch_late": {
+          "score": 0.20297110080718994,
+          "positive_mass": 0.5011160373687744,
+          "negative_mass": 0.4090619385242462,
+          "p_000": 0.41595926880836487
+        },
+        "erase_control_106": {
+          "score": 0.23037827014923096,
+          "positive_mass": 0.5075303912162781,
+          "negative_mass": 0.4030974507331848,
+          "p_000": 0.42210063338279724
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "000",
+          "probability": 0.42210066318511963
+        },
+        {
+          "token": " 7",
+          "probability": 0.029792198911309242
+        },
+        {
+          "token": " 4",
+          "probability": 0.029464296996593475
+        },
+        {
+          "token": " 3",
+          "probability": 0.029460135847330093
+        },
+        {
+          "token": " 6",
+          "probability": 0.028986863791942596
+        }
+      ]
+    },
+    {
+      "pair": 9,
+      "family": "grouping",
+      "block": 185,
+      "label": 0,
+      "prompt": "The total purchase price for the large old office building was 600,",
+      "local_token_ids": [
+        1055,
+        475,
+        15
+      ],
+      "local_tokens": [
+        " 6",
+        "00",
+        ","
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 1.9988033771514893,
+          "positive_mass": 0.7147533893585205,
+          "negative_mass": 0.09684716165065765,
+          "p_000": 0.6574926376342773
+        },
+        "erase_all": {
+          "score": -3.194974899291992,
+          "positive_mass": 0.0004465137899387628,
+          "negative_mass": 0.010899204760789871,
+          "p_000": 9.2664486146532e-06
+        },
+        "erase_late": {
+          "score": 0.07934868335723877,
+          "positive_mass": 0.27789783477783203,
+          "negative_mass": 0.25669917464256287,
+          "p_000": 0.20301179587841034
+        },
+        "opposite_patch_all": {
+          "score": 0.5026838779449463,
+          "positive_mass": 0.41194385290145874,
+          "negative_mass": 0.24918688833713531,
+          "p_000": 0.34424394369125366
+        },
+        "opposite_patch_late": {
+          "score": 0.5026838779449463,
+          "positive_mass": 0.41194385290145874,
+          "negative_mass": 0.24918688833713531,
+          "p_000": 0.34424394369125366
+        },
+        "same_label_patch_late": {
+          "score": 1.8347675800323486,
+          "positive_mass": 0.6913937926292419,
+          "negative_mass": 0.11038143187761307,
+          "p_000": 0.6302251219749451
+        },
+        "erase_control_106": {
+          "score": 1.9988033771514893,
+          "positive_mass": 0.7147533893585205,
+          "negative_mass": 0.09684716165065765,
+          "p_000": 0.6574926376342773
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "000",
+          "probability": 0.6574926376342773
+        },
+        {
+          "token": " and",
+          "probability": 0.024724295362830162
+        },
+        {
+          "token": " $",
+          "probability": 0.019147396087646484
+        },
+        {
+          "token": "5",
+          "probability": 0.011354636400938034
+        },
+        {
+          "token": " but",
+          "probability": 0.009721741080284119
+        }
+      ]
+    },
+    {
+      "pair": 9,
+      "family": "grouping",
+      "block": 185,
+      "label": 1,
+      "prompt": "The inventory sizes were 100, 200, 600,",
+      "local_token_ids": [
+        1055,
+        475,
+        15
+      ],
+      "local_tokens": [
+        " 6",
+        "00",
+        ","
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "scores": {
+        "baseline": {
+          "score": 0.5003207921981812,
+          "positive_mass": 0.5602659583091736,
+          "negative_mass": 0.33970949053764343,
+          "p_000": 0.4481789767742157
+        },
+        "erase_all": {
+          "score": -3.0892410278320312,
+          "positive_mass": 0.00035090898745693266,
+          "negative_mass": 0.007706102915108204,
+          "p_000": 8.555863132642116e-06
+        },
+        "erase_late": {
+          "score": -0.20801734924316406,
+          "positive_mass": 0.3844737112522125,
+          "negative_mass": 0.4733772873878479,
+          "p_000": 0.24803996086120605
+        },
+        "opposite_patch_all": {
+          "score": 1.6874728202819824,
+          "positive_mass": 0.7935425043106079,
+          "negative_mass": 0.14679460227489471,
+          "p_000": 0.7041722536087036
+        },
+        "opposite_patch_late": {
+          "score": 1.6874728202819824,
+          "positive_mass": 0.7935425043106079,
+          "negative_mass": 0.14679460227489471,
+          "p_000": 0.7041722536087036
+        },
+        "same_label_patch_late": {
+          "score": 0.5447309017181396,
+          "positive_mass": 0.5702775120735168,
+          "negative_mass": 0.330759733915329,
+          "p_000": 0.458356112241745
+        },
+        "erase_control_106": {
+          "score": 0.5003207921981812,
+          "positive_mass": 0.5602659583091736,
+          "negative_mass": 0.33970949053764343,
+          "p_000": 0.4481789767742157
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "000",
+          "probability": 0.4481789767742157
+        },
+        {
+          "token": " 3",
+          "probability": 0.028601575642824173
+        },
+        {
+          "token": " 4",
+          "probability": 0.02596099302172661
+        },
+        {
+          "token": " 7",
+          "probability": 0.025842152535915375
+        },
+        {
+          "token": " 6",
+          "probability": 0.02460627444088459
+        }
+      ]
+    },
+    {
+      "pair": 10,
+      "family": "grouping",
+      "block": 185,
+      "label": 0,
+      "prompt": "The total cost of the new stadium project was 600,",
+      "local_token_ids": [
+        1055,
+        475,
+        15
+      ],
+      "local_tokens": [
+        " 6",
+        "00",
+        ","
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 1.9507019519805908,
+          "positive_mass": 0.7492697238922119,
+          "negative_mass": 0.10652685165405273,
+          "p_000": 0.6557828187942505
+        },
+        "erase_all": {
+          "score": -2.221065044403076,
+          "positive_mass": 0.001162701635621488,
+          "negative_mass": 0.010716785676777363,
+          "p_000": 1.6881855117389932e-05
+        },
+        "erase_late": {
+          "score": 0.4415988326072693,
+          "positive_mass": 0.4064196050167084,
+          "negative_mass": 0.26133084297180176,
+          "p_000": 0.25738856196403503
+        },
+        "opposite_patch_all": {
+          "score": 0.7974803447723389,
+          "positive_mass": 0.5231472849845886,
+          "negative_mass": 0.23565825819969177,
+          "p_000": 0.4089833199977875
+        },
+        "opposite_patch_late": {
+          "score": 0.7974803447723389,
+          "positive_mass": 0.5231472849845886,
+          "negative_mass": 0.23565825819969177,
+          "p_000": 0.4089833199977875
+        },
+        "same_label_patch_late": {
+          "score": 2.1742091178894043,
+          "positive_mass": 0.7724696397781372,
+          "negative_mass": 0.08782829344272614,
+          "p_000": 0.6843788623809814
+        },
+        "erase_control_106": {
+          "score": 1.9507019519805908,
+          "positive_mass": 0.7492697238922119,
+          "negative_mass": 0.10652685165405273,
+          "p_000": 0.6557828187942505
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "000",
+          "probability": 0.6557828187942505
+        },
+        {
+          "token": "5",
+          "probability": 0.0197307076305151
+        },
+        {
+          "token": " and",
+          "probability": 0.0165213905274868
+        },
+        {
+          "token": "0",
+          "probability": 0.012522042728960514
+        },
+        {
+          "token": " $",
+          "probability": 0.010599474422633648
+        }
+      ]
+    },
+    {
+      "pair": 10,
+      "family": "grouping",
+      "block": 185,
+      "label": 1,
+      "prompt": "The numbered seats were 100, 200, 600,",
+      "local_token_ids": [
+        1055,
+        475,
+        15
+      ],
+      "local_tokens": [
+        " 6",
+        "00",
+        ","
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "scores": {
+        "baseline": {
+          "score": 0.48261916637420654,
+          "positive_mass": 0.5555785298347473,
+          "negative_mass": 0.34288349747657776,
+          "p_000": 0.44610321521759033
+        },
+        "erase_all": {
+          "score": -3.695876121520996,
+          "positive_mass": 0.0002128055930370465,
+          "negative_mass": 0.008571989834308624,
+          "p_000": 1.95116058421263e-06
+        },
+        "erase_late": {
+          "score": -0.34884417057037354,
+          "positive_mass": 0.3553762435913086,
+          "negative_mass": 0.5037203431129456,
+          "p_000": 0.22259144484996796
+        },
+        "opposite_patch_all": {
+          "score": 1.4887837171554565,
+          "positive_mass": 0.7615038156509399,
+          "negative_mass": 0.17183099687099457,
+          "p_000": 0.6686905026435852
+        },
+        "opposite_patch_late": {
+          "score": 1.4887837171554565,
+          "positive_mass": 0.7615038156509399,
+          "negative_mass": 0.17183099687099457,
+          "p_000": 0.6686905026435852
+        },
+        "same_label_patch_late": {
+          "score": 0.42445796728134155,
+          "positive_mass": 0.542535126209259,
+          "negative_mass": 0.35488536953926086,
+          "p_000": 0.4331437349319458
+        },
+        "erase_control_106": {
+          "score": 0.48261916637420654,
+          "positive_mass": 0.5555785298347473,
+          "negative_mass": 0.34288349747657776,
+          "p_000": 0.44610321521759033
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "000",
+          "probability": 0.44610318541526794
+        },
+        {
+          "token": " 3",
+          "probability": 0.02798376977443695
+        },
+        {
+          "token": " 4",
+          "probability": 0.02734566666185856
+        },
+        {
+          "token": " 7",
+          "probability": 0.026398176327347755
+        },
+        {
+          "token": " 6",
+          "probability": 0.025653328746557236
+        }
+      ]
+    },
+    {
+      "pair": 11,
+      "family": "grouping",
+      "block": 185,
+      "label": 0,
+      "prompt": "The population of the largest city was officially estimated at 600,",
+      "local_token_ids": [
+        1055,
+        475,
+        15
+      ],
+      "local_tokens": [
+        " 6",
+        "00",
+        ","
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 0.8477628231048584,
+          "positive_mass": 0.5324646830558777,
+          "negative_mass": 0.22809305787086487,
+          "p_000": 0.46780961751937866
+        },
+        "erase_all": {
+          "score": -4.062312126159668,
+          "positive_mass": 0.00095152179710567,
+          "negative_mass": 0.055291496217250824,
+          "p_000": 1.2475542462198064e-05
+        },
+        "erase_late": {
+          "score": -1.4021756649017334,
+          "positive_mass": 0.13524290919303894,
+          "negative_mass": 0.5496315360069275,
+          "p_000": 0.07904331386089325
+        },
+        "opposite_patch_all": {
+          "score": -0.7321765422821045,
+          "positive_mass": 0.23615653812885284,
+          "negative_mass": 0.4911115765571594,
+          "p_000": 0.18037357926368713
+        },
+        "opposite_patch_late": {
+          "score": -0.7321765422821045,
+          "positive_mass": 0.23615653812885284,
+          "negative_mass": 0.4911115765571594,
+          "p_000": 0.18037357926368713
+        },
+        "same_label_patch_late": {
+          "score": 0.5088839530944824,
+          "positive_mass": 0.47433745861053467,
+          "negative_mass": 0.28515562415122986,
+          "p_000": 0.4232451319694519
+        },
+        "erase_control_106": {
+          "score": 0.8477628231048584,
+          "positive_mass": 0.5324646830558777,
+          "negative_mass": 0.22809305787086487,
+          "p_000": 0.46780961751937866
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "000",
+          "probability": 0.46780964732170105
+        },
+        {
+          "token": " and",
+          "probability": 0.024221884086728096
+        },
+        {
+          "token": "5",
+          "probability": 0.0153868542984128
+        },
+        {
+          "token": " 4",
+          "probability": 0.014657706953585148
+        },
+        {
+          "token": " 3",
+          "probability": 0.013086648657917976
+        }
+      ]
+    },
+    {
+      "pair": 11,
+      "family": "grouping",
+      "block": 185,
+      "label": 1,
+      "prompt": "The possible sample sizes were 100, 200, 600,",
+      "local_token_ids": [
+        1055,
+        475,
+        15
+      ],
+      "local_tokens": [
+        " 6",
+        "00",
+        ","
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "scores": {
+        "baseline": {
+          "score": 0.37512528896331787,
+          "positive_mass": 0.5285205841064453,
+          "negative_mass": 0.3632010221481323,
+          "p_000": 0.42469725012779236
+        },
+        "erase_all": {
+          "score": -3.403654098510742,
+          "positive_mass": 0.00031597609631717205,
+          "negative_mass": 0.009502599015831947,
+          "p_000": 6.924772151251091e-06
+        },
+        "erase_late": {
+          "score": -0.35785770416259766,
+          "positive_mass": 0.3479413688182831,
+          "negative_mass": 0.49764734506607056,
+          "p_000": 0.2244434356689453
+        },
+        "opposite_patch_all": {
+          "score": 1.6211223602294922,
+          "positive_mass": 0.7781981229782104,
+          "negative_mass": 0.15383164584636688,
+          "p_000": 0.6913097500801086
+        },
+        "opposite_patch_late": {
+          "score": 1.6211223602294922,
+          "positive_mass": 0.7781981229782104,
+          "negative_mass": 0.15383164584636688,
+          "p_000": 0.6913097500801086
+        },
+        "same_label_patch_late": {
+          "score": 0.4161779284477234,
+          "positive_mass": 0.5377339124679565,
+          "negative_mass": 0.35466936230659485,
+          "p_000": 0.43332406878471375
+        },
+        "erase_control_106": {
+          "score": 0.37512528896331787,
+          "positive_mass": 0.5285205841064453,
+          "negative_mass": 0.3632010221481323,
+          "p_000": 0.42469725012779236
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "000",
+          "probability": 0.42469725012779236
+        },
+        {
+          "token": " 3",
+          "probability": 0.029996631667017937
+        },
+        {
+          "token": " 7",
+          "probability": 0.027650432661175728
+        },
+        {
+          "token": " 4",
+          "probability": 0.02720838412642479
+        },
+        {
+          "token": " 6",
+          "probability": 0.02628381922841072
+        }
+      ]
+    },
+    {
+      "pair": 12,
+      "family": "period",
+      "block": 148,
+      "label": 0,
+      "prompt": "The number of people was 123.",
+      "local_token_ids": [
+        1726,
+        22,
+        17
+      ],
+      "local_tokens": [
+        " 12",
+        "3",
+        "."
+      ],
+      "called_by_pass": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "scores": {
+        "baseline": {
+          "score": -0.4640944004058838,
+          "positive_mass": 0.2949775159358978,
+          "negative_mass": 0.4691832959651947,
+          "p_000": 0.0008275349391624331
+        },
+        "erase_all": {
+          "score": 0.6620841026306152,
+          "positive_mass": 0.08430507034063339,
+          "negative_mass": 0.0434824675321579,
+          "p_000": 3.9367820136249065e-05
+        },
+        "erase_late": {
+          "score": -0.4640944004058838,
+          "positive_mass": 0.2949775159358978,
+          "negative_mass": 0.4691832959651947,
+          "p_000": 0.0008275349391624331
+        },
+        "opposite_patch_all": {
+          "score": -0.4640944004058838,
+          "positive_mass": 0.2949775159358978,
+          "negative_mass": 0.4691832959651947,
+          "p_000": 0.0008275349391624331
+        },
+        "opposite_patch_late": {
+          "score": -0.4640944004058838,
+          "positive_mass": 0.2949775159358978,
+          "negative_mass": 0.4691832959651947,
+          "p_000": 0.0008275349391624331
+        },
+        "same_label_patch_late": {
+          "score": -0.4640944004058838,
+          "positive_mass": 0.2949775159358978,
+          "negative_mass": 0.4691832959651947,
+          "p_000": 0.0008275349391624331
+        },
+        "erase_control_106": {
+          "score": -0.12752926349639893,
+          "positive_mass": 0.34810274839401245,
+          "negative_mass": 0.39545106887817383,
+          "p_000": 0.0012101333122700453
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "5",
+          "probability": 0.0680638775229454
+        },
+        {
+          "token": "7",
+          "probability": 0.05629696324467659
+        },
+        {
+          "token": "4",
+          "probability": 0.052716001868247986
+        },
+        {
+          "token": " The",
+          "probability": 0.04969990625977516
+        },
+        {
+          "token": "6",
+          "probability": 0.04428612068295479
+        }
+      ]
+    },
+    {
+      "pair": 12,
+      "family": "period",
+      "block": 148,
+      "label": 1,
+      "prompt": "The measured temperature was 123.",
+      "local_token_ids": [
+        1726,
+        22,
+        17
+      ],
+      "local_tokens": [
+        " 12",
+        "3",
+        "."
+      ],
+      "called_by_pass": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "scores": {
+        "baseline": {
+          "score": -1.8748507499694824,
+          "positive_mass": 0.10703868418931961,
+          "negative_mass": 0.6978757381439209,
+          "p_000": 0.0010668726172298193
+        },
+        "erase_all": {
+          "score": -1.7123726606369019,
+          "positive_mass": 0.03107026033103466,
+          "negative_mass": 0.17219433188438416,
+          "p_000": 0.0001143773042713292
+        },
+        "erase_late": {
+          "score": -1.8748507499694824,
+          "positive_mass": 0.10703868418931961,
+          "negative_mass": 0.6978757381439209,
+          "p_000": 0.0010668726172298193
+        },
+        "opposite_patch_all": {
+          "score": -1.8748507499694824,
+          "positive_mass": 0.10703868418931961,
+          "negative_mass": 0.6978757381439209,
+          "p_000": 0.0010668726172298193
+        },
+        "opposite_patch_late": {
+          "score": -1.8748507499694824,
+          "positive_mass": 0.10703868418931961,
+          "negative_mass": 0.6978757381439209,
+          "p_000": 0.0010668726172298193
+        },
+        "same_label_patch_late": {
+          "score": -1.8748507499694824,
+          "positive_mass": 0.10703868418931961,
+          "negative_mass": 0.6978757381439209,
+          "p_000": 0.0010668726172298193
+        },
+        "erase_control_106": {
+          "score": -1.3309268951416016,
+          "positive_mass": 0.15869712829589844,
+          "negative_mass": 0.6005971431732178,
+          "p_000": 0.0019154659239575267
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "5",
+          "probability": 0.13597546517848969
+        },
+        {
+          "token": "4",
+          "probability": 0.07032980024814606
+        },
+        {
+          "token": "7",
+          "probability": 0.05980425328016281
+        },
+        {
+          "token": "3",
+          "probability": 0.05890706181526184
+        },
+        {
+          "token": "6",
+          "probability": 0.05863455682992935
+        }
+      ]
+    },
+    {
+      "pair": 13,
+      "family": "period",
+      "block": 148,
+      "label": 0,
+      "prompt": "The final count was 123.",
+      "local_token_ids": [
+        1726,
+        22,
+        17
+      ],
+      "local_tokens": [
+        " 12",
+        "3",
+        "."
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "scores": {
+        "baseline": {
+          "score": 0.3424556255340576,
+          "positive_mass": 0.4433149993419647,
+          "negative_mass": 0.3147645592689514,
+          "p_000": 0.0008562005823478103
+        },
+        "erase_all": {
+          "score": 0.44951415061950684,
+          "positive_mass": 0.08353161811828613,
+          "negative_mass": 0.053287990391254425,
+          "p_000": 0.00011315651499899104
+        },
+        "erase_late": {
+          "score": 0.04299020767211914,
+          "positive_mass": 0.36848562955856323,
+          "negative_mass": 0.35298001766204834,
+          "p_000": 0.0009522652253508568
+        },
+        "opposite_patch_all": {
+          "score": 0.3421969413757324,
+          "positive_mass": 0.4432172179222107,
+          "negative_mass": 0.31477656960487366,
+          "p_000": 0.0008622128516435623
+        },
+        "opposite_patch_late": {
+          "score": 0.3421969413757324,
+          "positive_mass": 0.4432172179222107,
+          "negative_mass": 0.31477656960487366,
+          "p_000": 0.0008622128516435623
+        },
+        "same_label_patch_late": {
+          "score": 0.26107001304626465,
+          "positive_mass": 0.42822739481925964,
+          "negative_mass": 0.3298323154449463,
+          "p_000": 0.0008825755794532597
+        },
+        "erase_control_106": {
+          "score": 0.6755459308624268,
+          "positive_mass": 0.497067391872406,
+          "negative_mass": 0.2529469132423401,
+          "p_000": 0.0011189214419573545
+        }
+      },
+      "top_predictions": [
+        {
+          "token": " The",
+          "probability": 0.11855665594339371
+        },
+        {
+          "token": "\n",
+          "probability": 0.09357822686433792
+        },
+        {
+          "token": "5",
+          "probability": 0.046933531761169434
+        },
+        {
+          "token": "4",
+          "probability": 0.031955137848854065
+        },
+        {
+          "token": "7",
+          "probability": 0.02845248393714428
+        }
+      ]
+    },
+    {
+      "pair": 13,
+      "family": "period",
+      "block": 148,
+      "label": 1,
+      "prompt": "The ratio was 123.",
+      "local_token_ids": [
+        1726,
+        22,
+        17
+      ],
+      "local_tokens": [
+        " 12",
+        "3",
+        "."
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "scores": {
+        "baseline": {
+          "score": -0.13796985149383545,
+          "positive_mass": 0.34853821992874146,
+          "negative_mass": 0.40010127425193787,
+          "p_000": 0.0008536038221791387
+        },
+        "erase_all": {
+          "score": -0.7320117950439453,
+          "positive_mass": 0.06048516184091568,
+          "negative_mass": 0.12576434016227722,
+          "p_000": 0.00014415537589229643
+        },
+        "erase_late": {
+          "score": -0.4901179075241089,
+          "positive_mass": 0.2727971374988556,
+          "negative_mass": 0.4453437328338623,
+          "p_000": 0.0008854740299284458
+        },
+        "opposite_patch_all": {
+          "score": -0.13810992240905762,
+          "positive_mass": 0.34852808713912964,
+          "negative_mass": 0.4001457691192627,
+          "p_000": 0.0008472143090330064
+        },
+        "opposite_patch_late": {
+          "score": -0.13810992240905762,
+          "positive_mass": 0.34852808713912964,
+          "negative_mass": 0.4001457691192627,
+          "p_000": 0.0008472143090330064
+        },
+        "same_label_patch_late": {
+          "score": -0.20485591888427734,
+          "positive_mass": 0.3365967869758606,
+          "negative_mass": 0.41312146186828613,
+          "p_000": 0.0008618655265308917
+        },
+        "erase_control_106": {
+          "score": 0.20866334438323975,
+          "positive_mass": 0.4048694372177124,
+          "negative_mass": 0.32861971855163574,
+          "p_000": 0.0011499006068333983
+        }
+      },
+      "top_predictions": [
+        {
+          "token": " The",
+          "probability": 0.09227841347455978
+        },
+        {
+          "token": "\n",
+          "probability": 0.08816485106945038
+        },
+        {
+          "token": "5",
+          "probability": 0.06567513942718506
+        },
+        {
+          "token": "4",
+          "probability": 0.038863763213157654
+        },
+        {
+          "token": "6",
+          "probability": 0.03618009015917778
+        }
+      ]
+    },
+    {
+      "pair": 14,
+      "family": "period",
+      "block": 148,
+      "label": 0,
+      "prompt": "The number of students was 123.",
+      "local_token_ids": [
+        1726,
+        22,
+        17
+      ],
+      "local_tokens": [
+        " 12",
+        "3",
+        "."
+      ],
+      "called_by_pass": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "scores": {
+        "baseline": {
+          "score": -0.5511054992675781,
+          "positive_mass": 0.2718339264392853,
+          "negative_mass": 0.47167810797691345,
+          "p_000": 0.00046967112575657666
+        },
+        "erase_all": {
+          "score": 0.17705869674682617,
+          "positive_mass": 0.09233562648296356,
+          "negative_mass": 0.0773523822426796,
+          "p_000": 4.1072373278439045e-05
+        },
+        "erase_late": {
+          "score": -0.5511054992675781,
+          "positive_mass": 0.2718339264392853,
+          "negative_mass": 0.47167810797691345,
+          "p_000": 0.00046967112575657666
+        },
+        "opposite_patch_all": {
+          "score": -0.5511054992675781,
+          "positive_mass": 0.2718339264392853,
+          "negative_mass": 0.47167810797691345,
+          "p_000": 0.00046967112575657666
+        },
+        "opposite_patch_late": {
+          "score": -0.5511054992675781,
+          "positive_mass": 0.2718339264392853,
+          "negative_mass": 0.47167810797691345,
+          "p_000": 0.00046967112575657666
+        },
+        "same_label_patch_late": {
+          "score": -0.5511054992675781,
+          "positive_mass": 0.2718339264392853,
+          "negative_mass": 0.47167810797691345,
+          "p_000": 0.00046967112575657666
+        },
+        "erase_control_106": {
+          "score": -0.3748013973236084,
+          "positive_mass": 0.29776525497436523,
+          "negative_mass": 0.43315985798835754,
+          "p_000": 0.0005616567796096206
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "5",
+          "probability": 0.06992831826210022
+        },
+        {
+          "token": "7",
+          "probability": 0.05691571161150932
+        },
+        {
+          "token": "4",
+          "probability": 0.05113367363810539
+        },
+        {
+          "token": "6",
+          "probability": 0.04778037965297699
+        },
+        {
+          "token": " The",
+          "probability": 0.04501458629965782
+        }
+      ]
+    },
+    {
+      "pair": 14,
+      "family": "period",
+      "block": 148,
+      "label": 1,
+      "prompt": "The measured distance was 123.",
+      "local_token_ids": [
+        1726,
+        22,
+        17
+      ],
+      "local_tokens": [
+        " 12",
+        "3",
+        "."
+      ],
+      "called_by_pass": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "scores": {
+        "baseline": {
+          "score": -1.534543752670288,
+          "positive_mass": 0.14388792216777802,
+          "negative_mass": 0.667526125907898,
+          "p_000": 0.0011896075448021293
+        },
+        "erase_all": {
+          "score": -1.4280873537063599,
+          "positive_mass": 0.034445587545633316,
+          "negative_mass": 0.1436627209186554,
+          "p_000": 0.0001564093545312062
+        },
+        "erase_late": {
+          "score": -1.534543752670288,
+          "positive_mass": 0.14388792216777802,
+          "negative_mass": 0.667526125907898,
+          "p_000": 0.0011896075448021293
+        },
+        "opposite_patch_all": {
+          "score": -1.534543752670288,
+          "positive_mass": 0.14388792216777802,
+          "negative_mass": 0.667526125907898,
+          "p_000": 0.0011896075448021293
+        },
+        "opposite_patch_late": {
+          "score": -1.534543752670288,
+          "positive_mass": 0.14388792216777802,
+          "negative_mass": 0.667526125907898,
+          "p_000": 0.0011896075448021293
+        },
+        "same_label_patch_late": {
+          "score": -1.534543752670288,
+          "positive_mass": 0.14388792216777802,
+          "negative_mass": 0.667526125907898,
+          "p_000": 0.0011896075448021293
+        },
+        "erase_control_106": {
+          "score": -1.1440284252166748,
+          "positive_mass": 0.18907533586025238,
+          "negative_mass": 0.5935811996459961,
+          "p_000": 0.0017384272068738937
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "5",
+          "probability": 0.12168736755847931
+        },
+        {
+          "token": "4",
+          "probability": 0.07043422758579254
+        },
+        {
+          "token": "3",
+          "probability": 0.05721905827522278
+        },
+        {
+          "token": "7",
+          "probability": 0.05674465745687485
+        },
+        {
+          "token": "6",
+          "probability": 0.05670110881328583
+        }
+      ]
+    },
+    {
+      "pair": 15,
+      "family": "period",
+      "block": 148,
+      "label": 0,
+      "prompt": "The total number of votes was 123.",
+      "local_token_ids": [
+        1726,
+        22,
+        17
+      ],
+      "local_tokens": [
+        " 12",
+        "3",
+        "."
+      ],
+      "called_by_pass": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "scores": {
+        "baseline": {
+          "score": -0.9934450387954712,
+          "positive_mass": 0.20683185756206512,
+          "negative_mass": 0.5585539937019348,
+          "p_000": 0.0006121843471191823
+        },
+        "erase_all": {
+          "score": 0.11950874328613281,
+          "positive_mass": 0.10135617852210999,
+          "negative_mass": 0.08993903547525406,
+          "p_000": 5.411887832451612e-05
+        },
+        "erase_late": {
+          "score": -0.9934450387954712,
+          "positive_mass": 0.20683185756206512,
+          "negative_mass": 0.5585539937019348,
+          "p_000": 0.0006121843471191823
+        },
+        "opposite_patch_all": {
+          "score": -0.9934450387954712,
+          "positive_mass": 0.20683185756206512,
+          "negative_mass": 0.5585539937019348,
+          "p_000": 0.0006121843471191823
+        },
+        "opposite_patch_late": {
+          "score": -0.9934450387954712,
+          "positive_mass": 0.20683185756206512,
+          "negative_mass": 0.5585539937019348,
+          "p_000": 0.0006121843471191823
+        },
+        "same_label_patch_late": {
+          "score": -0.9934450387954712,
+          "positive_mass": 0.20683185756206512,
+          "negative_mass": 0.5585539937019348,
+          "p_000": 0.0006121843471191823
+        },
+        "erase_control_106": {
+          "score": -0.5838702917098999,
+          "positive_mass": 0.26158085465431213,
+          "negative_mass": 0.46900513768196106,
+          "p_000": 0.0009609561529941857
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "5",
+          "probability": 0.10036467760801315
+        },
+        {
+          "token": "4",
+          "probability": 0.06376999616622925
+        },
+        {
+          "token": "7",
+          "probability": 0.06002337485551834
+        },
+        {
+          "token": "6",
+          "probability": 0.05860498175024986
+        },
+        {
+          "token": "8",
+          "probability": 0.0436524860560894
+        }
+      ]
+    },
+    {
+      "pair": 15,
+      "family": "period",
+      "block": 148,
+      "label": 1,
+      "prompt": "The final average measured weight was 123.",
+      "local_token_ids": [
+        1726,
+        22,
+        17
+      ],
+      "local_tokens": [
+        " 12",
+        "3",
+        "."
+      ],
+      "called_by_pass": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "scores": {
+        "baseline": {
+          "score": -1.9358770847320557,
+          "positive_mass": 0.0946773961186409,
+          "negative_mass": 0.6561256647109985,
+          "p_000": 0.0011703259078785777
+        },
+        "erase_all": {
+          "score": -1.2398154735565186,
+          "positive_mass": 0.02903495356440544,
+          "negative_mass": 0.10031505674123764,
+          "p_000": 8.650225936435163e-05
+        },
+        "erase_late": {
+          "score": -1.9358770847320557,
+          "positive_mass": 0.0946773961186409,
+          "negative_mass": 0.6561256647109985,
+          "p_000": 0.0011703259078785777
+        },
+        "opposite_patch_all": {
+          "score": -1.9358770847320557,
+          "positive_mass": 0.0946773961186409,
+          "negative_mass": 0.6561256647109985,
+          "p_000": 0.0011703259078785777
+        },
+        "opposite_patch_late": {
+          "score": -1.9358770847320557,
+          "positive_mass": 0.0946773961186409,
+          "negative_mass": 0.6561256647109985,
+          "p_000": 0.0011703259078785777
+        },
+        "same_label_patch_late": {
+          "score": -1.9358770847320557,
+          "positive_mass": 0.0946773961186409,
+          "negative_mass": 0.6561256647109985,
+          "p_000": 0.0011703259078785777
+        },
+        "erase_control_106": {
+          "score": -1.427917242050171,
+          "positive_mass": 0.13698074221611023,
+          "negative_mass": 0.5712103843688965,
+          "p_000": 0.0018119276501238346
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "5",
+          "probability": 0.136910080909729
+        },
+        {
+          "token": "4",
+          "probability": 0.0684034526348114
+        },
+        {
+          "token": "6",
+          "probability": 0.05898827314376831
+        },
+        {
+          "token": "7",
+          "probability": 0.05612250044941902
+        },
+        {
+          "token": "3",
+          "probability": 0.05439833551645279
+        }
+      ]
+    },
+    {
+      "pair": 16,
+      "family": "period",
+      "block": 148,
+      "label": 0,
+      "prompt": "The number of people was 257.",
+      "local_token_ids": [
+        2614,
+        26,
+        17
+      ],
+      "local_tokens": [
+        " 25",
+        "7",
+        "."
+      ],
+      "called_by_pass": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "scores": {
+        "baseline": {
+          "score": 0.8531498908996582,
+          "positive_mass": 0.567635715007782,
+          "negative_mass": 0.24185298383235931,
+          "p_000": 0.0006852227379567921
+        },
+        "erase_all": {
+          "score": 1.1282188892364502,
+          "positive_mass": 0.06042668595910072,
+          "negative_mass": 0.01955462619662285,
+          "p_000": 2.5266819648095407e-05
+        },
+        "erase_late": {
+          "score": 0.8531498908996582,
+          "positive_mass": 0.567635715007782,
+          "negative_mass": 0.24185298383235931,
+          "p_000": 0.0006852227379567921
+        },
+        "opposite_patch_all": {
+          "score": 0.8531498908996582,
+          "positive_mass": 0.567635715007782,
+          "negative_mass": 0.24185298383235931,
+          "p_000": 0.0006852227379567921
+        },
+        "opposite_patch_late": {
+          "score": 0.8531498908996582,
+          "positive_mass": 0.567635715007782,
+          "negative_mass": 0.24185298383235931,
+          "p_000": 0.0006852227379567921
+        },
+        "same_label_patch_late": {
+          "score": 0.8531498908996582,
+          "positive_mass": 0.567635715007782,
+          "negative_mass": 0.24185298383235931,
+          "p_000": 0.0006852227379567921
+        },
+        "erase_control_106": {
+          "score": 1.2077337503433228,
+          "positive_mass": 0.6161506175994873,
+          "negative_mass": 0.1841513216495514,
+          "p_000": 0.0009747127769514918
+        }
+      },
+      "top_predictions": [
+        {
+          "token": " The",
+          "probability": 0.097697913646698
+        },
+        {
+          "token": "\n",
+          "probability": 0.07120728492736816
+        },
+        {
+          "token": "5",
+          "probability": 0.04686466231942177
+        },
+        {
+          "token": " In",
+          "probability": 0.029587458819150925
+        },
+        {
+          "token": " They",
+          "probability": 0.02638910710811615
+        }
+      ]
+    },
+    {
+      "pair": 16,
+      "family": "period",
+      "block": 148,
+      "label": 1,
+      "prompt": "The measured temperature was 257.",
+      "local_token_ids": [
+        2614,
+        26,
+        17
+      ],
+      "local_tokens": [
+        " 25",
+        "7",
+        "."
+      ],
+      "called_by_pass": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "scores": {
+        "baseline": {
+          "score": -0.4944077730178833,
+          "positive_mass": 0.29710546135902405,
+          "negative_mass": 0.4871124029159546,
+          "p_000": 0.001183892134577036
+        },
+        "erase_all": {
+          "score": -1.6619759798049927,
+          "positive_mass": 0.026233132928609848,
+          "negative_mass": 0.13824109733104706,
+          "p_000": 0.00014032016042619944
+        },
+        "erase_late": {
+          "score": -0.4944077730178833,
+          "positive_mass": 0.29710546135902405,
+          "negative_mass": 0.4871124029159546,
+          "p_000": 0.001183892134577036
+        },
+        "opposite_patch_all": {
+          "score": -0.4944077730178833,
+          "positive_mass": 0.29710546135902405,
+          "negative_mass": 0.4871124029159546,
+          "p_000": 0.001183892134577036
+        },
+        "opposite_patch_late": {
+          "score": -0.4944077730178833,
+          "positive_mass": 0.29710546135902405,
+          "negative_mass": 0.4871124029159546,
+          "p_000": 0.001183892134577036
+        },
+        "same_label_patch_late": {
+          "score": -0.4944077730178833,
+          "positive_mass": 0.29710546135902405,
+          "negative_mass": 0.4871124029159546,
+          "p_000": 0.001183892134577036
+        },
+        "erase_control_106": {
+          "score": 0.03657889366149902,
+          "positive_mass": 0.3833921551704407,
+          "negative_mass": 0.3696214556694031,
+          "p_000": 0.0018677781336009502
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "5",
+          "probability": 0.10684303939342499
+        },
+        {
+          "token": " The",
+          "probability": 0.06919211149215698
+        },
+        {
+          "token": "\n",
+          "probability": 0.06304305046796799
+        },
+        {
+          "token": "6",
+          "probability": 0.04220353811979294
+        },
+        {
+          "token": "0",
+          "probability": 0.04188249260187149
+        }
+      ]
+    },
+    {
+      "pair": 17,
+      "family": "period",
+      "block": 148,
+      "label": 0,
+      "prompt": "The final count was 257.",
+      "local_token_ids": [
+        2614,
+        26,
+        17
+      ],
+      "local_tokens": [
+        " 25",
+        "7",
+        "."
+      ],
+      "called_by_pass": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "scores": {
+        "baseline": {
+          "score": 1.0443695783615112,
+          "positive_mass": 0.5676838755607605,
+          "negative_mass": 0.19977566599845886,
+          "p_000": 0.0011568429181352258
+        },
+        "erase_all": {
+          "score": 0.7396247386932373,
+          "positive_mass": 0.07769826054573059,
+          "negative_mass": 0.03708483651280403,
+          "p_000": 0.00011718196765286848
+        },
+        "erase_late": {
+          "score": 1.0443695783615112,
+          "positive_mass": 0.5676838755607605,
+          "negative_mass": 0.19977566599845886,
+          "p_000": 0.0011568429181352258
+        },
+        "opposite_patch_all": {
+          "score": 1.0443695783615112,
+          "positive_mass": 0.5676838755607605,
+          "negative_mass": 0.19977566599845886,
+          "p_000": 0.0011568429181352258
+        },
+        "opposite_patch_late": {
+          "score": 1.0443695783615112,
+          "positive_mass": 0.5676838755607605,
+          "negative_mass": 0.19977566599845886,
+          "p_000": 0.0011568429181352258
+        },
+        "same_label_patch_late": {
+          "score": 1.0443695783615112,
+          "positive_mass": 0.5676838755607605,
+          "negative_mass": 0.19977566599845886,
+          "p_000": 0.0011568429181352258
+        },
+        "erase_control_106": {
+          "score": 1.5192387104034424,
+          "positive_mass": 0.6240097284317017,
+          "negative_mass": 0.13658228516578674,
+          "p_000": 0.0015718957874923944
+        }
+      },
+      "top_predictions": [
+        {
+          "token": " The",
+          "probability": 0.13726136088371277
+        },
+        {
+          "token": "\n",
+          "probability": 0.08852030336856842
+        },
+        {
+          "token": "5",
+          "probability": 0.033358216285705566
+        },
+        {
+          "token": " In",
+          "probability": 0.027765542268753052
+        },
+        {
+          "token": "4",
+          "probability": 0.018470853567123413
+        }
+      ]
+    },
+    {
+      "pair": 17,
+      "family": "period",
+      "block": 148,
+      "label": 1,
+      "prompt": "The ratio was 257.",
+      "local_token_ids": [
+        2614,
+        26,
+        17
+      ],
+      "local_tokens": [
+        " 25",
+        "7",
+        "."
+      ],
+      "called_by_pass": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "scores": {
+        "baseline": {
+          "score": 0.5164273977279663,
+          "positive_mass": 0.4719524085521698,
+          "negative_mass": 0.2815896272659302,
+          "p_000": 0.0010459789773449302
+        },
+        "erase_all": {
+          "score": -0.3185241222381592,
+          "positive_mass": 0.05679922178387642,
+          "negative_mass": 0.0781044214963913,
+          "p_000": 0.0001220313788508065
+        },
+        "erase_late": {
+          "score": 0.5164273977279663,
+          "positive_mass": 0.4719524085521698,
+          "negative_mass": 0.2815896272659302,
+          "p_000": 0.0010459789773449302
+        },
+        "opposite_patch_all": {
+          "score": 0.5164273977279663,
+          "positive_mass": 0.4719524085521698,
+          "negative_mass": 0.2815896272659302,
+          "p_000": 0.0010459789773449302
+        },
+        "opposite_patch_late": {
+          "score": 0.5164273977279663,
+          "positive_mass": 0.4719524085521698,
+          "negative_mass": 0.2815896272659302,
+          "p_000": 0.0010459789773449302
+        },
+        "same_label_patch_late": {
+          "score": 0.5164273977279663,
+          "positive_mass": 0.4719524085521698,
+          "negative_mass": 0.2815896272659302,
+          "p_000": 0.0010459789773449302
+        },
+        "erase_control_106": {
+          "score": 1.033305287361145,
+          "positive_mass": 0.5444007515907288,
+          "negative_mass": 0.19371353089809418,
+          "p_000": 0.0014174807583913207
+        }
+      },
+      "top_predictions": [
+        {
+          "token": " The",
+          "probability": 0.11452062427997589
+        },
+        {
+          "token": "\n",
+          "probability": 0.08773301541805267
+        },
+        {
+          "token": "5",
+          "probability": 0.049910787492990494
+        },
+        {
+          "token": "6",
+          "probability": 0.025648735463619232
+        },
+        {
+          "token": " In",
+          "probability": 0.02507656440138817
+        }
+      ]
+    },
+    {
+      "pair": 18,
+      "family": "period",
+      "block": 148,
+      "label": 0,
+      "prompt": "The number of students was 257.",
+      "local_token_ids": [
+        2614,
+        26,
+        17
+      ],
+      "local_tokens": [
+        " 25",
+        "7",
+        "."
+      ],
+      "called_by_pass": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "scores": {
+        "baseline": {
+          "score": 0.6142950057983398,
+          "positive_mass": 0.5104227066040039,
+          "negative_mass": 0.27615001797676086,
+          "p_000": 0.00048191213863901794
+        },
+        "erase_all": {
+          "score": 0.6177570819854736,
+          "positive_mass": 0.07051557302474976,
+          "negative_mass": 0.03801863640546799,
+          "p_000": 3.3957574487430975e-05
+        },
+        "erase_late": {
+          "score": 0.6142950057983398,
+          "positive_mass": 0.5104227066040039,
+          "negative_mass": 0.27615001797676086,
+          "p_000": 0.00048191213863901794
+        },
+        "opposite_patch_all": {
+          "score": 0.6142950057983398,
+          "positive_mass": 0.5104227066040039,
+          "negative_mass": 0.27615001797676086,
+          "p_000": 0.00048191213863901794
+        },
+        "opposite_patch_late": {
+          "score": 0.6142950057983398,
+          "positive_mass": 0.5104227066040039,
+          "negative_mass": 0.27615001797676086,
+          "p_000": 0.00048191213863901794
+        },
+        "same_label_patch_late": {
+          "score": 0.6142950057983398,
+          "positive_mass": 0.5104227066040039,
+          "negative_mass": 0.27615001797676086,
+          "p_000": 0.00048191213863901794
+        },
+        "erase_control_106": {
+          "score": 0.968549370765686,
+          "positive_mass": 0.5629084706306458,
+          "negative_mass": 0.2136988341808319,
+          "p_000": 0.0006295553757809103
+        }
+      },
+      "top_predictions": [
+        {
+          "token": " The",
+          "probability": 0.09448882937431335
+        },
+        {
+          "token": "\n",
+          "probability": 0.07707880437374115
+        },
+        {
+          "token": "5",
+          "probability": 0.054778069257736206
+        },
+        {
+          "token": "6",
+          "probability": 0.028370434418320656
+        },
+        {
+          "token": "7",
+          "probability": 0.027768472209572792
+        }
+      ]
+    },
+    {
+      "pair": 18,
+      "family": "period",
+      "block": 148,
+      "label": 1,
+      "prompt": "The measured distance was 257.",
+      "local_token_ids": [
+        2614,
+        26,
+        17
+      ],
+      "local_tokens": [
+        " 25",
+        "7",
+        "."
+      ],
+      "called_by_pass": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "scores": {
+        "baseline": {
+          "score": -0.23647725582122803,
+          "positive_mass": 0.34220919013023376,
+          "negative_mass": 0.43350332975387573,
+          "p_000": 0.0011575121898204088
+        },
+        "erase_all": {
+          "score": -1.518630027770996,
+          "positive_mass": 0.02465911954641342,
+          "negative_mass": 0.1125926747918129,
+          "p_000": 0.0001335190172540024
+        },
+        "erase_late": {
+          "score": -0.23647725582122803,
+          "positive_mass": 0.34220919013023376,
+          "negative_mass": 0.43350332975387573,
+          "p_000": 0.0011575121898204088
+        },
+        "opposite_patch_all": {
+          "score": -0.23647725582122803,
+          "positive_mass": 0.34220919013023376,
+          "negative_mass": 0.43350332975387573,
+          "p_000": 0.0011575121898204088
+        },
+        "opposite_patch_late": {
+          "score": -0.23647725582122803,
+          "positive_mass": 0.34220919013023376,
+          "negative_mass": 0.43350332975387573,
+          "p_000": 0.0011575121898204088
+        },
+        "same_label_patch_late": {
+          "score": -0.23647725582122803,
+          "positive_mass": 0.34220919013023376,
+          "negative_mass": 0.43350332975387573,
+          "p_000": 0.0011575121898204088
+        },
+        "erase_control_106": {
+          "score": 0.2934786081314087,
+          "positive_mass": 0.4295934736728668,
+          "negative_mass": 0.3203328847885132,
+          "p_000": 0.0017548947362229228
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "5",
+          "probability": 0.08858095109462738
+        },
+        {
+          "token": " The",
+          "probability": 0.08206583559513092
+        },
+        {
+          "token": "\n",
+          "probability": 0.07509906589984894
+        },
+        {
+          "token": "6",
+          "probability": 0.039832472801208496
+        },
+        {
+          "token": "0",
+          "probability": 0.03949512168765068
+        }
+      ]
+    },
+    {
+      "pair": 19,
+      "family": "period",
+      "block": 148,
+      "label": 0,
+      "prompt": "The total number of votes was 257.",
+      "local_token_ids": [
+        2614,
+        26,
+        17
+      ],
+      "local_tokens": [
+        " 25",
+        "7",
+        "."
+      ],
+      "called_by_pass": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "scores": {
+        "baseline": {
+          "score": 0.20666122436523438,
+          "positive_mass": 0.42080211639404297,
+          "negative_mass": 0.34223631024360657,
+          "p_000": 0.0008749935077503324
+        },
+        "erase_all": {
+          "score": 0.04653215408325195,
+          "positive_mass": 0.0793747752904892,
+          "negative_mass": 0.07576591521501541,
+          "p_000": 8.184443140635267e-05
+        },
+        "erase_late": {
+          "score": 0.20666122436523438,
+          "positive_mass": 0.42080211639404297,
+          "negative_mass": 0.34223631024360657,
+          "p_000": 0.0008749935077503324
+        },
+        "opposite_patch_all": {
+          "score": 0.20666122436523438,
+          "positive_mass": 0.42080211639404297,
+          "negative_mass": 0.34223631024360657,
+          "p_000": 0.0008749935077503324
+        },
+        "opposite_patch_late": {
+          "score": 0.20666122436523438,
+          "positive_mass": 0.42080211639404297,
+          "negative_mass": 0.34223631024360657,
+          "p_000": 0.0008749935077503324
+        },
+        "same_label_patch_late": {
+          "score": 0.20666122436523438,
+          "positive_mass": 0.42080211639404297,
+          "negative_mass": 0.34223631024360657,
+          "p_000": 0.0008749935077503324
+        },
+        "erase_control_106": {
+          "score": 0.5809835195541382,
+          "positive_mass": 0.47195884585380554,
+          "negative_mass": 0.2639892101287842,
+          "p_000": 0.0012292603496462107
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "\n",
+          "probability": 0.07561442255973816
+        },
+        {
+          "token": "5",
+          "probability": 0.07050170004367828
+        },
+        {
+          "token": " The",
+          "probability": 0.0577545203268528
+        },
+        {
+          "token": "6",
+          "probability": 0.03604210540652275
+        },
+        {
+          "token": "4",
+          "probability": 0.033011529594659805
+        }
+      ]
+    },
+    {
+      "pair": 19,
+      "family": "period",
+      "block": 148,
+      "label": 1,
+      "prompt": "The final average measured weight was 257.",
+      "local_token_ids": [
+        2614,
+        26,
+        17
+      ],
+      "local_tokens": [
+        " 25",
+        "7",
+        "."
+      ],
+      "called_by_pass": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "scores": {
+        "baseline": {
+          "score": -0.8000781536102295,
+          "positive_mass": 0.23730717599391937,
+          "negative_mass": 0.5281780958175659,
+          "p_000": 0.001409241114743054
+        },
+        "erase_all": {
+          "score": -1.3471169471740723,
+          "positive_mass": 0.025540849193930626,
+          "negative_mass": 0.09823828935623169,
+          "p_000": 0.0001148762385128066
+        },
+        "erase_late": {
+          "score": -0.8000781536102295,
+          "positive_mass": 0.23730717599391937,
+          "negative_mass": 0.5281780958175659,
+          "p_000": 0.001409241114743054
+        },
+        "opposite_patch_all": {
+          "score": -0.8000781536102295,
+          "positive_mass": 0.23730717599391937,
+          "negative_mass": 0.5281780958175659,
+          "p_000": 0.001409241114743054
+        },
+        "opposite_patch_late": {
+          "score": -0.8000781536102295,
+          "positive_mass": 0.23730717599391937,
+          "negative_mass": 0.5281780958175659,
+          "p_000": 0.001409241114743054
+        },
+        "same_label_patch_late": {
+          "score": -0.8000781536102295,
+          "positive_mass": 0.23730717599391937,
+          "negative_mass": 0.5281780958175659,
+          "p_000": 0.001409241114743054
+        },
+        "erase_control_106": {
+          "score": -0.23481404781341553,
+          "positive_mass": 0.3183598518371582,
+          "negative_mass": 0.4026212990283966,
+          "p_000": 0.002009617630392313
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "5",
+          "probability": 0.12195520848035812
+        },
+        {
+          "token": "\n",
+          "probability": 0.05389808863401413
+        },
+        {
+          "token": "6",
+          "probability": 0.04862265661358833
+        },
+        {
+          "token": " The",
+          "probability": 0.04680488258600235
+        },
+        {
+          "token": "4",
+          "probability": 0.0458349846303463
+        }
+      ]
+    },
+    {
+      "pair": 20,
+      "family": "period",
+      "block": 148,
+      "label": 0,
+      "prompt": "The number of people was 479.",
+      "local_token_ids": [
+        26,
+        28,
+        17
+      ],
+      "local_tokens": [
+        "7",
+        "9",
+        "."
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 1.8264490365982056,
+          "positive_mass": 0.6772753596305847,
+          "negative_mass": 0.10903062671422958,
+          "p_000": 0.0005775541067123413
+        },
+        "erase_all": {
+          "score": 1.021144151687622,
+          "positive_mass": 0.10187142342329025,
+          "negative_mass": 0.03669231757521629,
+          "p_000": 6.167098763398826e-05
+        },
+        "erase_late": {
+          "score": 0.9445674419403076,
+          "positive_mass": 0.5596292614936829,
+          "negative_mass": 0.21761059761047363,
+          "p_000": 0.0010041047353297472
+        },
+        "opposite_patch_all": {
+          "score": 1.8594307899475098,
+          "positive_mass": 0.6785925626754761,
+          "negative_mass": 0.10569843649864197,
+          "p_000": 0.0005461910041049123
+        },
+        "opposite_patch_late": {
+          "score": 1.8594307899475098,
+          "positive_mass": 0.6785925626754761,
+          "negative_mass": 0.10569843649864197,
+          "p_000": 0.0005461910041049123
+        },
+        "same_label_patch_late": {
+          "score": 1.816948652267456,
+          "positive_mass": 0.672840416431427,
+          "negative_mass": 0.10935062170028687,
+          "p_000": 0.0005589748034253716
+        },
+        "erase_control_106": {
+          "score": 1.8264490365982056,
+          "positive_mass": 0.6772753596305847,
+          "negative_mass": 0.10903062671422958,
+          "p_000": 0.0005775541067123413
+        }
+      },
+      "top_predictions": [
+        {
+          "token": " The",
+          "probability": 0.16417460143566132
+        },
+        {
+          "token": "\n",
+          "probability": 0.1394546777009964
+        },
+        {
+          "token": " In",
+          "probability": 0.0297356229275465
+        },
+        {
+          "token": " They",
+          "probability": 0.024215824902057648
+        },
+        {
+          "token": "5",
+          "probability": 0.020455148071050644
+        }
+      ]
+    },
+    {
+      "pair": 20,
+      "family": "period",
+      "block": 148,
+      "label": 1,
+      "prompt": "The measured temperature was 479.",
+      "local_token_ids": [
+        26,
+        28,
+        17
+      ],
+      "local_tokens": [
+        "7",
+        "9",
+        "."
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 0.9066096544265747,
+          "positive_mass": 0.5304452776908875,
+          "negative_mass": 0.21424217522144318,
+          "p_000": 0.0010858939494937658
+        },
+        "erase_all": {
+          "score": -1.4197628498077393,
+          "positive_mass": 0.043844010680913925,
+          "negative_mass": 0.18134494125843048,
+          "p_000": 0.00031010014936327934
+        },
+        "erase_late": {
+          "score": -0.0832219123840332,
+          "positive_mass": 0.3538656234741211,
+          "negative_mass": 0.38457515835762024,
+          "p_000": 0.0017087861197069287
+        },
+        "opposite_patch_all": {
+          "score": 0.8725283145904541,
+          "positive_mass": 0.5270180106163025,
+          "negative_mass": 0.22023747861385345,
+          "p_000": 0.0011390227591618896
+        },
+        "opposite_patch_late": {
+          "score": 0.8725283145904541,
+          "positive_mass": 0.5270180106163025,
+          "negative_mass": 0.22023747861385345,
+          "p_000": 0.0011390227591618896
+        },
+        "same_label_patch_late": {
+          "score": 0.8893420696258545,
+          "positive_mass": 0.5272794961929321,
+          "negative_mass": 0.216672882437706,
+          "p_000": 0.001095763174816966
+        },
+        "erase_control_106": {
+          "score": 0.9066096544265747,
+          "positive_mass": 0.5304452776908875,
+          "negative_mass": 0.21424217522144318,
+          "p_000": 0.0010858939494937658
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "\n",
+          "probability": 0.14925995469093323
+        },
+        {
+          "token": " The",
+          "probability": 0.1484803855419159
+        },
+        {
+          "token": "5",
+          "probability": 0.042583853006362915
+        },
+        {
+          "token": "0",
+          "probability": 0.02750938944518566
+        },
+        {
+          "token": " In",
+          "probability": 0.02449549175798893
+        }
+      ]
+    },
+    {
+      "pair": 21,
+      "family": "period",
+      "block": 148,
+      "label": 0,
+      "prompt": "The final count was 479.",
+      "local_token_ids": [
+        26,
+        28,
+        17
+      ],
+      "local_tokens": [
+        "7",
+        "9",
+        "."
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 1.6519466638565063,
+          "positive_mass": 0.6317700147628784,
+          "negative_mass": 0.12109541893005371,
+          "p_000": 0.0008470478933304548
+        },
+        "erase_all": {
+          "score": 0.45746898651123047,
+          "positive_mass": 0.10347699373960495,
+          "negative_mass": 0.06548888236284256,
+          "p_000": 0.00024814874632284045
+        },
+        "erase_late": {
+          "score": 0.8782739639282227,
+          "positive_mass": 0.5180785655975342,
+          "negative_mass": 0.21526138484477997,
+          "p_000": 0.0015033431118354201
+        },
+        "opposite_patch_all": {
+          "score": 1.6817071437835693,
+          "positive_mass": 0.6364305019378662,
+          "negative_mass": 0.11841177195310593,
+          "p_000": 0.0008369100978597999
+        },
+        "opposite_patch_late": {
+          "score": 1.6817071437835693,
+          "positive_mass": 0.6364305019378662,
+          "negative_mass": 0.11841177195310593,
+          "p_000": 0.0008369100978597999
+        },
+        "same_label_patch_late": {
+          "score": 1.6448800563812256,
+          "positive_mass": 0.6333425045013428,
+          "negative_mass": 0.12225771695375443,
+          "p_000": 0.0008597467094659805
+        },
+        "erase_control_106": {
+          "score": 1.6519466638565063,
+          "positive_mass": 0.6317700147628784,
+          "negative_mass": 0.12109541893005371,
+          "p_000": 0.0008470478933304548
+        }
+      },
+      "top_predictions": [
+        {
+          "token": " The",
+          "probability": 0.16982465982437134
+        },
+        {
+          "token": "\n",
+          "probability": 0.1568717211484909
+        },
+        {
+          "token": " In",
+          "probability": 0.026798276230692863
+        },
+        {
+          "token": "5",
+          "probability": 0.020500250160694122
+        },
+        {
+          "token": " It",
+          "probability": 0.015774212777614594
+        }
+      ]
+    },
+    {
+      "pair": 21,
+      "family": "period",
+      "block": 148,
+      "label": 1,
+      "prompt": "The ratio was 479.",
+      "local_token_ids": [
+        26,
+        28,
+        17
+      ],
+      "local_tokens": [
+        "7",
+        "9",
+        "."
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 1.3728704452514648,
+          "positive_mass": 0.5880171656608582,
+          "negative_mass": 0.14899097383022308,
+          "p_000": 0.0008547740872018039
+        },
+        "erase_all": {
+          "score": -0.7579143047332764,
+          "positive_mass": 0.06495266407728195,
+          "negative_mass": 0.13859736919403076,
+          "p_000": 0.00026671699015423656
+        },
+        "erase_late": {
+          "score": 0.4350576400756836,
+          "positive_mass": 0.43659505248069763,
+          "negative_mass": 0.2825762629508972,
+          "p_000": 0.001443746266886592
+        },
+        "opposite_patch_all": {
+          "score": 1.3420634269714355,
+          "positive_mass": 0.582735538482666,
+          "negative_mass": 0.15227225422859192,
+          "p_000": 0.000863668683450669
+        },
+        "opposite_patch_late": {
+          "score": 1.3420634269714355,
+          "positive_mass": 0.582735538482666,
+          "negative_mass": 0.15227225422859192,
+          "p_000": 0.000863668683450669
+        },
+        "same_label_patch_late": {
+          "score": 1.3584175109863281,
+          "positive_mass": 0.5874046087265015,
+          "negative_mass": 0.15100249648094177,
+          "p_000": 0.0008663270273245871
+        },
+        "erase_control_106": {
+          "score": 1.3728704452514648,
+          "positive_mass": 0.5880171656608582,
+          "negative_mass": 0.14899097383022308,
+          "p_000": 0.0008547740872018039
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "\n",
+          "probability": 0.16246549785137177
+        },
+        {
+          "token": " The",
+          "probability": 0.16039212048053741
+        },
+        {
+          "token": "5",
+          "probability": 0.026547422632575035
+        },
+        {
+          "token": " In",
+          "probability": 0.02612253464758396
+        },
+        {
+          "token": " This",
+          "probability": 0.01582433097064495
+        }
+      ]
+    },
+    {
+      "pair": 22,
+      "family": "period",
+      "block": 148,
+      "label": 0,
+      "prompt": "The number of students was 479.",
+      "local_token_ids": [
+        26,
+        28,
+        17
+      ],
+      "local_tokens": [
+        "7",
+        "9",
+        "."
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 1.5556070804595947,
+          "positive_mass": 0.6287527680397034,
+          "negative_mass": 0.13270533084869385,
+          "p_000": 0.00042067450704053044
+        },
+        "erase_all": {
+          "score": 0.584726095199585,
+          "positive_mass": 0.11668861657381058,
+          "negative_mass": 0.06502571702003479,
+          "p_000": 5.899419920751825e-05
+        },
+        "erase_late": {
+          "score": 0.709348201751709,
+          "positive_mass": 0.50028395652771,
+          "negative_mass": 0.2461220622062683,
+          "p_000": 0.0006375786615535617
+        },
+        "opposite_patch_all": {
+          "score": 1.5814733505249023,
+          "positive_mass": 0.6318627595901489,
+          "negative_mass": 0.12995637953281403,
+          "p_000": 0.0004151063330937177
+        },
+        "opposite_patch_late": {
+          "score": 1.5814733505249023,
+          "positive_mass": 0.6318627595901489,
+          "negative_mass": 0.12995637953281403,
+          "p_000": 0.0004151063330937177
+        },
+        "same_label_patch_late": {
+          "score": 1.4880318641662598,
+          "positive_mass": 0.6186977028846741,
+          "negative_mass": 0.13971222937107086,
+          "p_000": 0.0004272274672985077
+        },
+        "erase_control_106": {
+          "score": 1.5556070804595947,
+          "positive_mass": 0.6287527680397034,
+          "negative_mass": 0.13270533084869385,
+          "p_000": 0.00042067450704053044
+        }
+      },
+      "top_predictions": [
+        {
+          "token": " The",
+          "probability": 0.15419039130210876
+        },
+        {
+          "token": "\n",
+          "probability": 0.1491851508617401
+        },
+        {
+          "token": " In",
+          "probability": 0.027066275477409363
+        },
+        {
+          "token": "5",
+          "probability": 0.025698812678456306
+        },
+        {
+          "token": " They",
+          "probability": 0.016825750470161438
+        }
+      ]
+    },
+    {
+      "pair": 22,
+      "family": "period",
+      "block": 148,
+      "label": 1,
+      "prompt": "The measured distance was 479.",
+      "local_token_ids": [
+        26,
+        28,
+        17
+      ],
+      "local_tokens": [
+        "7",
+        "9",
+        "."
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 1.073124647140503,
+          "positive_mass": 0.5528648495674133,
+          "negative_mass": 0.1890457272529602,
+          "p_000": 0.0009570532129146159
+        },
+        "erase_all": {
+          "score": -1.1970922946929932,
+          "positive_mass": 0.03811122477054596,
+          "negative_mass": 0.12616632878780365,
+          "p_000": 0.00022985601390246302
+        },
+        "erase_late": {
+          "score": 0.13556110858917236,
+          "positive_mass": 0.3875502645969391,
+          "negative_mass": 0.3384189009666443,
+          "p_000": 0.0015382294077426195
+        },
+        "opposite_patch_all": {
+          "score": 1.0444632768630981,
+          "positive_mass": 0.5486649870872498,
+          "negative_mass": 0.19306457042694092,
+          "p_000": 0.000968420528806746
+        },
+        "opposite_patch_late": {
+          "score": 1.0444632768630981,
+          "positive_mass": 0.5486649870872498,
+          "negative_mass": 0.19306457042694092,
+          "p_000": 0.000968420528806746
+        },
+        "same_label_patch_late": {
+          "score": 1.0737882852554321,
+          "positive_mass": 0.5512805581092834,
+          "negative_mass": 0.1883789300918579,
+          "p_000": 0.0009116941946558654
+        },
+        "erase_control_106": {
+          "score": 1.073124647140503,
+          "positive_mass": 0.5528648495674133,
+          "negative_mass": 0.1890457272529602,
+          "p_000": 0.0009570532129146159
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "\n",
+          "probability": 0.15670804679393768
+        },
+        {
+          "token": " The",
+          "probability": 0.1562083512544632
+        },
+        {
+          "token": "5",
+          "probability": 0.03572530671954155
+        },
+        {
+          "token": " In",
+          "probability": 0.024815795943140984
+        },
+        {
+          "token": "0",
+          "probability": 0.024347838014364243
+        }
+      ]
+    },
+    {
+      "pair": 23,
+      "family": "period",
+      "block": 148,
+      "label": 0,
+      "prompt": "The total number of votes was 479.",
+      "local_token_ids": [
+        26,
+        28,
+        17
+      ],
+      "local_tokens": [
+        "7",
+        "9",
+        "."
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 1.4035495519638062,
+          "positive_mass": 0.5918553471565247,
+          "negative_mass": 0.14543259143829346,
+          "p_000": 0.0007261543651111424
+        },
+        "erase_all": {
+          "score": 0.16576695442199707,
+          "positive_mass": 0.10532419383525848,
+          "negative_mass": 0.08923526108264923,
+          "p_000": 0.0001677761902101338
+        },
+        "erase_late": {
+          "score": 0.6864265203475952,
+          "positive_mass": 0.472141832113266,
+          "negative_mass": 0.23766280710697174,
+          "p_000": 0.0010777527932077646
+        },
+        "opposite_patch_all": {
+          "score": 1.4944323301315308,
+          "positive_mass": 0.6031564474105835,
+          "negative_mass": 0.13533379137516022,
+          "p_000": 0.0006731643225066364
+        },
+        "opposite_patch_late": {
+          "score": 1.4944323301315308,
+          "positive_mass": 0.6031564474105835,
+          "negative_mass": 0.13533379137516022,
+          "p_000": 0.0006731643225066364
+        },
+        "same_label_patch_late": {
+          "score": 1.4940650463104248,
+          "positive_mass": 0.6063844561576843,
+          "negative_mass": 0.13610807061195374,
+          "p_000": 0.0007241364219225943
+        },
+        "erase_control_106": {
+          "score": 1.4035495519638062,
+          "positive_mass": 0.5918553471565247,
+          "negative_mass": 0.14543259143829346,
+          "p_000": 0.0007261543651111424
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "\n",
+          "probability": 0.15592920780181885
+        },
+        {
+          "token": " The",
+          "probability": 0.1313304752111435
+        },
+        {
+          "token": " In",
+          "probability": 0.02931150607764721
+        },
+        {
+          "token": "5",
+          "probability": 0.029101910069584846
+        },
+        {
+          "token": " He",
+          "probability": 0.013682535849511623
+        }
+      ]
+    },
+    {
+      "pair": 23,
+      "family": "period",
+      "block": 148,
+      "label": 1,
+      "prompt": "The final average measured weight was 479.",
+      "local_token_ids": [
+        26,
+        28,
+        17
+      ],
+      "local_tokens": [
+        "7",
+        "9",
+        "."
+      ],
+      "called_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "scores": {
+        "baseline": {
+          "score": 0.707116961479187,
+          "positive_mass": 0.4870600998401642,
+          "negative_mass": 0.24015164375305176,
+          "p_000": 0.0010997188510373235
+        },
+        "erase_all": {
+          "score": -1.1554276943206787,
+          "positive_mass": 0.03898847475647926,
+          "negative_mass": 0.1238032728433609,
+          "p_000": 0.00023874931503087282
+        },
+        "erase_late": {
+          "score": -0.17399895191192627,
+          "positive_mass": 0.31677496433258057,
+          "negative_mass": 0.37697941064834595,
+          "p_000": 0.0015632578870281577
+        },
+        "opposite_patch_all": {
+          "score": 0.6096972227096558,
+          "positive_mass": 0.47168800234794617,
+          "negative_mass": 0.2563696801662445,
+          "p_000": 0.0011771786957979202
+        },
+        "opposite_patch_late": {
+          "score": 0.6096972227096558,
+          "positive_mass": 0.47168800234794617,
+          "negative_mass": 0.2563696801662445,
+          "p_000": 0.0011771786957979202
+        },
+        "same_label_patch_late": {
+          "score": 0.7372465133666992,
+          "positive_mass": 0.49274465441703796,
+          "negative_mass": 0.23574356734752655,
+          "p_000": 0.0011305863736197352
+        },
+        "erase_control_106": {
+          "score": 0.707116961479187,
+          "positive_mass": 0.4870600998401642,
+          "negative_mass": 0.24015164375305176,
+          "p_000": 0.0010997188510373235
+        }
+      },
+      "top_predictions": [
+        {
+          "token": "\n",
+          "probability": 0.1480247527360916
+        },
+        {
+          "token": " The",
+          "probability": 0.12792517244815826
+        },
+        {
+          "token": "5",
+          "probability": 0.050092678517103195
+        },
+        {
+          "token": "0",
+          "probability": 0.029682893306016922
+        },
+        {
+          "token": " In",
+          "probability": 0.024029459804296494
+        }
+      ]
+    }
+  ]
+}

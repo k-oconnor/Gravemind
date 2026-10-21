@@ -1,0 +1,14 @@
+{
+  "checkpoint_step": 0,
+  "initial_state_verified": true,
+  "counts_verified": true,
+  "initialization_contract_passed": true,
+  "source_sha256": "de4aa59d82a7b5133b674bcd2e0a2a044bcdf49092ea9e28767f61a0ff8f8077",
+  "parameter_count": 1146280,
+  "live_event": "progress",
+  "live_rounds": 1,
+  "live_step": 562,
+  "live_tokens": 1150976,
+  "formula_error": 1.896111399835032e-08,
+  "stderr_empty": true
+}

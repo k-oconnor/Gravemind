@@ -1,0 +1,28 @@
+{
+  "initial_state_sha256": "a1a65c7c49dbf86babb116d905608ccdd1ad98efcadcd2c668ba11408cb0b03c",
+  "fresh": true,
+  "parameter_count": 2485672,
+  "depth": 2,
+  "initial_validation": {
+    "step": 0,
+    "rounds": 2,
+    "weighted_nll": 8.69290319979191,
+    "domains": {
+      "edu": {
+        "nll": 8.697119534015656,
+        "perplexity": 5985.645912252652,
+        "tokens": 32768
+      },
+      "web": {
+        "nll": 8.688105687499046,
+        "perplexity": 5931.934654878853,
+        "tokens": 32768
+      },
+      "books": {
+        "nll": 8.68199773132801,
+        "perplexity": 5895.8130847801685,
+        "tokens": 32768
+      }
+    }
+  }
+}

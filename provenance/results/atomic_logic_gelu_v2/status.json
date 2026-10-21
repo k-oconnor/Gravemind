@@ -1,0 +1,72 @@
+{
+  "event": "arm_complete",
+  "operator": "gelu",
+  "rounds": 4,
+  "step": 4096,
+  "tokens": 8388608,
+  "seconds": 723.3279999999795,
+  "validation": {
+    "step": 4096,
+    "weighted_nll": 6.559883431345225,
+    "domains": {
+      "edu": {
+        "nll": 6.585091568529606,
+        "perplexity": 724.2173601497096,
+        "tokens": 32768
+      },
+      "web": {
+        "nll": 6.626194961369038,
+        "perplexity": 754.6053983060885,
+        "tokens": 32768
+      },
+      "books": {
+        "nll": 6.209700018167496,
+        "perplexity": 497.5519723450111,
+        "tokens": 32768
+      }
+    },
+    "diagnostics": {
+      "per_pass_saturation": [
+        {
+          "and_zero": 0.9959487915039062,
+          "and_one": 0.0,
+          "or_zero": 0.9931488037109375,
+          "or_one": 0.0
+        },
+        {
+          "and_zero": 0.9607105255126953,
+          "and_one": 0.0,
+          "or_zero": 0.9958648681640625,
+          "or_one": 0.0
+        },
+        {
+          "and_zero": 0.9323520660400391,
+          "and_one": 0.0,
+          "or_zero": 0.99237060546875,
+          "or_one": 0.0
+        },
+        {
+          "and_zero": 0.9237308502197266,
+          "and_one": 0.0,
+          "or_zero": 0.9886322021484375,
+          "or_one": 0.0
+        }
+      ],
+      "formula_max_absolute_error": null,
+      "path_sensitivity": {
+        "lexical_logit_rms_change": 0.10223174840211868,
+        "lexical_nll_delta": 0.018516063690185547,
+        "workspace_logit_rms_change": 0.019901540130376816,
+        "workspace_nll_delta": -0.000690460205078125,
+        "probe": "First four fixed validation windows; erase block lexical literals or replace raw block reads by 0 (sigmoid=.5); router/residual/attention retained. No statistical decision threshold."
+      }
+    }
+  },
+  "best_nll": 6.559883431345225,
+  "domain_tokens": [
+    5047808,
+    2494720,
+    846080
+  ],
+  "manifest_sha256": "f53bc4ca5cffbdfcf60d0dad55c8e1b326d485cabdc401b852064da31a548795"
+}

@@ -1,0 +1,6 @@
+{
+  "wrapper_sha256": "65994044b97f26281eb837af3ad761877bb46dd265dea1235ce28968b0013e97",
+  "equal_lengths_all_pairs": true,
+  "first_pass_raw_writes_bitwise_identical_all_pairs": true,
+  "period_prompts_repeated": true
+}

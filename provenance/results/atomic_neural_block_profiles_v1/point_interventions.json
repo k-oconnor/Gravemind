@@ -1,0 +1,441 @@
+{
+  "read_only": true,
+  "checkpoint_sha256": "0128b3803ce6cdc2ca2bc64956c22134cf099923c3c8ab1979d4af764a30d330",
+  "script_sha256": "0bcfc6eb407bae3bfaad07483ead0b4476806e795208803858034d05ccb00b16",
+  "method": "Zero only this block mixture coefficient at this token position, with baseline routes/weights elsewhere; no renormalization; recompute downstream states/attention.",
+  "selection": "Top three whole-window fixed-route correct-target effects for four selected blocks; illustrative, selected examples, not unbiased effect estimates.",
+  "examples": [
+    {
+      "block": 20,
+      "context": "one but involve roving bands of kids ganging up to attack individuals.\nNo one will be surprised to learn that the Obama administration has p",
+      "domain": "web",
+      "target": "ushed",
+      "target_id": 4566,
+      "called_at_position_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "normal_target_probability": 0.016053011640906334,
+      "interventions": {
+        "all_passes_here": {
+          "target_probability": 2.3518975211800353e-08,
+          "delta_nll": 13.433599472045898
+        },
+        "pass_1_here": {
+          "target_probability": 0.008413342759013176,
+          "delta_nll": 0.6460776329040527
+        },
+        "pass_2_here": {
+          "target_probability": 0.016919676214456558,
+          "delta_nll": -0.052580833435058594
+        },
+        "pass_3_here": {
+          "target_probability": 0.01763392798602581,
+          "delta_nll": -0.09392833709716797
+        },
+        "pass_4_here": {
+          "target_probability": 0.01856657862663269,
+          "delta_nll": -0.14546656608581543
+        }
+      }
+    },
+    {
+      "block": 20,
+      "context": " found the coast clear, and were soon lunching and smoking in the\nskiff. As the sun dipped toward the horizon they p",
+      "domain": "books",
+      "target": "ushed",
+      "target_id": 4566,
+      "called_at_position_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "normal_target_probability": 0.03966202959418297,
+      "interventions": {
+        "all_passes_here": {
+          "target_probability": 2.1239804937067674e-06,
+          "delta_nll": 9.834857940673828
+        },
+        "pass_1_here": {
+          "target_probability": 0.018218431621789932,
+          "delta_nll": 0.7779605388641357
+        },
+        "pass_2_here": {
+          "target_probability": 0.046144310384988785,
+          "delta_nll": -0.15137934684753418
+        },
+        "pass_3_here": {
+          "target_probability": 0.05012167990207672,
+          "delta_nll": -0.23405933380126953
+        },
+        "pass_4_here": {
+          "target_probability": 0.05408008396625519,
+          "delta_nll": -0.3100717067718506
+        }
+      }
+    },
+    {
+      "block": 20,
+      "context": " be aware of their limitations.\nOne final consideration with the use of any colorimetric devices is the use of one when faced with a p",
+      "domain": "edu",
+      "target": "edi",
+      "target_id": 1941,
+      "called_at_position_by_pass": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "normal_target_probability": 0.0032674595713615417,
+      "interventions": {
+        "all_passes_here": {
+          "target_probability": 2.9453568117787654e-07,
+          "delta_nll": 9.314123153686523
+        },
+        "pass_1_here": {
+          "target_probability": 2.9453568117787654e-07,
+          "delta_nll": 9.314123153686523
+        },
+        "pass_2_here": {
+          "target_probability": 0.0032674595713615417,
+          "delta_nll": 0.0
+        },
+        "pass_3_here": {
+          "target_probability": 0.0032674595713615417,
+          "delta_nll": 0.0
+        },
+        "pass_4_here": {
+          "target_probability": 0.0032674595713615417,
+          "delta_nll": 0.0
+        }
+      }
+    },
+    {
+      "block": 104,
+      "context": " coming through as will England.\nBring on 2015\nPosted 23:34 10th April 2012\nBorig, very clever, unf",
+      "domain": "web",
+      "target": "ortunately",
+      "target_id": 4359,
+      "called_at_position_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "normal_target_probability": 0.41330385208129883,
+      "interventions": {
+        "all_passes_here": {
+          "target_probability": 8.073414825560121e-09,
+          "delta_nll": 17.751117706298828
+        },
+        "pass_1_here": {
+          "target_probability": 0.07258423417806625,
+          "delta_nll": 1.7394351959228516
+        },
+        "pass_2_here": {
+          "target_probability": 0.43578603863716125,
+          "delta_nll": -0.05296832323074341
+        },
+        "pass_3_here": {
+          "target_probability": 0.4670857787132263,
+          "delta_nll": -0.12232989072799683
+        },
+        "pass_4_here": {
+          "target_probability": 0.498102605342865,
+          "delta_nll": -0.18662309646606445
+        }
+      }
+    },
+    {
+      "block": 104,
+      "context": " the emergence of feminist movements in the United States, the status of women in the United States was abnormal and unf",
+      "domain": "edu",
+      "target": "air",
+      "target_id": 1011,
+      "called_at_position_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "normal_target_probability": 0.054039642214775085,
+      "interventions": {
+        "all_passes_here": {
+          "target_probability": 8.424713655585947e-07,
+          "delta_nll": 11.068888664245605
+        },
+        "pass_1_here": {
+          "target_probability": 0.021756285801529884,
+          "delta_nll": 0.9098150730133057
+        },
+        "pass_2_here": {
+          "target_probability": 0.04247559234499931,
+          "delta_nll": 0.24078822135925293
+        },
+        "pass_3_here": {
+          "target_probability": 0.04555044323205948,
+          "delta_nll": 0.1708974838256836
+        },
+        "pass_4_here": {
+          "target_probability": 0.048743125051259995,
+          "delta_nll": 0.10315370559692383
+        }
+      }
+    },
+    {
+      "block": 104,
+      "context": " supporting a lot more unique addresses. Internet Service Providers, telecoms carriers and large-scale Internet companies each have a respons",
+      "domain": "web",
+      "target": "ibility",
+      "target_id": 2183,
+      "called_at_position_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "normal_target_probability": 0.6580195426940918,
+      "interventions": {
+        "all_passes_here": {
+          "target_probability": 6.100803511799313e-05,
+          "delta_nll": 9.28598403930664
+        },
+        "pass_1_here": {
+          "target_probability": 0.8312696814537048,
+          "delta_nll": -0.233719602227211
+        },
+        "pass_2_here": {
+          "target_probability": 0.6958677768707275,
+          "delta_nll": -0.05592504143714905
+        },
+        "pass_3_here": {
+          "target_probability": 0.6667056083679199,
+          "delta_nll": -0.01311388611793518
+        },
+        "pass_4_here": {
+          "target_probability": 0.6437547206878662,
+          "delta_nll": 0.02191692590713501
+        }
+      }
+    },
+    {
+      "block": 148,
+      "context": "ary in size from a tiny speck, smaller than a grain of uncooked rice, to the size of a large pea or larger.",
+      "domain": "web",
+      "target": " They",
+      "target_id": 972,
+      "called_at_position_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "normal_target_probability": 0.05489187315106392,
+      "interventions": {
+        "all_passes_here": {
+          "target_probability": 6.371400331772747e-07,
+          "delta_nll": 11.363885879516602
+        },
+        "pass_1_here": {
+          "target_probability": 0.03460339829325676,
+          "delta_nll": 0.4614133834838867
+        },
+        "pass_2_here": {
+          "target_probability": 0.055029891431331635,
+          "delta_nll": -0.002511262893676758
+        },
+        "pass_3_here": {
+          "target_probability": 0.05883016437292099,
+          "delta_nll": -0.0692894458770752
+        },
+        "pass_4_here": {
+          "target_probability": 0.06111147627234459,
+          "delta_nll": -0.10733437538146973
+        }
+      }
+    },
+    {
+      "block": 148,
+      "context": ".\nThe same did not happen though with the German officers, whose constant visits to our workshop made us interrupt our work quite frequently.",
+      "domain": "edu",
+      "target": " They",
+      "target_id": 972,
+      "called_at_position_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "normal_target_probability": 0.02350716106593609,
+      "interventions": {
+        "all_passes_here": {
+          "target_probability": 3.507003611957771e-07,
+          "delta_nll": 11.112883567810059
+        },
+        "pass_1_here": {
+          "target_probability": 0.015167901292443275,
+          "delta_nll": 0.4381237030029297
+        },
+        "pass_2_here": {
+          "target_probability": 0.027072805911302567,
+          "delta_nll": -0.14122462272644043
+        },
+        "pass_3_here": {
+          "target_probability": 0.02526651881635189,
+          "delta_nll": -0.0721750259399414
+        },
+        "pass_4_here": {
+          "target_probability": 0.024211721494793892,
+          "delta_nll": -0.02953171730041504
+        }
+      }
+    },
+    {
+      "block": 148,
+      "context": " a peer experiencing bullying, there are several actions they can take to reduce the harmful effects of the behavior and prevent it from happening again.",
+      "domain": "edu",
+      "target": " Their",
+      "target_id": 4078,
+      "called_at_position_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "normal_target_probability": 0.00270722690038383,
+      "interventions": {
+        "all_passes_here": {
+          "target_probability": 5.452484330703555e-08,
+          "delta_nll": 10.81277847290039
+        },
+        "pass_1_here": {
+          "target_probability": 0.0014496824005618691,
+          "delta_nll": 0.6245803833007812
+        },
+        "pass_2_here": {
+          "target_probability": 0.002895638346672058,
+          "delta_nll": -0.06728076934814453
+        },
+        "pass_3_here": {
+          "target_probability": 0.00265668542124331,
+          "delta_nll": 0.018845558166503906
+        },
+        "pass_4_here": {
+          "target_probability": 0.00255001662299037,
+          "delta_nll": 0.05982494354248047
+        }
+      }
+    },
+    {
+      "block": 185,
+      "context": " and published in English.\n\"Those who ignore history are bound to repeat it\"\nEdith Stein was one of 6,000,",
+      "domain": "edu",
+      "target": "000",
+      "target_id": 1123,
+      "called_at_position_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "normal_target_probability": 0.43599334359169006,
+      "interventions": {
+        "all_passes_here": {
+          "target_probability": 1.985685749161803e-08,
+          "delta_nll": 16.90458869934082
+        },
+        "pass_1_here": {
+          "target_probability": 0.004732855129987001,
+          "delta_nll": 4.523098468780518
+        },
+        "pass_2_here": {
+          "target_probability": 0.264864057302475,
+          "delta_nll": 0.498410165309906
+        },
+        "pass_3_here": {
+          "target_probability": 0.28149744868278503,
+          "delta_nll": 0.43750351667404175
+        },
+        "pass_4_here": {
+          "target_probability": 0.30382779240608215,
+          "delta_nll": 0.3611658215522766
+        }
+      }
+    },
+    {
+      "block": 185,
+      "context": " undertake three ambitious projects.\nA branch of the Ford Foundation provided the NAEB an initial grant of $300,",
+      "domain": "edu",
+      "target": "000",
+      "target_id": 1123,
+      "called_at_position_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "normal_target_probability": 0.6658471822738647,
+      "interventions": {
+        "all_passes_here": {
+          "target_probability": 4.3998102938758166e-08,
+          "delta_nll": 16.532424926757812
+        },
+        "pass_1_here": {
+          "target_probability": 0.009321833029389381,
+          "delta_nll": 4.268701076507568
+        },
+        "pass_2_here": {
+          "target_probability": 0.6270619034767151,
+          "delta_nll": 0.0600149929523468
+        },
+        "pass_3_here": {
+          "target_probability": 0.628768801689148,
+          "delta_nll": 0.05729663372039795
+        },
+        "pass_4_here": {
+          "target_probability": 0.6381739974021912,
+          "delta_nll": 0.04244920611381531
+        }
+      }
+    },
+    {
+      "block": 185,
+      "context": " who ignore history are bound to repeat it\"\nEdith Stein was one of 6,000,000 Jews, and 4,000,",
+      "domain": "edu",
+      "target": "000",
+      "target_id": 1123,
+      "called_at_position_by_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "normal_target_probability": 0.5638213753700256,
+      "interventions": {
+        "all_passes_here": {
+          "target_probability": 1.0308624354138374e-07,
+          "delta_nll": 15.514681816101074
+        },
+        "pass_1_here": {
+          "target_probability": 0.012637291103601456,
+          "delta_nll": 3.7980854511260986
+        },
+        "pass_2_here": {
+          "target_probability": 0.3318359851837158,
+          "delta_nll": 0.5300965905189514
+        },
+        "pass_3_here": {
+          "target_probability": 0.37716418504714966,
+          "delta_nll": 0.4020569324493408
+        },
+        "pass_4_here": {
+          "target_probability": 0.4045141637325287,
+          "delta_nll": 0.33205080032348633
+        }
+      }
+    }
+  ]
+}

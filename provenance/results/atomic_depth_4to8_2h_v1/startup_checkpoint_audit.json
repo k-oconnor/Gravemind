@@ -1,0 +1,26 @@
+{
+  "manifest_sha256": "5ce11ee98236b72d9382546cc212c2757ea160973e981a392a530d0898e65999",
+  "checkpoint_step": 0,
+  "initial_checkpoint_weights_optimizer_rng_exact": true,
+  "parent_tokens": 371712000,
+  "exposure_route_accounting_verified": true,
+  "best_hash_verified": true,
+  "live_event": "progress",
+  "live_step": 335,
+  "live_tokens": 686080,
+  "live_alpha": 0.14500000000000002,
+  "depth_tokens": {
+    "1": 58368,
+    "2": 97792,
+    "4": 529920,
+    "8": 0
+  },
+  "stderr_empty": true,
+  "initial_scores": {
+    "full_1": 4.600155712291599,
+    "full_2": 4.547396634519101,
+    "full_4": 5.035482135415078,
+    "full_8": 6.313152562826873,
+    "scheduled": 4.559983501955868
+  }
+}

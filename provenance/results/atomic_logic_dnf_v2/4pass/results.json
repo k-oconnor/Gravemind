@@ -1,0 +1,73 @@
+{
+  "status": "complete",
+  "steps": 4096,
+  "targets": 8388608,
+  "seconds": 731.75,
+  "parameter_count": 1146280,
+  "initial_state_sha256": "fd14d72a589a551988c497f61744fef8f3576e0ec0db835c0f5898be872557b6",
+  "data_stream_sha256": "eba725445cdce35b3b804efbb3644c6f3eee297521b1b90ef5e1de350dc94a8f",
+  "final_validation": {
+    "step": 4096,
+    "weighted_nll": 6.915507076680661,
+    "domains": {
+      "edu": {
+        "nll": 6.934099167585373,
+        "perplexity": 1026.6939561228312,
+        "tokens": 32768
+      },
+      "web": {
+        "nll": 6.969284325838089,
+        "perplexity": 1063.4613862898702,
+        "tokens": 32768
+      },
+      "books": {
+        "nll": 6.642622783780098,
+        "perplexity": 767.1043056023526,
+        "tokens": 32768
+      }
+    },
+    "diagnostics": {
+      "per_pass_saturation": [
+        {
+          "and_zero": 0.9925289154052734,
+          "and_one": 0.0,
+          "or_zero": 0.9640655517578125,
+          "or_one": 0.0015716552734375
+        },
+        {
+          "and_zero": 0.9698524475097656,
+          "and_one": 0.0,
+          "or_zero": 0.8558502197265625,
+          "or_one": 0.004730224609375
+        },
+        {
+          "and_zero": 0.8995780944824219,
+          "and_one": 0.0,
+          "or_zero": 0.445465087890625,
+          "or_one": 0.02032470703125
+        },
+        {
+          "and_zero": 0.89044189453125,
+          "and_one": 0.0,
+          "or_zero": 0.406036376953125,
+          "or_one": 0.0677337646484375
+        }
+      ],
+      "formula_max_absolute_error": 2.2022816403843848e-08,
+      "path_sensitivity": {
+        "lexical_logit_rms_change": 0.2519981563091278,
+        "lexical_nll_delta": 0.06339550018310547,
+        "workspace_logit_rms_change": 0.009321656078100204,
+        "workspace_nll_delta": -0.00023317337036132812,
+        "probe": "First four fixed validation windows; erase block lexical literals or replace raw block reads by 0 (sigmoid=.5); router/residual/attention retained. No statistical decision threshold."
+      }
+    }
+  },
+  "best_nll": 6.915507076680661,
+  "domain_tokens": [
+    5047808,
+    2494720,
+    846080
+  ],
+  "block_dispatches": 134217728
+}

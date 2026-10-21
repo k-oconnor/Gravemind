@@ -1,0 +1,94 @@
+{
+  "event": "paused",
+  "step": 54400,
+  "additional_tokens": 111411200,
+  "total_tokens": 371712000,
+  "active_seconds": 2064.719000000041,
+  "alpha": 1.0,
+  "validation": {
+    "step": 54400,
+    "alpha": 1.0,
+    "modes": {
+      "one_pass": {
+        "weighted_nll": 4.600155712291599,
+        "domains": {
+          "edu": {
+            "nll": 4.589757919311523,
+            "perplexity": 98.47058944828623,
+            "tokens": 32768,
+            "bits_per_byte": 1.885562004726544
+          },
+          "web": {
+            "nll": 4.69238268584013,
+            "perplexity": 109.11285197334192,
+            "tokens": 32768,
+            "bits_per_byte": 1.9474894297821783
+          },
+          "books": {
+            "nll": 4.385861549526453,
+            "perplexity": 80.30738220378362,
+            "tokens": 32768,
+            "bits_per_byte": 1.9681455804556163
+          }
+        }
+      },
+      "scheduled_two": {
+        "weighted_nll": 4.547396634519101,
+        "domains": {
+          "edu": {
+            "nll": 4.537116456776857,
+            "perplexity": 93.42102778473817,
+            "tokens": 32768,
+            "bits_per_byte": 1.8639358659685565
+          },
+          "web": {
+            "nll": 4.643689356744289,
+            "perplexity": 103.92706517712989,
+            "tokens": 32768,
+            "bits_per_byte": 1.9272801352586915
+          },
+          "books": {
+            "nll": 4.320199534296989,
+            "perplexity": 75.2036324989881,
+            "tokens": 32768,
+            "bits_per_byte": 1.938679897688765
+          }
+        }
+      },
+      "full_two": {
+        "weighted_nll": 4.547396634519101,
+        "domains": {
+          "edu": {
+            "nll": 4.537116456776857,
+            "perplexity": 93.42102778473817,
+            "tokens": 32768,
+            "bits_per_byte": 1.8639358659685565
+          },
+          "web": {
+            "nll": 4.643689356744289,
+            "perplexity": 103.92706517712989,
+            "tokens": 32768,
+            "bits_per_byte": 1.9272801352586915
+          },
+          "books": {
+            "nll": 4.320199534296989,
+            "perplexity": 75.2036324989881,
+            "tokens": 32768,
+            "bits_per_byte": 1.938679897688765
+          }
+        }
+      }
+    }
+  },
+  "best_full_two_nll": 4.547396634519101,
+  "mode_tokens": {
+    "one_pass": 27974144,
+    "two_pass": 83437056
+  },
+  "domain_tokens": [
+    66783104,
+    33441152,
+    11186944
+  ],
+  "manifest_sha256": "4ac5beef89766152e6911d568518a4181e02cc503b592a40066263f566812a36"
+}

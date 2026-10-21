@@ -1,0 +1,88 @@
+{
+  "constructor": {
+    "module": "atomic_rope",
+    "source": "studies/atomic_big_v1/atomic_rope.py",
+    "symbol": "AtomicRoPE"
+  },
+  "constructor_calls": 1,
+  "constructor_kwargs": {
+    "address_seed": 41,
+    "blocks": 1536,
+    "context": 512,
+    "heads": 8,
+    "hidden": 128,
+    "lexical_inputs": 64,
+    "ports": 64,
+    "rope_base": 10000.0,
+    "rounds": 2,
+    "router_width": 128,
+    "top_k": 4,
+    "vocab_size": 50000,
+    "width": 512
+  },
+  "executable": "C:\\Users\\kevin\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\python.exe",
+  "manifest_sha256": "f51f8ee7d670a008378aa533dae18bf471bea8a7721184ce16638cf6dd58e9ac",
+  "model_id": "atomic-big-rope-muon-50k-v1",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "runner": {
+    "module": "run_atomic_big",
+    "source": "studies/atomic_big_v1/run_atomic_big.py",
+    "symbol": "run"
+  },
+  "runner_config": {
+    "accumulation": 4,
+    "adam_lr": 0.0003,
+    "balance_weight": 0.01,
+    "budget_seconds": 28800,
+    "checkpoint_seconds": 1800,
+    "context": 512,
+    "corpora": [
+      {
+        "name": "edu",
+        "path": "data/atomic_broad_50k_v1/edu",
+        "sha256": "89bdddf5c983d0baebb88c875621e2496d12425fcb6a896f7e1c384baa0f6fb0",
+        "weight": 0.6
+      },
+      {
+        "name": "web",
+        "path": "data/atomic_broad_50k_v1/web",
+        "sha256": "44f044d5e8bc48c43a4cea5ecaf52d6447b82e0f7de2228e2514b3182dbb9a67",
+        "weight": 0.3
+      },
+      {
+        "name": "books",
+        "path": "data/atomic_broad_50k_v1/books",
+        "sha256": "3970a2d441c433b5e4d16156d4dc5aec28faf00d6d38d1e3552dc41d06fb3815",
+        "weight": 0.1
+      }
+    ],
+    "data_seed": 17001,
+    "device": "cuda",
+    "eval_seconds": 300,
+    "eval_windows": 128,
+    "keep_awake": true,
+    "log_seconds": 30,
+    "lr_floor": 0.1,
+    "microbatch": 4,
+    "muon_lr": 0.02,
+    "precision": "bf16",
+    "resume": null,
+    "rounds": 2,
+    "sample_prompts": [
+      "The purpose of a map is to",
+      "The old man",
+      "She picked up the cup and"
+    ],
+    "sample_seconds": 1800,
+    "sample_tokens": 64,
+    "seed": 7,
+    "telemetry_seconds": 30,
+    "tokenizer": "data/atomic_broad_50k_v1/tokenizer.json",
+    "tokenizer_sha256": "82511a3fa3aef31a09933c985aca9a1e0e0a982cb64a03debde57c6da479db8f",
+    "warmup_steps": 1000,
+    "weight_decay": 0.01
+  },
+  "schema": 1,
+  "started_utc": "2026-10-21T17:16:24.830956+00:00",
+  "status": "verified"
+}

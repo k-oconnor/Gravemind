@@ -1,0 +1,65 @@
+{
+  "event": "paused",
+  "operator": "dnf",
+  "rounds": 4,
+  "step": 2600,
+  "tokens": 5324800,
+  "seconds": 263.875,
+  "validation": {
+    "step": 2600,
+    "weighted_nll": 6.479983405768872,
+    "domains": {
+      "edu": {
+        "nll": 6.507543355226517,
+        "perplexity": 670.1780043455517,
+        "tokens": 32768
+      },
+      "web": {
+        "nll": 6.549991317093372,
+        "perplexity": 699.2381023703731,
+        "tokens": 32768
+      },
+      "books": {
+        "nll": 6.104599975049496,
+        "perplexity": 447.9134290657655,
+        "tokens": 32768
+      }
+    },
+    "diagnostics": {
+      "per_pass_saturation": [
+        {
+          "and_zero": 3.0517578125e-05,
+          "and_one": 0.0,
+          "or_zero": 0.0,
+          "or_one": 0.0451202392578125
+        },
+        {
+          "and_zero": 3.0517578125e-05,
+          "and_one": 0.0,
+          "or_zero": 0.0,
+          "or_one": 0.1210174560546875
+        },
+        {
+          "and_zero": 3.0517578125e-05,
+          "and_one": 0.0,
+          "or_zero": 0.0,
+          "or_one": 0.1181640625
+        },
+        {
+          "and_zero": 3.0517578125e-05,
+          "and_one": 0.0,
+          "or_zero": 0.0,
+          "or_one": 0.11383056640625
+        }
+      ],
+      "formula_max_absolute_error": 1.5694415322897726e-08
+    }
+  },
+  "best_nll": 6.479983405768872,
+  "domain_tokens": [
+    3204736,
+    1581056,
+    539008
+  ],
+  "manifest_sha256": "8b457115f91d8332b0663a876172d4fdb5911ef6a250b3e80cd61cd885ce7285"
+}

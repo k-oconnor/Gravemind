@@ -1,0 +1,58 @@
+{
+  "date": "2026-10-20",
+  "status": "deferred_by_user",
+  "topic": "Weighted Lukasiewicz DNF atomic language blocks",
+  "decision": "Log the findings and move on for now. No further training, initialization search, or controlled-task experiment is scheduled.",
+  "hypothesis": "Explicit lexical predicate inputs may support useful language computation through routed neural logic blocks and recurrent composition.",
+  "v1": {
+    "status": "stopped_by_user",
+    "finding": "Random sparse clause masks omitted about 30% of token IDs per lag; weak initialization left gates nearly affine and intended input paths weak.",
+    "dnf_one_pass_nll": 6.057538517564536,
+    "dnf_one_pass_targets": 33554432,
+    "dnf_four_pass_nll": 6.479983405768872,
+    "dnf_four_pass_targets": 5324800,
+    "gelu_arms_started": false,
+    "audit": "results/atomic_logic_failure_audit_v1/results.json"
+  },
+  "v2": {
+    "status": "complete",
+    "parameters_per_model": 1146280,
+    "targets_per_arm": 8388608,
+    "final_weighted_validation_nll": {
+      "dnf_one_pass": 6.76971935555339,
+      "dnf_four_pass": 6.915507076680661,
+      "matched_gelu_one_pass": 6.5306273333728315,
+      "matched_gelu_four_pass": 6.559883431345225
+    },
+    "pairing_verified": true,
+    "replicates": 1,
+    "held_out_test_evaluated": false,
+    "repairs": [
+      "Full actual clause coverage at all three token lags",
+      "Anchored token and workspace detectors",
+      "Zero inactive DNF writes",
+      "Validation input-path ablations"
+    ],
+    "summary": "results/atomic_logic_v2_summary.json",
+    "protocol": "experiments/atomic_logic_v2_README.md"
+  },
+  "interpretation": [
+    "Loss decreases, but this short screen gives weak language performance.",
+    "DNF trails the matched sparse GELU operator control at both independently trained depths.",
+    "Four passes worsen final NLL for both variants at equal token exposure.",
+    "Explicit lexical input use improved after repairs; small validation probes give no evidence of useful recurrent workspace-read computation.",
+    "These results do not establish that weighted logic, other initialization schemes, or the broader neuro-symbolic premise are invalid."
+  ],
+  "limits": [
+    "Single seed and short fresh runs",
+    "Matched GELU uses the same special sparse literal-affine skeleton, not the historical dense GELU model",
+    "Neural latent router/workspace/attention/readout retained",
+    "Fixed-token comparison, not equal inference or training compute",
+    "Small path-ablation probe"
+  ],
+  "preserved": [
+    "Both v1/v2 source pins, checkpoints, results and diagnostic audits",
+    "Earlier successful four-pass GELU checkpoint and recurrent-depth results"
+  ],
+  "revisit_only_with": "User direction and a concrete test that isolates the remaining optimization or computation issue."
+}

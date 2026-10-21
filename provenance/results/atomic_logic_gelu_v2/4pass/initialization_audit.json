@@ -1,0 +1,19 @@
+{
+  "vocabulary_coverage_by_lag": [
+    5000,
+    5000,
+    5000
+  ],
+  "all_clauses_connected": true,
+  "neutral_background_max": 0.11860181391239166,
+  "token_effect_min_by_lag": [
+    0.054769426584243774,
+    0.055094461888074875,
+    0.05380060896277428
+  ],
+  "workspace_effect_min_by_polarity": [
+    0.058585550636053085,
+    0.059125009924173355
+  ],
+  "probe": "For every block: absent lexical inputs/zero raw workspace; toggle first token at each lag or first read port to +/-3. Report smallest maximum output-port change. Closed gates are expected for absent anchors."
+}

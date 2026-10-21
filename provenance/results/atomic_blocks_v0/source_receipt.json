@@ -1,0 +1,57 @@
+{
+  "constructor": {
+    "module": "persistent_symbolic.atomic_blocks",
+    "source": "src/persistent_symbolic/atomic_blocks.py",
+    "symbol": "AtomicBlockStudy"
+  },
+  "constructor_calls": 4,
+  "constructor_kwargs": {
+    "address_seed": 41,
+    "blocks": 192,
+    "context": 128,
+    "hidden": 32,
+    "lexical_inputs": 64,
+    "ports": 32,
+    "rounds": 3,
+    "router_width": 32,
+    "top_k": 4,
+    "vocab_size": 5000,
+    "width": 128
+  },
+  "executable": "C:\\Users\\kevin\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\python.exe",
+  "finished_utc": "2026-10-20T07:24:57.502378+00:00",
+  "manifest_sha256": "73bdd64b1f1353ad1ba546cc8e5ecc5b7be411ad149a8596da219eb27d75c7a7",
+  "model_id": "atomic-blocks-v0",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "runner": {
+    "module": "run_atomic_blocks",
+    "source": "experiments/run_atomic_blocks.py",
+    "symbol": "run"
+  },
+  "runner_config": {
+    "accumulation": 4,
+    "arms": [
+      "routed",
+      "one_pass",
+      "fixed",
+      "dense"
+    ],
+    "balance_weight": 0.01,
+    "context": 128,
+    "data": "data/atomic_blocks_v0",
+    "data_seed": 7001,
+    "dataset_sha256": "885e872b0aee1679359f78ea32e5b2b63c7dbadfeb1e0bf51da031ca5692bbf4",
+    "device": "cuda",
+    "eval_every": 128,
+    "eval_windows": 128,
+    "lr": 0.0005,
+    "microbatch": 4,
+    "seed": 7,
+    "steps": 512,
+    "test_windows": 256,
+    "warmup": 32
+  },
+  "schema": 1,
+  "started_utc": "2026-10-20T07:23:19.147610+00:00",
+  "status": "complete"
+}

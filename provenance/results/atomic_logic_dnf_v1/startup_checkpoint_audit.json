@@ -1,0 +1,12 @@
+{
+  "checkpoint_step": 0,
+  "source_sha256": "8b457115f91d8332b0663a876172d4fdb5911ef6a250b3e80cd61cd885ce7285",
+  "parameter_count": 974248,
+  "initial_state_verified": true,
+  "counts_verified": true,
+  "formula_error": 1.523347230650285e-08,
+  "live_event": "progress",
+  "live_step": 936,
+  "live_tokens": 1916928,
+  "stderr_empty": true
+}

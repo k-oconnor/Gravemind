@@ -1,0 +1,8 @@
+{
+  "approved_utc": "2026-10-21T17:16:24.239264+00:00",
+  "model_id": "atomic-big-rope-muon-50k-v1",
+  "manifest": "experiments/source_pins/atomic_big_rope_muon_50k_v1.manifest.json",
+  "sha256": "f51f8ee7d670a008378aa533dae18bf471bea8a7721184ce16638cf6dd58e9ac",
+  "source_files_verified": 736,
+  "approval": "Approve this manifest and launch the eight-hour run"
+}

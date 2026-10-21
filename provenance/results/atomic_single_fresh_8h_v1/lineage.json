@@ -1,0 +1,29 @@
+{
+  "parent_checkpoint": null,
+  "parent_checkpoint_sha256": null,
+  "parent_manifest_sha256": null,
+  "manifest_sha256": "958c955fdd61412d85647cfd16c39ae3c92f5581f8beca54c1c39f8ad8a5c1a5",
+  "optimizer_restored": false,
+  "original_trajectory_resume": false,
+  "frozen_model_source_sha256": "8e41dff766c4d3edb886df097e7347e41402be7da6f81a07d1e69ee9f0878715",
+  "corpora": [
+    {
+      "name": "edu",
+      "path": "data/atomic_fresh_5k_v1/edu",
+      "sha256": "9371affb0425a2e77d1ae4bc621d1331960de0bae89915dac311d9e97963e14c",
+      "weight": 0.6
+    },
+    {
+      "name": "web",
+      "path": "data/atomic_fresh_5k_v1/web",
+      "sha256": "1675592744ee247a1f6e1c4519c663fc242f242a2176d1db4bab9f408424a248",
+      "weight": 0.3
+    },
+    {
+      "name": "books",
+      "path": "data/atomic_fresh_5k_v1/books",
+      "sha256": "68bf12e6043d8794ce7a73a0516709bf9c042bf924bf1af60856359d89a6b073",
+      "weight": 0.1
+    }
+  ]
+}

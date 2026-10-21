@@ -1,0 +1,48 @@
+{
+  "status": "complete",
+  "steps": 16384,
+  "targets": 33554432,
+  "seconds": 515.7970000000205,
+  "parameter_count": 974248,
+  "initial_state_sha256": "6afcf9146fac3a55182ad68b6c97c73d8af404ab3f21d740e7b42e5c30e47479",
+  "data_stream_sha256": "90c64256e86593507e46f4305fe8cf0e2933d2cc021c0dd3a114d30dbba005dc",
+  "final_validation": {
+    "step": 16384,
+    "weighted_nll": 6.057538517564536,
+    "domains": {
+      "edu": {
+        "nll": 6.086455166339874,
+        "perplexity": 439.8594158119078,
+        "tokens": 32768
+      },
+      "web": {
+        "nll": 6.12373374402523,
+        "perplexity": 456.5662173836303,
+        "tokens": 32768
+      },
+      "books": {
+        "nll": 5.685452945530415,
+        "perplexity": 294.55123050366893,
+        "tokens": 32768
+      }
+    },
+    "diagnostics": {
+      "per_pass_saturation": [
+        {
+          "and_zero": 0.0011749267578125,
+          "and_one": 0.0,
+          "or_zero": 0.0,
+          "or_one": 0.0436859130859375
+        }
+      ],
+      "formula_max_absolute_error": 1.6327961926965173e-08
+    }
+  },
+  "best_nll": 6.057538517564536,
+  "domain_tokens": [
+    20139776,
+    10069120,
+    3345536
+  ],
+  "block_dispatches": 134217728
+}

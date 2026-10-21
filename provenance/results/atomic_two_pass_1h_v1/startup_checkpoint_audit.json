@@ -1,0 +1,14 @@
+{
+  "manifest_sha256": "4ac5beef89766152e6911d568518a4181e02cc503b592a40066263f566812a36",
+  "checkpoint_step": 0,
+  "checkpoint_tokens": 0,
+  "parent_tokens": 260300800,
+  "initial_checkpoint_weights_rng_exact": true,
+  "optimizer_present": true,
+  "best_hash_verified": true,
+  "exposure_route_accounting_verified": true,
+  "live_step": 816,
+  "live_tokens": 1671168,
+  "live_alpha": 0.14500000000000002,
+  "stderr_empty": true
+}

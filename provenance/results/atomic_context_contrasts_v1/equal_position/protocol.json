@@ -1,0 +1,343 @@
+{
+  "pairs": [
+    {
+      "family": "grouping",
+      "block": 185,
+      "suffix": " 300,",
+      "template": 0,
+      "prompts": [
+        "The relief fund received a generous donation of 300,",
+        "The final recorded counts were 100, 200, 300,"
+      ],
+      "labels": [
+        "large_amount",
+        "list"
+      ]
+    },
+    {
+      "family": "grouping",
+      "block": 185,
+      "suffix": " 300,",
+      "template": 1,
+      "prompts": [
+        "The total purchase price for the large old office building was 300,",
+        "The inventory sizes were 100, 200, 300,"
+      ],
+      "labels": [
+        "large_amount",
+        "list"
+      ]
+    },
+    {
+      "family": "grouping",
+      "block": 185,
+      "suffix": " 300,",
+      "template": 2,
+      "prompts": [
+        "The total cost of the new stadium project was 300,",
+        "The numbered seats were 100, 200, 300,"
+      ],
+      "labels": [
+        "large_amount",
+        "list"
+      ]
+    },
+    {
+      "family": "grouping",
+      "block": 185,
+      "suffix": " 300,",
+      "template": 3,
+      "prompts": [
+        "The population of the largest city was officially estimated at 300,",
+        "The possible sample sizes were 100, 200, 300,"
+      ],
+      "labels": [
+        "large_amount",
+        "list"
+      ]
+    },
+    {
+      "family": "grouping",
+      "block": 185,
+      "suffix": " 400,",
+      "template": 0,
+      "prompts": [
+        "The relief fund received a generous donation of 400,",
+        "The final recorded counts were 100, 200, 400,"
+      ],
+      "labels": [
+        "large_amount",
+        "list"
+      ]
+    },
+    {
+      "family": "grouping",
+      "block": 185,
+      "suffix": " 400,",
+      "template": 1,
+      "prompts": [
+        "The total purchase price for the large old office building was 400,",
+        "The inventory sizes were 100, 200, 400,"
+      ],
+      "labels": [
+        "large_amount",
+        "list"
+      ]
+    },
+    {
+      "family": "grouping",
+      "block": 185,
+      "suffix": " 400,",
+      "template": 2,
+      "prompts": [
+        "The total cost of the new stadium project was 400,",
+        "The numbered seats were 100, 200, 400,"
+      ],
+      "labels": [
+        "large_amount",
+        "list"
+      ]
+    },
+    {
+      "family": "grouping",
+      "block": 185,
+      "suffix": " 400,",
+      "template": 3,
+      "prompts": [
+        "The population of the largest city was officially estimated at 400,",
+        "The possible sample sizes were 100, 200, 400,"
+      ],
+      "labels": [
+        "large_amount",
+        "list"
+      ]
+    },
+    {
+      "family": "grouping",
+      "block": 185,
+      "suffix": " 600,",
+      "template": 0,
+      "prompts": [
+        "The relief fund received a generous donation of 600,",
+        "The final recorded counts were 100, 200, 600,"
+      ],
+      "labels": [
+        "large_amount",
+        "list"
+      ]
+    },
+    {
+      "family": "grouping",
+      "block": 185,
+      "suffix": " 600,",
+      "template": 1,
+      "prompts": [
+        "The total purchase price for the large old office building was 600,",
+        "The inventory sizes were 100, 200, 600,"
+      ],
+      "labels": [
+        "large_amount",
+        "list"
+      ]
+    },
+    {
+      "family": "grouping",
+      "block": 185,
+      "suffix": " 600,",
+      "template": 2,
+      "prompts": [
+        "The total cost of the new stadium project was 600,",
+        "The numbered seats were 100, 200, 600,"
+      ],
+      "labels": [
+        "large_amount",
+        "list"
+      ]
+    },
+    {
+      "family": "grouping",
+      "block": 185,
+      "suffix": " 600,",
+      "template": 3,
+      "prompts": [
+        "The population of the largest city was officially estimated at 600,",
+        "The possible sample sizes were 100, 200, 600,"
+      ],
+      "labels": [
+        "large_amount",
+        "list"
+      ]
+    },
+    {
+      "family": "period",
+      "block": 148,
+      "suffix": " 123.",
+      "template": 0,
+      "prompts": [
+        "The number of people was 123.",
+        "The measured temperature was 123."
+      ],
+      "labels": [
+        "integer_sentence",
+        "decimal_measurement"
+      ]
+    },
+    {
+      "family": "period",
+      "block": 148,
+      "suffix": " 123.",
+      "template": 1,
+      "prompts": [
+        "The final count was 123.",
+        "The ratio was 123."
+      ],
+      "labels": [
+        "integer_sentence",
+        "decimal_measurement"
+      ]
+    },
+    {
+      "family": "period",
+      "block": 148,
+      "suffix": " 123.",
+      "template": 2,
+      "prompts": [
+        "The number of students was 123.",
+        "The measured distance was 123."
+      ],
+      "labels": [
+        "integer_sentence",
+        "decimal_measurement"
+      ]
+    },
+    {
+      "family": "period",
+      "block": 148,
+      "suffix": " 123.",
+      "template": 3,
+      "prompts": [
+        "The total number of votes was 123.",
+        "The final average measured weight was 123."
+      ],
+      "labels": [
+        "integer_sentence",
+        "decimal_measurement"
+      ]
+    },
+    {
+      "family": "period",
+      "block": 148,
+      "suffix": " 257.",
+      "template": 0,
+      "prompts": [
+        "The number of people was 257.",
+        "The measured temperature was 257."
+      ],
+      "labels": [
+        "integer_sentence",
+        "decimal_measurement"
+      ]
+    },
+    {
+      "family": "period",
+      "block": 148,
+      "suffix": " 257.",
+      "template": 1,
+      "prompts": [
+        "The final count was 257.",
+        "The ratio was 257."
+      ],
+      "labels": [
+        "integer_sentence",
+        "decimal_measurement"
+      ]
+    },
+    {
+      "family": "period",
+      "block": 148,
+      "suffix": " 257.",
+      "template": 2,
+      "prompts": [
+        "The number of students was 257.",
+        "The measured distance was 257."
+      ],
+      "labels": [
+        "integer_sentence",
+        "decimal_measurement"
+      ]
+    },
+    {
+      "family": "period",
+      "block": 148,
+      "suffix": " 257.",
+      "template": 3,
+      "prompts": [
+        "The total number of votes was 257.",
+        "The final average measured weight was 257."
+      ],
+      "labels": [
+        "integer_sentence",
+        "decimal_measurement"
+      ]
+    },
+    {
+      "family": "period",
+      "block": 148,
+      "suffix": " 479.",
+      "template": 0,
+      "prompts": [
+        "The number of people was 479.",
+        "The measured temperature was 479."
+      ],
+      "labels": [
+        "integer_sentence",
+        "decimal_measurement"
+      ]
+    },
+    {
+      "family": "period",
+      "block": 148,
+      "suffix": " 479.",
+      "template": 1,
+      "prompts": [
+        "The final count was 479.",
+        "The ratio was 479."
+      ],
+      "labels": [
+        "integer_sentence",
+        "decimal_measurement"
+      ]
+    },
+    {
+      "family": "period",
+      "block": 148,
+      "suffix": " 479.",
+      "template": 2,
+      "prompts": [
+        "The number of students was 479.",
+        "The measured distance was 479."
+      ],
+      "labels": [
+        "integer_sentence",
+        "decimal_measurement"
+      ]
+    },
+    {
+      "family": "period",
+      "block": 148,
+      "suffix": " 479.",
+      "template": 3,
+      "prompts": [
+        "The total number of votes was 479.",
+        "The final average measured weight was 479."
+      ],
+      "labels": [
+        "integer_sentence",
+        "decimal_measurement"
+      ]
+    }
+  ],
+  "scope": "Equal-token-length within every contrast pair; numeric same-label donor templates also equal length.",
+  "caveat": "Follow-up after original audit. Natural-language preferences remain ambiguous. Period same-label donors can differ in length.",
+  "donor_rule": "Opposite label within pair; same-label next template cyclically."
+}

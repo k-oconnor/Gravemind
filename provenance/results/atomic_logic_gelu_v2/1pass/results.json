@@ -1,0 +1,55 @@
+{
+  "status": "complete",
+  "steps": 4096,
+  "targets": 8388608,
+  "seconds": 196.6720000000205,
+  "parameter_count": 1146280,
+  "initial_state_sha256": "fd14d72a589a551988c497f61744fef8f3576e0ec0db835c0f5898be872557b6",
+  "data_stream_sha256": "eba725445cdce35b3b804efbb3644c6f3eee297521b1b90ef5e1de350dc94a8f",
+  "final_validation": {
+    "step": 4096,
+    "weighted_nll": 6.5306273333728315,
+    "domains": {
+      "edu": {
+        "nll": 6.55316448956728,
+        "perplexity": 701.4604295184675,
+        "tokens": 32768
+      },
+      "web": {
+        "nll": 6.595919251441956,
+        "perplexity": 732.1015628809577,
+        "tokens": 32768
+      },
+      "books": {
+        "nll": 6.199528641998768,
+        "perplexity": 492.5168346206262,
+        "tokens": 32768
+      }
+    },
+    "diagnostics": {
+      "per_pass_saturation": [
+        {
+          "and_zero": 0.9958686828613281,
+          "and_one": 0.0,
+          "or_zero": 0.9920654296875,
+          "or_one": 0.0
+        }
+      ],
+      "formula_max_absolute_error": null,
+      "path_sensitivity": {
+        "lexical_logit_rms_change": 0.21211794018745422,
+        "lexical_nll_delta": 0.038286685943603516,
+        "workspace_logit_rms_change": 0.005415725987404585,
+        "workspace_nll_delta": 4.76837158203125e-06,
+        "probe": "First four fixed validation windows; erase block lexical literals or replace raw block reads by 0 (sigmoid=.5); router/residual/attention retained. No statistical decision threshold."
+      }
+    }
+  },
+  "best_nll": 6.5306273333728315,
+  "domain_tokens": [
+    5047808,
+    2494720,
+    846080
+  ],
+  "block_dispatches": 33554432
+}

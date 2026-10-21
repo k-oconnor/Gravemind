@@ -1,0 +1,58 @@
+[
+  {
+    "step": 128,
+    "tokens": 262144,
+    "train_nll": 6.638216733932495,
+    "balance": 0.0,
+    "grad_norm": 0.368574857711792,
+    "validation": {
+      "nll": 6.570477232336998,
+      "perplexity": 713.7103675384162,
+      "tokens": 16384
+    },
+    "seconds": 7.372467499983031,
+    "tokens_per_second": 35557.15911946758
+  },
+  {
+    "step": 256,
+    "tokens": 524288,
+    "train_nll": 6.582046031951904,
+    "balance": 0.0,
+    "grad_norm": 0.37858694791793823,
+    "validation": {
+      "nll": 6.548351973295212,
+      "perplexity": 698.0927497936426,
+      "tokens": 16384
+    },
+    "seconds": 15.091086099972017,
+    "tokens_per_second": 34741.56840182445
+  },
+  {
+    "step": 384,
+    "tokens": 786432,
+    "train_nll": 6.524737000465393,
+    "balance": 0.0,
+    "grad_norm": 0.37949350476264954,
+    "validation": {
+      "nll": 6.52201209962368,
+      "perplexity": 679.9451272025061,
+      "tokens": 16384
+    },
+    "seconds": 22.87792169995373,
+    "tokens_per_second": 34375.15043167538
+  },
+  {
+    "step": 512,
+    "tokens": 1048576,
+    "train_nll": 6.48854124546051,
+    "balance": 0.0,
+    "grad_norm": 0.4235621988773346,
+    "validation": {
+      "nll": 6.493094518780708,
+      "perplexity": 660.5643324102767,
+      "tokens": 16384
+    },
+    "seconds": 30.531093399971724,
+    "tokens_per_second": 34344.52825724778
+  }
+]

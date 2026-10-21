@@ -1,0 +1,16 @@
+{
+  "arm": "dense",
+  "step": 512,
+  "tokens": 1048576,
+  "train_nll": 5.663539171218872,
+  "balance": 0.0,
+  "grad_norm": 0.5816025733947754,
+  "validation": {
+    "nll": 5.6762170642614365,
+    "perplexity": 291.84331455527945,
+    "tokens": 16384
+  },
+  "seconds": 13.235719499993138,
+  "tokens_per_second": 79223.19598874422,
+  "manifest_sha256": "73bdd64b1f1353ad1ba546cc8e5ecc5b7be411ad149a8596da219eb27d75c7a7"
+}

@@ -1,0 +1,106 @@
+{
+  "date": "2026-10-20",
+  "topic": "Neural atomic block functional investigation",
+  "checkpoint_sha256": "0128b3803ce6cdc2ca2bc64956c22134cf099923c3c8ab1979d4af764a30d330",
+  "status": "initial_exploratory_profiles_complete",
+  "no_training": true,
+  "screened_blocks": 192,
+  "profiled_blocks": [
+    "20",
+    "115",
+    "104",
+    "114",
+    "55",
+    "186",
+    "142",
+    "190",
+    "148",
+    "185",
+    "106"
+  ],
+  "methods": [
+    "Whole-window block-write removal with routing free or replayed",
+    "Separate validation documents for screening and follow-up",
+    "Per-pass write sensitivity to lexical inputs and workspace reads",
+    "Single-position fixed-route deletion for selected examples"
+  ],
+  "candidate_roles": {
+    "148": {
+      "description": "Period/punctuation-conditioned prediction; largest screened global removal cost. General sentence-boundary role unproven.",
+      "followup_delta_nll": {
+        "delta_nll": 0.1326418589086643,
+        "interval": [
+          0.11979903089051924,
+          0.14585358219176744
+        ]
+      },
+      "fixed_route_delta_nll": {
+        "delta_nll": 0.13187322728040274,
+        "interval": [
+          0.11904544860972223,
+          0.14523384596794384
+        ]
+      }
+    },
+    "185": {
+      "description": "Comma-conditioned outputs, including strong support for next 000 token in number-grouping examples. General numeracy unproven.",
+      "followup_delta_nll": {
+        "delta_nll": 0.05292956237171894,
+        "interval": [
+          0.04415856879664507,
+          0.06489509093156381
+        ]
+      },
+      "fixed_route_delta_nll": {
+        "delta_nll": 0.05198253374073829,
+        "interval": [
+          0.04343192243087518,
+          0.06377672990523503
+        ]
+      }
+    },
+    "20": {
+      "description": "Mixed lexical/punctuation behavior; supports subword continuations such as p to ushed.",
+      "followup_delta_nll": {
+        "delta_nll": 0.02078818821373716,
+        "interval": [
+          0.016611010144728055,
+          0.024651751637439673
+        ]
+      },
+      "fixed_route_delta_nll": {
+        "delta_nll": 0.0205904056712825,
+        "interval": [
+          0.016280738581600816,
+          0.024512646255218123
+        ]
+      }
+    },
+    "104": {
+      "description": "Frequently selected in later passes; supports unf to ortunately/air and respons to ibility. No single semantic label established.",
+      "followup_delta_nll": {
+        "delta_nll": 0.013156879081043371,
+        "interval": [
+          0.008189742904520148,
+          0.018006277307873506
+        ]
+      },
+      "fixed_route_delta_nll": {
+        "delta_nll": 0.013177636547470685,
+        "interval": [
+          0.008391536096262198,
+          0.01801533966627031
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Previously used validation documents, not a new test set",
+    "Intervals are exploratory/unadjusted",
+    "Zero-write deletion without redispatch or renormalization can be out of distribution",
+    "Frequent token associations and fixed lexical memberships are not established concept semantics",
+    "Whole-window removal includes indirect attention effects; individual block effects are not additive"
+  ],
+  "report": "results/atomic_neural_block_profiles_v1/report.html",
+  "point_report": "results/atomic_neural_block_profiles_v1/point_report.html"
+}

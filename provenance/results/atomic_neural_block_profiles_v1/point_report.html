@@ -1,0 +1,23 @@
+<!doctype html><meta charset="utf-8"><title>Local block interventions</title><style>body{font:16px system-ui;max-width:1100px;margin:40px auto;padding:0 20px}table{border-collapse:collapse;width:100%}td,th{padding:10px;border-bottom:1px solid #ddd;text-align:left}code{white-space:pre-wrap}a{color:#126c90}</style><h1>Single-position block interventions</h1><p>Best neural four-pass checkpoint. Zero only the named block?s contribution at the indicated token position, across all four passes, replaying baseline routing and mixture weights elsewhere. Recompute downstream workspace and attention normally. No fitting or test access.</p><p>These examples were selected for large effects in an earlier whole-window deletion audit. They demonstrate specific dependencies, not general semantic roles.</p><table><tr><th>Block</th><th>Context ending</th><th>Next BPE token</th><th>Original probability</th><th>Block removed here</th><th>Removed only in pass 1</th></tr>
+<tr><td>20</td><td><code>ging up to attack individuals.
+No one will be surprised to learn that the Obama administration has p</code></td><td>&#x27;ushed&#x27;</td><td>1.6053%</td><td>0.00000235%</td><td>0.8413%</td></tr>
+<tr><td>20</td><td><code> clear, and were soon lunching and smoking in the
+skiff. As the sun dipped toward the horizon they p</code></td><td>&#x27;ushed&#x27;</td><td>3.9662%</td><td>0.00021240%</td><td>1.8218%</td></tr>
+<tr><td>20</td><td><code>e final consideration with the use of any colorimetric devices is the use of one when faced with a p</code></td><td>&#x27;edi&#x27;</td><td>0.3267%</td><td>0.00002945%</td><td>0.0000%</td></tr>
+<tr><td>104</td><td><code> coming through as will England.
+Bring on 2015
+Posted 23:34 10th April 2012
+Borig, very clever, unf</code></td><td>&#x27;ortunately&#x27;</td><td>41.3304%</td><td>0.00000081%</td><td>7.2584%</td></tr>
+<tr><td>104</td><td><code>minist movements in the United States, the status of women in the United States was abnormal and unf</code></td><td>&#x27;air&#x27;</td><td>5.4040%</td><td>0.00008425%</td><td>2.1756%</td></tr>
+<tr><td>104</td><td><code>Internet Service Providers, telecoms carriers and large-scale Internet companies each have a respons</code></td><td>&#x27;ibility&#x27;</td><td>65.8020%</td><td>0.00610080%</td><td>83.1270%</td></tr>
+<tr><td>148</td><td><code>size from a tiny speck, smaller than a grain of uncooked rice, to the size of a large pea or larger.</code></td><td>&#x27; They&#x27;</td><td>5.4892%</td><td>0.00006371%</td><td>3.4603%</td></tr>
+<tr><td>148</td><td><code> German officers, whose constant visits to our workshop made us interrupt our work quite frequently.</code></td><td>&#x27; They&#x27;</td><td>2.3507%</td><td>0.00003507%</td><td>1.5168%</td></tr>
+<tr><td>148</td><td><code>ons they can take to reduce the harmful effects of the behavior and prevent it from happening again.</code></td><td>&#x27; Their&#x27;</td><td>0.2707%</td><td>0.00000545%</td><td>0.1450%</td></tr>
+<tr><td>185</td><td><code>ublished in English.
+&quot;Those who ignore history are bound to repeat it&quot;
+Edith Stein was one of 6,000,</code></td><td>&#x27;000&#x27;</td><td>43.5993%</td><td>0.00000199%</td><td>0.4733%</td></tr>
+<tr><td>185</td><td><code>hree ambitious projects.
+A branch of the Ford Foundation provided the NAEB an initial grant of $300,</code></td><td>&#x27;000&#x27;</td><td>66.5847%</td><td>0.00000440%</td><td>0.9322%</td></tr>
+<tr><td>185</td><td><code> who ignore history are bound to repeat it&quot;
+Edith Stein was one of 6,000,000 Jews, and 4,000,</code></td><td>&#x27;000&#x27;</td><td>56.3821%</td><td>0.00001031%</td><td>1.2637%</td></tr>
+</table><p>Removing all passes and summing single-pass removals are different interventions; effects need not add. Zero-write removal may put the model outside its trained state distribution.</p><p><a href="report.html">Full block profiles</a> ? <a href="point_interventions.json">Raw point-intervention data</a></p>

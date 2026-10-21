@@ -1,0 +1,6 @@
+{
+  "wrapper_sha256": "be33aa87d720c8b50f4e8f0c23d5e4d5939bd257d3ff227e602c40dbd70b49f6",
+  "equal_lengths_all_pairs": true,
+  "first_pass_raw_writes_bitwise_identical_all_pairs": true,
+  "numeric_same_label_donors_equal_length": true
+}

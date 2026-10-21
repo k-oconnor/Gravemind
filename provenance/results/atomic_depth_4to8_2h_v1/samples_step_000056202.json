@@ -1,0 +1,73 @@
+{
+  "step": 56202,
+  "samples": {
+    "1": [
+      {
+        "prompt": "The purpose of a map is to",
+        "continuation": " the same as the most important thing to do, and the most important thing is to be a good idea to be a good idea to be a good idea to be a good idea to be a good idea to be a good idea to be a good idea to be a good idea to the first time.\nThe first",
+        "eos": false
+      },
+      {
+        "prompt": "The old man",
+        "continuation": ", and the same thing.\n\n\u201cI\u2019m not going to be a good idea to be a good idea to be a good idea to be a good idea to be a good idea to be a good idea to be a good idea to be a good idea to be a good idea to be a good idea",
+        "eos": false
+      },
+      {
+        "prompt": "She picked up the cup and",
+        "continuation": " the\nsayer, and the\nsmayer,\nand\nthere of the\nsmaying,\nand\nthere of the\nsome of the\nsome of the\nfree, and\nthere of the\nsome of the\nfree,\n",
+        "eos": false
+      }
+    ],
+    "2": [
+      {
+        "prompt": "The purpose of a map is to",
+        "continuation": " the first time.\nThe first time of the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, was the first time, and the first time, the first time, the first time of the",
+        "eos": false
+      },
+      {
+        "prompt": "The old man",
+        "continuation": ", the most important thing is to be a good idea to be a good idea to be a good idea to the world.\nThe first thing that is the most important thing that is to be a good idea to be a good idea to the way to the world.\nThe first thing that is the most important thing",
+        "eos": false
+      },
+      {
+        "prompt": "She picked up the cup and",
+        "continuation": " the\nsmay, and the\nsmay, and\nthere of the\nsmay, and\nthere of the\nsmay, and\nthere of the\nsmay, and the\nsmay, and\nthere of the\nsmay,",
+        "eos": false
+      }
+    ],
+    "4": [
+      {
+        "prompt": "The purpose of a map is to",
+        "continuation": " the first time.\nThe first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time",
+        "eos": false
+      },
+      {
+        "prompt": "The old man",
+        "continuation": ", the most important of the world, and the most important thing is to be a good thing.\nThe first thing that is the most important thing that is that the most important thing is that is that the most important thing to do is to be a good thing.\nThe first thing that is that the most important",
+        "eos": false
+      },
+      {
+        "prompt": "She picked up the cup and",
+        "continuation": " the pupils.\nThe first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first",
+        "eos": false
+      }
+    ],
+    "8": [
+      {
+        "prompt": "The purpose of a map is to",
+        "continuation": " be a very important part of the first time.\nThe first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the",
+        "eos": false
+      },
+      {
+        "prompt": "The old man",
+        "continuation": ", the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time",
+        "eos": false
+      },
+      {
+        "prompt": "She picked up the cup and",
+        "continuation": " the tail.\nThe first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time",
+        "eos": false
+      }
+    ]
+  }
+}

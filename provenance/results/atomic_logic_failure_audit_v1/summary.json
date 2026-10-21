@@ -1,0 +1,82 @@
+{
+  "initial": {
+    "normal_nll": 8.701408350467684,
+    "ablation_nll_delta": {
+      "normal": 0.0,
+      "erase_lexical": 0.00022869110107315294,
+      "zero_block_writes": 0.014074444770811212,
+      "erase_router_embedding": 0.003146421909331565,
+      "zero_workspace_reads": 2.9742717728709067e-06
+    },
+    "tokens_unaddressed_by_lag": [
+      1511,
+      1495,
+      1548
+    ],
+    "fraction_and_interior": [
+      1.0
+    ],
+    "fraction_expert_calls_without_lexical_hit": [
+      0.6362711588541666
+    ]
+  },
+  "trained_one": {
+    "normal_nll": 6.085672360658646,
+    "ablation_nll_delta": {
+      "normal": 0.0,
+      "erase_lexical": 0.04066263735294484,
+      "zero_block_writes": 1.3321778208017356,
+      "erase_router_embedding": 1.2827301800251014,
+      "zero_workspace_reads": -6.732344626669828e-06
+    },
+    "tokens_unaddressed_by_lag": [
+      1511,
+      1495,
+      1548
+    ],
+    "fraction_and_interior": [
+      0.9982703526814779
+    ],
+    "fraction_expert_calls_without_lexical_hit": [
+      0.6737263997395834
+    ]
+  },
+  "paused_four": {
+    "normal_nll": 6.502712109684945,
+    "ablation_nll_delta": {
+      "normal": 0.0,
+      "erase_lexical": 0.000654444098471707,
+      "zero_block_writes": 1.2820948362350464,
+      "erase_router_embedding": 1.1250554025173187,
+      "zero_workspace_reads": 1.46418809885418e-05
+    },
+    "tokens_unaddressed_by_lag": [
+      1511,
+      1495,
+      1548
+    ],
+    "fraction_and_interior": [
+      0.9999653498331705,
+      0.999964714050293,
+      0.999964714050293,
+      0.9999561309814453
+    ],
+    "fraction_expert_calls_without_lexical_hit": [
+      0.6404215494791666,
+      0.9527486165364584,
+      0.9526570638020834,
+      0.952117919921875
+    ]
+  },
+  "stop": {
+    "queue_status": {
+      "operator": "dnf",
+      "status": "paused",
+      "remaining_skipped": true,
+      "updated_utc": "2026-10-20T16:58:40.4276150Z"
+    },
+    "dnf_status": "paused",
+    "gelu_output_exists": false,
+    "source_receipt": "complete"
+  }
+}

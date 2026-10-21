@@ -1,0 +1,1359 @@
+{
+  "extracted_utc": "2026-10-21T23:15:55.004739+00:00",
+  "legacy_root": "C:\\Users\\kevin\\OneDrive\\Desktop\\rbl_rmv_icu",
+  "legacy_active_manifest_sha256": "f51f8ee7d670a008378aa533dae18bf471bea8a7721184ce16638cf6dd58e9ac",
+  "transfers": [
+    {
+      "source": "src/persistent_symbolic/atomic_blocks.py",
+      "target": "src/gravemind/blocks.py",
+      "source_sha256": "8e41dff766c4d3edb886df097e7347e41402be7da6f81a07d1e69ee9f0878715",
+      "target_sha256": "8e41dff766c4d3edb886df097e7347e41402be7da6f81a07d1e69ee9f0878715",
+      "replacements": []
+    },
+    {
+      "source": "studies/atomic_big_v1/atomic_rope.py",
+      "target": "src/gravemind/model.py",
+      "source_sha256": "81591d3571dfd0d96701daf86a637b1e0a8c2fc4dab27a06c08471f124084472",
+      "target_sha256": "eccff862ebca761f3109d624e9e19e27aefe374b7c30baab125d1248a335a610",
+      "replacements": [
+        {
+          "before": "from persistent_symbolic.atomic_blocks import AtomicBlockStudy",
+          "after": "from .blocks import AtomicBlockStudy"
+        },
+        {
+          "before": "class AtomicRoPE(AtomicBlockStudy):",
+          "after": "class Gravemind(AtomicBlockStudy):"
+        }
+      ]
+    },
+    {
+      "source": "studies/atomic_big_v1/optimizer.py",
+      "target": "src/gravemind/optim/muon_adam.py",
+      "source_sha256": "9aa55cdf86137bb170391dff8083704f582b02b15d00ea43e3e73d3deb799924",
+      "target_sha256": "4df987b9953e74594da1be826ede3ac3d17775210138cd57ae52937204886158",
+      "replacements": [
+        {
+          "before": "from muon_reference import muon_update",
+          "after": "from .muon_reference import muon_update"
+        }
+      ]
+    },
+    {
+      "source": "studies/atomic_big_v1/muon_reference.py",
+      "target": "src/gravemind/optim/muon_reference.py",
+      "source_sha256": "2479665a90124f62e4df557816665851ca317e42fcfda2af1da02c1f44ab5f3d",
+      "target_sha256": "2479665a90124f62e4df557816665851ca317e42fcfda2af1da02c1f44ab5f3d",
+      "replacements": []
+    },
+    {
+      "source": "studies/atomic_big_v1/run_atomic_big.py",
+      "target": "experiments/run_gravemind.py",
+      "source_sha256": "7327f49c77881dd90c20002a960ca7bb2ce0eacdc01f1765b4635d18f45491d3",
+      "target_sha256": "4a6daae6a35f80c99589453fb1e2c2a70034f6581358961c90286715f9271178",
+      "replacements": [
+        {
+          "before": "from optimizer import MuonAdam",
+          "after": "from gravemind.optim import MuonAdam"
+        },
+        {
+          "before": "from run_atomic_blocks import sha,write",
+          "after": "from gravemind.io import sha,write"
+        },
+        {
+          "before": "from run_atomic_long import Corpus,Telemetry,atomic_save,verify_dataset",
+          "after": "from gravemind.data import Corpus,verify_dataset\nfrom gravemind.io import atomic_save\nfrom gravemind.telemetry import Telemetry\nfrom gravemind.artifacts import resolve_artifact"
+        },
+        {
+          "before": "ROOT = Path(__file__).resolve().parents[2]",
+          "after": "ROOT = Path(__file__).resolve().parents[1]"
+        },
+        {
+          "before": "ROOT/config['tokenizer']",
+          "after": "resolve_artifact(config['tokenizer'])"
+        },
+        {
+          "before": "ROOT/entry['path']",
+          "after": "resolve_artifact(entry['path'])"
+        },
+        {
+          "before": "ROOT/config['resume']['path']",
+          "after": "resolve_artifact(config['resume']['path'])"
+        }
+      ]
+    },
+    {
+      "source": "studies/atomic_big_v1/prepare_data.py",
+      "target": "experiments/prepare_data.py",
+      "source_sha256": "e20fd81bb59b3b1c5be65163dead428c06e6fcc90ea04d50fe1f0b2d48dd8a62",
+      "target_sha256": "818e20cefa1f6eb395bdc2dcb55304acaf0beaeb721d3a60b3087b4837b4b1ae",
+      "replacements": [
+        {
+          "before": "from tokenizers.trainers import BpeTrainer",
+          "after": "from tokenizers.trainers import BpeTrainer\nfrom gravemind.artifacts import resolve_artifact"
+        },
+        {
+          "before": "ROOT = Path(__file__).resolve().parents[2]",
+          "after": "ROOT = Path(__file__).resolve().parents[1]"
+        },
+        {
+          "before": "BASE = ROOT/'data/atomic_expanded_5k_v1'",
+          "after": "BASE = resolve_artifact('data/atomic_expanded_5k_v1')"
+        }
+      ]
+    },
+    {
+      "source": "experiments/source_consistency.py",
+      "target": "experiments/source_consistency.py",
+      "source_sha256": "38a839c7d9919f231292f1ed766a6caf8ab94b634c085891f502e103b5b3a667",
+      "target_sha256": "46ba3b46796fd932c0425d44e4ca586f198293dbbf51f43cd3e227ee34aa6da8",
+      "replacements": []
+    },
+    {
+      "source": "tests/test_source_consistency.py",
+      "target": "tests/test_source_consistency.py",
+      "source_sha256": "6f4cbf38c9b373ed4eade2fca398cfc04ec39d921968246d0eccdec7f405638b",
+      "target_sha256": "50fa8d53ea4981b0a5ba4b966e1ce969b5d5dd1d15e06eacf7cd161d5221e65b",
+      "replacements": []
+    },
+    {
+      "source": "studies/atomic_big_v1/test_atomic_big.py",
+      "target": "tests/test_model.py",
+      "source_sha256": "14b4aaf79d82d98be814f74f9d8edb8650ab06c8338c20fd63992886150af6ab",
+      "target_sha256": "2e8f0ceefe588c859452a83064c5c8aeee1af62d9d586fcd14932363e16df4b2",
+      "replacements": [
+        {
+          "before": "ROOT=Path(__file__).resolve().parents[2]",
+          "after": "ROOT=Path(__file__).resolve().parents[1]"
+        },
+        {
+          "before": "str(Path(__file__).resolve().parent)",
+          "after": "str(ROOT/'tests')"
+        },
+        {
+          "before": "from atomic_rope import AtomicRoPE,rope",
+          "after": "from gravemind.model import Gravemind as AtomicRoPE,rope"
+        },
+        {
+          "before": "from optimizer import BatchedMuon,MuonAdam",
+          "after": "from gravemind.optim import BatchedMuon,MuonAdam"
+        },
+        {
+          "before": "from muon_reference import muon_update",
+          "after": "from gravemind.optim.muon_reference import muon_update"
+        },
+        {
+          "before": "import run_atomic_big as runner",
+          "after": "import run_gravemind as runner"
+        }
+      ]
+    },
+    {
+      "source": "experiments/run_atomic_long.py",
+      "source_sha256": "8d212e1e3a16f976882227231e9609cd52874d6d9212e0ddb1ac3dfd4cf955cc",
+      "extracted_symbols": [
+        "Corpus",
+        "verify_dataset",
+        "Telemetry"
+      ],
+      "targets": [
+        "src/gravemind/data.py",
+        "src/gravemind/telemetry.py"
+      ]
+    }
+  ],
+  "evidence_snapshots": [
+    {
+      "source": "results/atomic_big_rope_muon_50k_v1/approved_manifest.json",
+      "snapshot": "provenance/results/atomic_big_rope_muon_50k_v1/approved_manifest.json",
+      "snapshot_sha256": "f51f8ee7d670a008378aa533dae18bf471bea8a7721184ce16638cf6dd58e9ac",
+      "bytes": 87238
+    },
+    {
+      "source": "results/atomic_big_rope_muon_50k_v1/checkpoint_history.jsonl",
+      "snapshot": "provenance/results/atomic_big_rope_muon_50k_v1/checkpoint_history.jsonl",
+      "snapshot_sha256": "abd79d117d725eace33032efccfb782eaae4201fcc56366de0e4f3da019c0ad9",
+      "bytes": 1358
+    },
+    {
+      "source": "results/atomic_big_rope_muon_50k_v1/environment.json",
+      "snapshot": "provenance/results/atomic_big_rope_muon_50k_v1/environment.json",
+      "snapshot_sha256": "756e3faa9787b9debad0342480684055fb3bdeedebafe9f8c6fbd33d232a1950",
+      "bytes": 812
+    },
+    {
+      "source": "results/atomic_big_rope_muon_50k_v1/history.jsonl",
+      "snapshot": "provenance/results/atomic_big_rope_muon_50k_v1/history.jsonl",
+      "snapshot_sha256": "28ae55f99a3bb54bd23664a1dde2830cfe36bf70d66da644193370101b75321a",
+      "bytes": 805994
+    },
+    {
+      "source": "results/atomic_big_rope_muon_50k_v1/samples.jsonl",
+      "snapshot": "provenance/results/atomic_big_rope_muon_50k_v1/samples.jsonl",
+      "snapshot_sha256": "cacd418af5c10003d123f1d8ea73d1847fc5b39c373209492ae1033e31aaff91",
+      "bytes": 22783
+    },
+    {
+      "source": "results/atomic_big_rope_muon_50k_v1/source_receipt.json",
+      "snapshot": "provenance/results/atomic_big_rope_muon_50k_v1/source_receipt.json",
+      "snapshot_sha256": "3881d8895293cdb9437def0ee744647407348dae714915824580997a3a2bc03f",
+      "bytes": 2626
+    },
+    {
+      "source": "results/atomic_big_rope_muon_50k_v1/startup_audit.json",
+      "snapshot": "provenance/results/atomic_big_rope_muon_50k_v1/startup_audit.json",
+      "snapshot_sha256": "05cacb370f7289655c34a2b8551d6ae3d70e02cf7680d2cbce15d1a15e914b8f",
+      "bytes": 2738
+    },
+    {
+      "source": "results/atomic_big_rope_muon_50k_v1/status.json",
+      "snapshot": "provenance/results/atomic_big_rope_muon_50k_v1/status.json",
+      "snapshot_sha256": "624e77ae06c84b9e3cede6150a3ecd3a99114fb473a38d79fe92f3312ef970c9",
+      "bytes": 1419
+    },
+    {
+      "source": "results/atomic_big_rope_muon_50k_v1/validation.jsonl",
+      "snapshot": "provenance/results/atomic_big_rope_muon_50k_v1/validation.jsonl",
+      "snapshot_sha256": "27e2c390149d65bebbb11fecf12144ef244d88b5ff5379d77e212d3a80511bb3",
+      "bytes": 40780
+    },
+    {
+      "source": "results/atomic_blocks_v0/approved_manifest.json",
+      "snapshot": "provenance/results/atomic_blocks_v0/approved_manifest.json",
+      "snapshot_sha256": "73bdd64b1f1353ad1ba546cc8e5ecc5b7be411ad149a8596da219eb27d75c7a7",
+      "bytes": 83455
+    },
+    {
+      "source": "results/atomic_blocks_v0/environment.json",
+      "snapshot": "provenance/results/atomic_blocks_v0/environment.json",
+      "snapshot_sha256": "80785e3db2b77760fbe5107a90f010f4e7810b19a6cf1363da01489fa863e8c5",
+      "bytes": 448
+    },
+    {
+      "source": "results/atomic_blocks_v0/frozen_diagnostics_2026-10-20.json",
+      "snapshot": "provenance/results/atomic_blocks_v0/frozen_diagnostics_2026-10-20.json",
+      "snapshot_sha256": "372c9ce7506a985eaaea5c9f8a4c99ba3348bfa14cf4ad803e78f9ee670238a0",
+      "bytes": 13893
+    },
+    {
+      "source": "results/atomic_blocks_v0/INVESTIGATION_2026-10-20.md",
+      "snapshot": "provenance/results/atomic_blocks_v0/INVESTIGATION_2026-10-20.md",
+      "snapshot_sha256": "75a77537ab2cad25dcbd8c80e6e9b9dcead00ba5979c88b4561a5948054a9203",
+      "bytes": 6876
+    },
+    {
+      "source": "results/atomic_blocks_v0/REPORT.md",
+      "snapshot": "provenance/results/atomic_blocks_v0/REPORT.md",
+      "snapshot_sha256": "7a38d0d7a4f32c90ee433270314f6d7a3d1ba62943692884a387c1862564b0a7",
+      "bytes": 679
+    },
+    {
+      "source": "results/atomic_blocks_v0/results.json",
+      "snapshot": "provenance/results/atomic_blocks_v0/results.json",
+      "snapshot_sha256": "e3c3ddac99836abf17d3e01df2ca46c76b066820d3e53293e271e678278ac15e",
+      "bytes": 19710
+    },
+    {
+      "source": "results/atomic_blocks_v0/result_audit.json",
+      "snapshot": "provenance/results/atomic_blocks_v0/result_audit.json",
+      "snapshot_sha256": "d7e3ca0c6a94ef08fc751b6efbc9a6e848ee14dbb0e1381d34ec0800a09f0c5c",
+      "bytes": 1374
+    },
+    {
+      "source": "results/atomic_blocks_v0/routing_path_audit_2026-10-20.json",
+      "snapshot": "provenance/results/atomic_blocks_v0/routing_path_audit_2026-10-20.json",
+      "snapshot_sha256": "8a811ff02eba99b8f42d10016e191ce7b35200983729f42e321eba68e96fdaa3",
+      "bytes": 1654
+    },
+    {
+      "source": "results/atomic_blocks_v0/source_receipt.json",
+      "snapshot": "provenance/results/atomic_blocks_v0/source_receipt.json",
+      "snapshot_sha256": "4d9c5da8f27ad4820d4d72e51dee7b1028af971bf3d9aa7eb8b0ca60e0d546c7",
+      "bytes": 1649
+    },
+    {
+      "source": "results/atomic_blocks_v0/status.json",
+      "snapshot": "provenance/results/atomic_blocks_v0/status.json",
+      "snapshot_sha256": "5fe2850b9b0cb7e63478e8d2ffc66c9ba49fcbe4a18e4693146f412b11ef8463",
+      "bytes": 436
+    },
+    {
+      "source": "results/atomic_blocks_v0/dense/example_routes.json",
+      "snapshot": "provenance/results/atomic_blocks_v0/dense/example_routes.json",
+      "snapshot_sha256": "f535074b887a6518800baa04c3e0652e1482254c525b014bf9aa0058e2852464",
+      "bytes": 3336
+    },
+    {
+      "source": "results/atomic_blocks_v0/dense/history.json",
+      "snapshot": "provenance/results/atomic_blocks_v0/dense/history.json",
+      "snapshot_sha256": "4cf73dd49ad713265ef420fbef54e3f5add1c124716d2da1c2b15acb7a0dad48",
+      "bytes": 1415
+    },
+    {
+      "source": "results/atomic_blocks_v0/dense/results.json",
+      "snapshot": "provenance/results/atomic_blocks_v0/dense/results.json",
+      "snapshot_sha256": "4745565defa0edb017133ca45c5f6723ac3432276f34ae00e344a3e850506612",
+      "bytes": 3054
+    },
+    {
+      "source": "results/atomic_blocks_v0/fixed/example_routes.json",
+      "snapshot": "provenance/results/atomic_blocks_v0/fixed/example_routes.json",
+      "snapshot_sha256": "805a4a58a7de69a416ed432bf6ed3086ffff443639fa9d377477084af0f0f650",
+      "bytes": 30978
+    },
+    {
+      "source": "results/atomic_blocks_v0/fixed/history.json",
+      "snapshot": "provenance/results/atomic_blocks_v0/fixed/history.json",
+      "snapshot_sha256": "9d6a06b082f03bffab93374fb4efa86a4b65ae291c48ee0d004847ed1c396039",
+      "bytes": 1415
+    },
+    {
+      "source": "results/atomic_blocks_v0/fixed/results.json",
+      "snapshot": "provenance/results/atomic_blocks_v0/fixed/results.json",
+      "snapshot_sha256": "e2c61410d610e68490f75000cf3b995a15f4f73f555d428f817abc2803ec4cd3",
+      "bytes": 4081
+    },
+    {
+      "source": "results/atomic_blocks_v0/one_pass/example_routes.json",
+      "snapshot": "provenance/results/atomic_blocks_v0/one_pass/example_routes.json",
+      "snapshot_sha256": "9169fe4d8af143e916ccbbaca4c07b08ee9f794edf4efcc461571da8444dbf23",
+      "bytes": 12525
+    },
+    {
+      "source": "results/atomic_blocks_v0/one_pass/history.json",
+      "snapshot": "provenance/results/atomic_blocks_v0/one_pass/history.json",
+      "snapshot_sha256": "d80bed077e11b584a7284a01a025f29ab058609bea5e01451ea237caee90a1be",
+      "bytes": 1471
+    },
+    {
+      "source": "results/atomic_blocks_v0/one_pass/results.json",
+      "snapshot": "provenance/results/atomic_blocks_v0/one_pass/results.json",
+      "snapshot_sha256": "103ca8dc8e960234ae26b3047c80eae2965cf88cf78b89e0285dda2deab280ee",
+      "bytes": 4077
+    },
+    {
+      "source": "results/atomic_blocks_v0/routed/example_routes.json",
+      "snapshot": "provenance/results/atomic_blocks_v0/routed/example_routes.json",
+      "snapshot_sha256": "6b57e862a7818637fa13686d9b3baf20dcdfcf9b8d749d20b9c8cf79611afda3",
+      "bytes": 30462
+    },
+    {
+      "source": "results/atomic_blocks_v0/routed/history.json",
+      "snapshot": "provenance/results/atomic_blocks_v0/routed/history.json",
+      "snapshot_sha256": "7df533b61a4760056aac71cb56d0ed5234a0e54cfcb524534de20820f837454a",
+      "bytes": 1481
+    },
+    {
+      "source": "results/atomic_blocks_v0/routed/results.json",
+      "snapshot": "provenance/results/atomic_blocks_v0/routed/results.json",
+      "snapshot_sha256": "1ef938468497e9749c3c95bf4e43328bad5b30e74bb1122a23d9eada7ca59290",
+      "bytes": 3894
+    },
+    {
+      "source": "results/atomic_context_contrasts_v1/context_transfer.pdf",
+      "snapshot": "provenance/results/atomic_context_contrasts_v1/context_transfer.pdf",
+      "snapshot_sha256": "8e626817bafb2921bfa7965680ec91925dd9c8459826502789d423b3e93ba28b",
+      "bytes": 20891
+    },
+    {
+      "source": "results/atomic_context_contrasts_v1/context_transfer.png",
+      "snapshot": "provenance/results/atomic_context_contrasts_v1/context_transfer.png",
+      "snapshot_sha256": "0a9b55a9f46174bdf953949c41cf9a443673b40a50b0003018895a0877a067d7",
+      "bytes": 120185
+    },
+    {
+      "source": "results/atomic_context_contrasts_v1/protocol.json",
+      "snapshot": "provenance/results/atomic_context_contrasts_v1/protocol.json",
+      "snapshot_sha256": "411a0da66ecf9e4031dd8fb20f6fd25052ca59451d3df566e9360c8a0066c405",
+      "bytes": 8623
+    },
+    {
+      "source": "results/atomic_context_contrasts_v1/report.html",
+      "snapshot": "provenance/results/atomic_context_contrasts_v1/report.html",
+      "snapshot_sha256": "d536ef0d2676e363a36539b79d92afad89b10932a23ef3569e193bec485e14ce",
+      "bytes": 2632
+    },
+    {
+      "source": "results/atomic_context_contrasts_v1/results.json",
+      "snapshot": "provenance/results/atomic_context_contrasts_v1/results.json",
+      "snapshot_sha256": "a42bc9ecd141f1ec1eec98360f339e2f72a63ab55ffca27397edcab9056dda7a",
+      "bytes": 124555
+    },
+    {
+      "source": "results/atomic_context_contrasts_v1/status.json",
+      "snapshot": "provenance/results/atomic_context_contrasts_v1/status.json",
+      "snapshot_sha256": "357dd4fdfff84a8d0ab25606c027cb2edc94ab5b1b416205055a3f30213fa3a5",
+      "bytes": 48
+    },
+    {
+      "source": "results/atomic_context_contrasts_v1/summary.json",
+      "snapshot": "provenance/results/atomic_context_contrasts_v1/summary.json",
+      "snapshot_sha256": "7f84a5bd547fe1851ebb0e23127a69ef03b0f0e860512753a759b0493464fe6a",
+      "bytes": 2646
+    },
+    {
+      "source": "results/atomic_context_contrasts_v1/target_sets.json",
+      "snapshot": "provenance/results/atomic_context_contrasts_v1/target_sets.json",
+      "snapshot_sha256": "240b71c1ef689848e13cf8ac757c6fdbdda9756d50bb5fce29ece1bf6d4b3158",
+      "bytes": 41938
+    },
+    {
+      "source": "results/atomic_context_contrasts_v1/equal_position/position_checks.json",
+      "snapshot": "provenance/results/atomic_context_contrasts_v1/equal_position/position_checks.json",
+      "snapshot_sha256": "68b495a97909e26fe2484e83041c5e3ef15a55f5aa2a7b3feb52e83ceaa28ead",
+      "bytes": 243
+    },
+    {
+      "source": "results/atomic_context_contrasts_v1/equal_position/protocol.json",
+      "snapshot": "provenance/results/atomic_context_contrasts_v1/equal_position/protocol.json",
+      "snapshot_sha256": "7760da5a489ba045435845ca37528ec4063a10200162cd161fd976d66ff16498",
+      "bytes": 8191
+    },
+    {
+      "source": "results/atomic_context_contrasts_v1/equal_position/report.html",
+      "snapshot": "provenance/results/atomic_context_contrasts_v1/equal_position/report.html",
+      "snapshot_sha256": "d1a16ce6e0f597928af05b9b5676faec3cf1c3046f110c7fe13d0e2398f4d62a",
+      "bytes": 32072
+    },
+    {
+      "source": "results/atomic_context_contrasts_v1/equal_position/results.json",
+      "snapshot": "provenance/results/atomic_context_contrasts_v1/equal_position/results.json",
+      "snapshot_sha256": "815d97100dd7c4612593854d200defc5fe90ab6dde56dc29f275dc1def0bd7b6",
+      "bytes": 124965
+    },
+    {
+      "source": "results/atomic_context_contrasts_v1/equal_position/status.json",
+      "snapshot": "provenance/results/atomic_context_contrasts_v1/equal_position/status.json",
+      "snapshot_sha256": "357dd4fdfff84a8d0ab25606c027cb2edc94ab5b1b416205055a3f30213fa3a5",
+      "bytes": 48
+    },
+    {
+      "source": "results/atomic_context_contrasts_v1/equal_position/target_sets.json",
+      "snapshot": "provenance/results/atomic_context_contrasts_v1/equal_position/target_sets.json",
+      "snapshot_sha256": "240b71c1ef689848e13cf8ac757c6fdbdda9756d50bb5fce29ece1bf6d4b3158",
+      "bytes": 41938
+    },
+    {
+      "source": "results/atomic_context_contrasts_v1/nonround/position_checks.json",
+      "snapshot": "provenance/results/atomic_context_contrasts_v1/nonround/position_checks.json",
+      "snapshot_sha256": "ad330efedd3e5408e64a40590ab9b0918a843d84c4466050cb25c9c0b29fb0dc",
+      "bytes": 228
+    },
+    {
+      "source": "results/atomic_context_contrasts_v1/nonround/protocol.json",
+      "snapshot": "provenance/results/atomic_context_contrasts_v1/nonround/protocol.json",
+      "snapshot_sha256": "635ee255667df9b8cd0d7c0f4358a8572aefad2f9e67fd5031a4b2c015d1e9d9",
+      "bytes": 8196
+    },
+    {
+      "source": "results/atomic_context_contrasts_v1/nonround/report.html",
+      "snapshot": "provenance/results/atomic_context_contrasts_v1/nonround/report.html",
+      "snapshot_sha256": "fcca90681782af60674379f62d80ef773b51d4b4fd9a035f6082f649b092c8e0",
+      "bytes": 32061
+    },
+    {
+      "source": "results/atomic_context_contrasts_v1/nonround/results.json",
+      "snapshot": "provenance/results/atomic_context_contrasts_v1/nonround/results.json",
+      "snapshot_sha256": "b8ef75c12b4e373bfea0189df744dc16ea5d55aeb63bdd07ced3b117d65865ab",
+      "bytes": 124896
+    },
+    {
+      "source": "results/atomic_context_contrasts_v1/nonround/status.json",
+      "snapshot": "provenance/results/atomic_context_contrasts_v1/nonround/status.json",
+      "snapshot_sha256": "357dd4fdfff84a8d0ab25606c027cb2edc94ab5b1b416205055a3f30213fa3a5",
+      "bytes": 48
+    },
+    {
+      "source": "results/atomic_context_contrasts_v1/nonround/target_sets.json",
+      "snapshot": "provenance/results/atomic_context_contrasts_v1/nonround/target_sets.json",
+      "snapshot_sha256": "240b71c1ef689848e13cf8ac757c6fdbdda9756d50bb5fce29ece1bf6d4b3158",
+      "bytes": 41938
+    },
+    {
+      "source": "results/atomic_depth_4to8_2h_v1/approved_manifest.json",
+      "snapshot": "provenance/results/atomic_depth_4to8_2h_v1/approved_manifest.json",
+      "snapshot_sha256": "5ce11ee98236b72d9382546cc212c2757ea160973e981a392a530d0898e65999",
+      "bytes": 86136
+    },
+    {
+      "source": "results/atomic_depth_4to8_2h_v1/environment.json",
+      "snapshot": "provenance/results/atomic_depth_4to8_2h_v1/environment.json",
+      "snapshot_sha256": "deffc09fb7af891ee261cd7020535b697189b1fb84c1571744a82aaf10a73b24",
+      "bytes": 403
+    },
+    {
+      "source": "results/atomic_depth_4to8_2h_v1/history.jsonl",
+      "snapshot": "provenance/results/atomic_depth_4to8_2h_v1/history.jsonl",
+      "snapshot_sha256": "0d5062fcb7ceed88e7209215b37e75ab3580d5b60f2a75d017eef78128e32fcd",
+      "bytes": 702524
+    },
+    {
+      "source": "results/atomic_depth_4to8_2h_v1/lineage.json",
+      "snapshot": "provenance/results/atomic_depth_4to8_2h_v1/lineage.json",
+      "snapshot_sha256": "57def5255d4f2a95509491b88987f634ab4c4951a5fe1fb0b8d8c3fdfdfeba5e",
+      "bytes": 1022
+    },
+    {
+      "source": "results/atomic_depth_4to8_2h_v1/results.json",
+      "snapshot": "provenance/results/atomic_depth_4to8_2h_v1/results.json",
+      "snapshot_sha256": "4543f2e1766b4955bc57105bfe7b5d502e79e881ab3d874cdec718b50276f262",
+      "bytes": 8603
+    },
+    {
+      "source": "results/atomic_depth_4to8_2h_v1/samples_step_000008415.json",
+      "snapshot": "provenance/results/atomic_depth_4to8_2h_v1/samples_step_000008415.json",
+      "snapshot_sha256": "bed4624a3b5a452e0c343c06018edde1816add7a14bbf5685ee8084a7c2eea4a",
+      "bytes": 4293
+    },
+    {
+      "source": "results/atomic_depth_4to8_2h_v1/samples_step_000016539.json",
+      "snapshot": "provenance/results/atomic_depth_4to8_2h_v1/samples_step_000016539.json",
+      "snapshot_sha256": "dbd6b917c2843afc2d3bb715df7f3b856906f05ee3e788b5cf5443ef07aba953",
+      "bytes": 3921
+    },
+    {
+      "source": "results/atomic_depth_4to8_2h_v1/samples_step_000025433.json",
+      "snapshot": "provenance/results/atomic_depth_4to8_2h_v1/samples_step_000025433.json",
+      "snapshot_sha256": "fa05a02475ae4e26675970a7b7932721edfac7af30cb30a4f4a38f8d6a0b3953",
+      "bytes": 4199
+    },
+    {
+      "source": "results/atomic_depth_4to8_2h_v1/samples_step_000033807.json",
+      "snapshot": "provenance/results/atomic_depth_4to8_2h_v1/samples_step_000033807.json",
+      "snapshot_sha256": "097771ac9d36f979ca43cb18bfbef79e69396a7091988258987cf568d4451bf9",
+      "bytes": 4130
+    },
+    {
+      "source": "results/atomic_depth_4to8_2h_v1/samples_step_000042747.json",
+      "snapshot": "provenance/results/atomic_depth_4to8_2h_v1/samples_step_000042747.json",
+      "snapshot_sha256": "cf7ebef8cdd34632ff36fe72dd2b7a7f0f9a72d3acaaed5059f4c00d885a6a6a",
+      "bytes": 4158
+    },
+    {
+      "source": "results/atomic_depth_4to8_2h_v1/samples_step_000051273.json",
+      "snapshot": "provenance/results/atomic_depth_4to8_2h_v1/samples_step_000051273.json",
+      "snapshot_sha256": "413293b49434fdbc57a107373608f1b277168e8a5739c314bd664dc81fbd61c5",
+      "bytes": 4235
+    },
+    {
+      "source": "results/atomic_depth_4to8_2h_v1/samples_step_000056202.json",
+      "snapshot": "provenance/results/atomic_depth_4to8_2h_v1/samples_step_000056202.json",
+      "snapshot_sha256": "0dc2f46b5f5039fa13f05d6b949c0526671a496a5a0c260458a64e9dccf4e127",
+      "bytes": 4336
+    },
+    {
+      "source": "results/atomic_depth_4to8_2h_v1/samples_step_000060953.json",
+      "snapshot": "provenance/results/atomic_depth_4to8_2h_v1/samples_step_000060953.json",
+      "snapshot_sha256": "937ad49242fc2073f4a84fe7a78d63e90f120d21b49bfeca91c63725b7a0bd92",
+      "bytes": 4469
+    },
+    {
+      "source": "results/atomic_depth_4to8_2h_v1/samples_step_000065996.json",
+      "snapshot": "provenance/results/atomic_depth_4to8_2h_v1/samples_step_000065996.json",
+      "snapshot_sha256": "ab32a4c0ba3e80c6690c38e432131910b83c61cf52f7e18631654304fb2eb766",
+      "bytes": 4220
+    },
+    {
+      "source": "results/atomic_depth_4to8_2h_v1/samples_step_000071009.json",
+      "snapshot": "provenance/results/atomic_depth_4to8_2h_v1/samples_step_000071009.json",
+      "snapshot_sha256": "e9a32e07c4ca49de28933f0566c1e50a363494a8137eb60e8e679aab2abe91bf",
+      "bytes": 4417
+    },
+    {
+      "source": "results/atomic_depth_4to8_2h_v1/samples_step_000075596.json",
+      "snapshot": "provenance/results/atomic_depth_4to8_2h_v1/samples_step_000075596.json",
+      "snapshot_sha256": "19b1dc0bb2e4996a169f04999dce06fb38a140a4fa303d3d82a598b8548ecb43",
+      "bytes": 4330
+    },
+    {
+      "source": "results/atomic_depth_4to8_2h_v1/samples_step_000080591.json",
+      "snapshot": "provenance/results/atomic_depth_4to8_2h_v1/samples_step_000080591.json",
+      "snapshot_sha256": "7625da37a5c9377f1d3e191310b083beae95aecb131313e2def869714ccd7693",
+      "bytes": 4298
+    },
+    {
+      "source": "results/atomic_depth_4to8_2h_v1/source_receipt.json",
+      "snapshot": "provenance/results/atomic_depth_4to8_2h_v1/source_receipt.json",
+      "snapshot_sha256": "a749f1e44db22c3502376228f44e10b2977a8615f8dcc9db8479e19398f6f4c1",
+      "bytes": 3232
+    },
+    {
+      "source": "results/atomic_depth_4to8_2h_v1/stage_4pass_results.json",
+      "snapshot": "provenance/results/atomic_depth_4to8_2h_v1/stage_4pass_results.json",
+      "snapshot_sha256": "49438d0bd6b2d169a08f64e9acde34cbdcc0216247fe4800cebb7e1d0c96de64",
+      "bytes": 7590
+    },
+    {
+      "source": "results/atomic_depth_4to8_2h_v1/stage_8pass_results.json",
+      "snapshot": "provenance/results/atomic_depth_4to8_2h_v1/stage_8pass_results.json",
+      "snapshot_sha256": "d2fc3e3d5fbd8af1052aef35ec5ab1604550ff6d12a4f4700be39949425a7eb3",
+      "bytes": 7963
+    },
+    {
+      "source": "results/atomic_depth_4to8_2h_v1/startup_checkpoint_audit.json",
+      "snapshot": "provenance/results/atomic_depth_4to8_2h_v1/startup_checkpoint_audit.json",
+      "snapshot_sha256": "2f44721ce53d04f6ae96164fe585af2d17faf003a8cc6eb7b496413b51d62f8f",
+      "bytes": 719
+    },
+    {
+      "source": "results/atomic_depth_4to8_2h_v1/status.json",
+      "snapshot": "provenance/results/atomic_depth_4to8_2h_v1/status.json",
+      "snapshot_sha256": "3876700f74978648d4fd8ab15710f38b68fa62a3e138f5b96be5470d7681d9a9",
+      "bytes": 4265
+    },
+    {
+      "source": "results/atomic_depth_routing_audit_v1/best_eight_block_counts.csv",
+      "snapshot": "provenance/results/atomic_depth_routing_audit_v1/best_eight_block_counts.csv",
+      "snapshot_sha256": "60cd6bfee336456ba78c37327ebcf896a757be1859eea51e46e0ac03177f5ac0",
+      "bytes": 40988
+    },
+    {
+      "source": "results/atomic_depth_routing_audit_v1/best_four_block_counts.csv",
+      "snapshot": "provenance/results/atomic_depth_routing_audit_v1/best_four_block_counts.csv",
+      "snapshot_sha256": "022f8b3dc38e683a5cdbe1a8044160ac969c764c00b7cf701c95a42aadf751bf",
+      "bytes": 20931
+    },
+    {
+      "source": "results/atomic_depth_routing_audit_v1/results.json",
+      "snapshot": "provenance/results/atomic_depth_routing_audit_v1/results.json",
+      "snapshot_sha256": "31fb726280c8db2f4ebd550dc3e3d7d97203a904d454bfc0be3bc55d6371d7d5",
+      "bytes": 211700
+    },
+    {
+      "source": "results/atomic_depth_routing_audit_v1/routing_distribution.pdf",
+      "snapshot": "provenance/results/atomic_depth_routing_audit_v1/routing_distribution.pdf",
+      "snapshot_sha256": "5cab999e7d745e5e9d966c8ad207e09526098842a3de507ced7fa098eee479d7",
+      "bytes": 48684
+    },
+    {
+      "source": "results/atomic_depth_routing_audit_v1/routing_distribution.png",
+      "snapshot": "provenance/results/atomic_depth_routing_audit_v1/routing_distribution.png",
+      "snapshot_sha256": "dbc61e951effb593416c159de7ff13229d7d6066157c1cc3d1cac884cc2539f1",
+      "bytes": 210562
+    },
+    {
+      "source": "results/atomic_depth_routing_audit_v1/summary.json",
+      "snapshot": "provenance/results/atomic_depth_routing_audit_v1/summary.json",
+      "snapshot_sha256": "92eb0636def13bc84aaee58484c6b3256ef3f7a69e79803877aba2a1fd3e33d8",
+      "bytes": 5829
+    },
+    {
+      "source": "results/atomic_logic_dnf_v1/approved_manifest.json",
+      "snapshot": "provenance/results/atomic_logic_dnf_v1/approved_manifest.json",
+      "snapshot_sha256": "8b457115f91d8332b0663a876172d4fdb5911ef6a250b3e80cd61cd885ce7285",
+      "bytes": 85720
+    },
+    {
+      "source": "results/atomic_logic_dnf_v1/control.json",
+      "snapshot": "provenance/results/atomic_logic_dnf_v1/control.json",
+      "snapshot_sha256": "8a7ea5c561c254501df20942203743cde8aeb75fc5677b5ee0e152c9a7d523f4",
+      "bytes": 15
+    },
+    {
+      "source": "results/atomic_logic_dnf_v1/environment.json",
+      "snapshot": "provenance/results/atomic_logic_dnf_v1/environment.json",
+      "snapshot_sha256": "bddea9bff7a7b092ea79c1b60289dee9f9311136eefb41f01d83f701770762d0",
+      "bytes": 236
+    },
+    {
+      "source": "results/atomic_logic_dnf_v1/history.jsonl",
+      "snapshot": "provenance/results/atomic_logic_dnf_v1/history.jsonl",
+      "snapshot_sha256": "168491b02f2d13ea0948e0f299591e4e7a6f7dfe11c0184de3a2057d495465ea",
+      "bytes": 29159
+    },
+    {
+      "source": "results/atomic_logic_dnf_v1/results.json",
+      "snapshot": "provenance/results/atomic_logic_dnf_v1/results.json",
+      "snapshot_sha256": "2d272cd3862462f4accd27a8d99542e479cf1f596c2f1fa1c81e707da196da73",
+      "bytes": 3607
+    },
+    {
+      "source": "results/atomic_logic_dnf_v1/source_receipt.json",
+      "snapshot": "provenance/results/atomic_logic_dnf_v1/source_receipt.json",
+      "snapshot_sha256": "8cfeb2c3f674d868714b58e3925a51a4c64c0764de0c672b2595b64004722998",
+      "bytes": 2489
+    },
+    {
+      "source": "results/atomic_logic_dnf_v1/startup_checkpoint_audit.json",
+      "snapshot": "provenance/results/atomic_logic_dnf_v1/startup_checkpoint_audit.json",
+      "snapshot_sha256": "b2b2dce772abde2fcc111b20f68c81507102cefc270ae4d266f6c6524e45d6a5",
+      "bytes": 356
+    },
+    {
+      "source": "results/atomic_logic_dnf_v1/status.json",
+      "snapshot": "provenance/results/atomic_logic_dnf_v1/status.json",
+      "snapshot_sha256": "90e52a8bc7dc16f1634aa34d1c76f6facf518e728381932dd520af0db20dda9a",
+      "bytes": 1568
+    },
+    {
+      "source": "results/atomic_logic_dnf_v1/1pass/equations.json",
+      "snapshot": "provenance/results/atomic_logic_dnf_v1/1pass/equations.json",
+      "snapshot_sha256": "e43485d1f8b209a8a06819d6260102c0f31d479a5e99c83d48c94f115ebcb606",
+      "bytes": 7265304
+    },
+    {
+      "source": "results/atomic_logic_dnf_v1/1pass/results.json",
+      "snapshot": "provenance/results/atomic_logic_dnf_v1/1pass/results.json",
+      "snapshot_sha256": "f68b3c986aa974bc91b8b83d8d69845d4ce51391e2fd3706162e5e00f262a6fb",
+      "bytes": 1255
+    },
+    {
+      "source": "results/atomic_logic_dnf_v1/1pass/samples.json",
+      "snapshot": "provenance/results/atomic_logic_dnf_v1/1pass/samples.json",
+      "snapshot_sha256": "77a861cb212c7d69460a54d2c8d1b3348fc2c5f2cd756744cd91a3e0c38fccf3",
+      "bytes": 1159
+    },
+    {
+      "source": "results/atomic_logic_dnf_v1/4pass/equations.json",
+      "snapshot": "provenance/results/atomic_logic_dnf_v1/4pass/equations.json",
+      "snapshot_sha256": "ca62cb0182746f44d97e6ac54df58942bd3b33c358b9ecf4fb181a16db918ad5",
+      "bytes": 7265709
+    },
+    {
+      "source": "results/atomic_logic_dnf_v1/4pass/results.json",
+      "snapshot": "provenance/results/atomic_logic_dnf_v1/4pass/results.json",
+      "snapshot_sha256": "1a95931a89eb0b8cac8d6f85fab98d5d5eaf2fc4814f696177af42424d933703",
+      "bytes": 1711
+    },
+    {
+      "source": "results/atomic_logic_dnf_v1/4pass/samples.json",
+      "snapshot": "provenance/results/atomic_logic_dnf_v1/4pass/samples.json",
+      "snapshot_sha256": "cdf034defbc4b937096117b00c96d7740c95e2a2d6f690b163c239cba58ca9a1",
+      "bytes": 1077
+    },
+    {
+      "source": "results/atomic_logic_dnf_v2/approved_manifest.json",
+      "snapshot": "provenance/results/atomic_logic_dnf_v2/approved_manifest.json",
+      "snapshot_sha256": "de4aa59d82a7b5133b674bcd2e0a2a044bcdf49092ea9e28767f61a0ff8f8077",
+      "bytes": 86137
+    },
+    {
+      "source": "results/atomic_logic_dnf_v2/environment.json",
+      "snapshot": "provenance/results/atomic_logic_dnf_v2/environment.json",
+      "snapshot_sha256": "bddea9bff7a7b092ea79c1b60289dee9f9311136eefb41f01d83f701770762d0",
+      "bytes": 236
+    },
+    {
+      "source": "results/atomic_logic_dnf_v2/history.jsonl",
+      "snapshot": "provenance/results/atomic_logic_dnf_v2/history.jsonl",
+      "snapshot_sha256": "217e1be98f80af158944c1a51ef751f1ed218c4f7ec3af0997892630695bf978",
+      "bytes": 53354
+    },
+    {
+      "source": "results/atomic_logic_dnf_v2/results.json",
+      "snapshot": "provenance/results/atomic_logic_dnf_v2/results.json",
+      "snapshot_sha256": "87a29b08646269a088fa9de91599909bd937458199312de6c3e0ff92879d0814",
+      "bytes": 4657
+    },
+    {
+      "source": "results/atomic_logic_dnf_v2/source_receipt.json",
+      "snapshot": "provenance/results/atomic_logic_dnf_v2/source_receipt.json",
+      "snapshot_sha256": "299e8338979d06675cdff788e5e987243785fbc31e0487f525cd141aba29c40b",
+      "bytes": 2570
+    },
+    {
+      "source": "results/atomic_logic_dnf_v2/startup_checkpoint_audit.json",
+      "snapshot": "provenance/results/atomic_logic_dnf_v2/startup_checkpoint_audit.json",
+      "snapshot_sha256": "b800bc52c1465788bbc5c444af39ffc84da6f4e1badaf764571730b038be65fd",
+      "bytes": 421
+    },
+    {
+      "source": "results/atomic_logic_dnf_v2/status.json",
+      "snapshot": "provenance/results/atomic_logic_dnf_v2/status.json",
+      "snapshot_sha256": "00a8edc089d6feb0722ac99412c2495939fda988b9584723bbf8e6dfa37f503b",
+      "bytes": 2112
+    },
+    {
+      "source": "results/atomic_logic_dnf_v2/1pass/initialization_audit.json",
+      "snapshot": "provenance/results/atomic_logic_dnf_v2/1pass/initialization_audit.json",
+      "snapshot_sha256": "49ee34ce3d986c4e7427f76371ef04de72423dd282c81e1b1bf52b173bc2d085",
+      "bytes": 583
+    },
+    {
+      "source": "results/atomic_logic_dnf_v2/1pass/results.json",
+      "snapshot": "provenance/results/atomic_logic_dnf_v2/1pass/results.json",
+      "snapshot_sha256": "e0c9ca91971819bbe117cf59330536d78b36e52cf8f6ca4ade587ae6b15d365e",
+      "bytes": 1716
+    },
+    {
+      "source": "results/atomic_logic_dnf_v2/1pass/samples.json",
+      "snapshot": "provenance/results/atomic_logic_dnf_v2/1pass/samples.json",
+      "snapshot_sha256": "bba7341884405171dc53f75773a04bdea3f7b033ee5758b70ce818a6e0cea026",
+      "bytes": 962
+    },
+    {
+      "source": "results/atomic_logic_dnf_v2/4pass/initialization_audit.json",
+      "snapshot": "provenance/results/atomic_logic_dnf_v2/4pass/initialization_audit.json",
+      "snapshot_sha256": "49ee34ce3d986c4e7427f76371ef04de72423dd282c81e1b1bf52b173bc2d085",
+      "bytes": 583
+    },
+    {
+      "source": "results/atomic_logic_dnf_v2/4pass/results.json",
+      "snapshot": "provenance/results/atomic_logic_dnf_v2/4pass/results.json",
+      "snapshot_sha256": "7f64e21f7cafcd424256de01297c33e7e1392e1f837daa84174b906d42edc6e0",
+      "bytes": 2242
+    },
+    {
+      "source": "results/atomic_logic_dnf_v2/4pass/samples.json",
+      "snapshot": "provenance/results/atomic_logic_dnf_v2/4pass/samples.json",
+      "snapshot_sha256": "4651ff2bfb7df2780f14e4ebfc7055cd47d2bab5e4994a650fb368696399f331",
+      "bytes": 696
+    },
+    {
+      "source": "results/atomic_logic_failure_audit_v1/results.json",
+      "snapshot": "provenance/results/atomic_logic_failure_audit_v1/results.json",
+      "snapshot_sha256": "bb02993e9ad79a324eac14abd52895740a9fa5bbc0a2ec2d8481cef63ae2d5aa",
+      "bytes": 11895
+    },
+    {
+      "source": "results/atomic_logic_failure_audit_v1/summary.json",
+      "snapshot": "provenance/results/atomic_logic_failure_audit_v1/summary.json",
+      "snapshot_sha256": "d3f236f650021c71e95901e24907e499de98a115bc8932ee1c45025e02b7589f",
+      "bytes": 2106
+    },
+    {
+      "source": "results/atomic_logic_gelu_v2/approved_manifest.json",
+      "snapshot": "provenance/results/atomic_logic_gelu_v2/approved_manifest.json",
+      "snapshot_sha256": "f53bc4ca5cffbdfcf60d0dad55c8e1b326d485cabdc401b852064da31a548795",
+      "bytes": 86146
+    },
+    {
+      "source": "results/atomic_logic_gelu_v2/environment.json",
+      "snapshot": "provenance/results/atomic_logic_gelu_v2/environment.json",
+      "snapshot_sha256": "bddea9bff7a7b092ea79c1b60289dee9f9311136eefb41f01d83f701770762d0",
+      "bytes": 236
+    },
+    {
+      "source": "results/atomic_logic_gelu_v2/history.jsonl",
+      "snapshot": "provenance/results/atomic_logic_gelu_v2/history.jsonl",
+      "snapshot_sha256": "c7b47ff32e05ad75f777ab0d1befc278a369626be6df0e417f795dced9d6270c",
+      "bytes": 51861
+    },
+    {
+      "source": "results/atomic_logic_gelu_v2/results.json",
+      "snapshot": "provenance/results/atomic_logic_gelu_v2/results.json",
+      "snapshot_sha256": "4327c13bc75e230507bea5dd72a40161c33e0a29ab806ecf76658716c051b2da",
+      "bytes": 4573
+    },
+    {
+      "source": "results/atomic_logic_gelu_v2/source_receipt.json",
+      "snapshot": "provenance/results/atomic_logic_gelu_v2/source_receipt.json",
+      "snapshot_sha256": "7dc8b3d627636d5a3ea19660fba71716ffbd7117bd038d1719a75f24a6e88874",
+      "bytes": 2579
+    },
+    {
+      "source": "results/atomic_logic_gelu_v2/status.json",
+      "snapshot": "provenance/results/atomic_logic_gelu_v2/status.json",
+      "snapshot_sha256": "9179cab6b459a904276a2339e53dd17e6502ec7c8c0bc0c828f017760c1d975a",
+      "bytes": 2049
+    },
+    {
+      "source": "results/atomic_logic_gelu_v2/1pass/initialization_audit.json",
+      "snapshot": "provenance/results/atomic_logic_gelu_v2/1pass/initialization_audit.json",
+      "snapshot_sha256": "f451de52d27bb277b3ca6b4924103442fbc4c4a20f4a9247a22ad0f6d3265b72",
+      "bytes": 602
+    },
+    {
+      "source": "results/atomic_logic_gelu_v2/1pass/results.json",
+      "snapshot": "provenance/results/atomic_logic_gelu_v2/1pass/results.json",
+      "snapshot_sha256": "90a6b4c66bc048a3a39b16b011cd19b6bf21b1524d942a0b06d22eba22647fe1",
+      "bytes": 1696
+    },
+    {
+      "source": "results/atomic_logic_gelu_v2/1pass/samples.json",
+      "snapshot": "provenance/results/atomic_logic_gelu_v2/1pass/samples.json",
+      "snapshot_sha256": "5d625460d6ddb37e4354e97de7375b23e7500ee3acf2f1f0f14faa24dcabcd42",
+      "bytes": 1068
+    },
+    {
+      "source": "results/atomic_logic_gelu_v2/4pass/initialization_audit.json",
+      "snapshot": "provenance/results/atomic_logic_gelu_v2/4pass/initialization_audit.json",
+      "snapshot_sha256": "f451de52d27bb277b3ca6b4924103442fbc4c4a20f4a9247a22ad0f6d3265b72",
+      "bytes": 602
+    },
+    {
+      "source": "results/atomic_logic_gelu_v2/4pass/results.json",
+      "snapshot": "provenance/results/atomic_logic_gelu_v2/4pass/results.json",
+      "snapshot_sha256": "3abfff44bbc47153cd4dfeaf5a805693bbb4ea0f433eb56f83674c3c33fea4de",
+      "bytes": 2178
+    },
+    {
+      "source": "results/atomic_logic_gelu_v2/4pass/samples.json",
+      "snapshot": "provenance/results/atomic_logic_gelu_v2/4pass/samples.json",
+      "snapshot_sha256": "77216f4476852d60771441823c99f46dbaf8e30b6718d6c4522a9e18757e69da",
+      "bytes": 1080
+    },
+    {
+      "source": "results/atomic_neural_block_profiles_v1/block_contributions.png",
+      "snapshot": "provenance/results/atomic_neural_block_profiles_v1/block_contributions.png",
+      "snapshot_sha256": "faff92c5d32bbde51a8df4943a0479d1035f40592f5e8adbed90a3b39bcbe854",
+      "bytes": 80847
+    },
+    {
+      "source": "results/atomic_neural_block_profiles_v1/point_interventions.json",
+      "snapshot": "provenance/results/atomic_neural_block_profiles_v1/point_interventions.json",
+      "snapshot_sha256": "40d1d5c4bf50dd05a001c74566ed180f27b74a867779c663ff56e667b78600d7",
+      "bytes": 14224
+    },
+    {
+      "source": "results/atomic_neural_block_profiles_v1/point_report.html",
+      "snapshot": "provenance/results/atomic_neural_block_profiles_v1/point_report.html",
+      "snapshot_sha256": "d237401bbc858fd4b93a5210f1213dea68594e034941c5be47c9d44768b3ab43",
+      "bytes": 3974
+    },
+    {
+      "source": "results/atomic_neural_block_profiles_v1/report.html",
+      "snapshot": "provenance/results/atomic_neural_block_profiles_v1/report.html",
+      "snapshot_sha256": "84ac9d3f8080be19a193d265fcb19d910057d35a46fab1e8cb0910265994489b",
+      "bytes": 138865
+    },
+    {
+      "source": "results/atomic_neural_block_profiles_v1/results.json",
+      "snapshot": "provenance/results/atomic_neural_block_profiles_v1/results.json",
+      "snapshot_sha256": "59ac6f9384a8910b656b2d4ed58a10af9ad81d00e18a62b81e9f4d3faec8b72d",
+      "bytes": 394307
+    },
+    {
+      "source": "results/atomic_neural_block_profiles_v1/screen.csv",
+      "snapshot": "provenance/results/atomic_neural_block_profiles_v1/screen.csv",
+      "snapshot_sha256": "84aa328a06f666c0a3b0656429f0923596df87992070494713a2e535eedba089",
+      "bytes": 16950
+    },
+    {
+      "source": "results/atomic_neural_block_profiles_v1/screen.json",
+      "snapshot": "provenance/results/atomic_neural_block_profiles_v1/screen.json",
+      "snapshot_sha256": "b924f2f5f346a54546c21e33ce749cecc3b938655ecdbdc0e766207f5227b675",
+      "bytes": 36700
+    },
+    {
+      "source": "results/atomic_neural_block_profiles_v1/status.json",
+      "snapshot": "provenance/results/atomic_neural_block_profiles_v1/status.json",
+      "snapshot_sha256": "26e3349001b6bcf18448f0a83ac1de9ad550f0ebcc19bec910e1e7e31fe6eb14",
+      "bytes": 199
+    },
+    {
+      "source": "results/atomic_scale_large_v1/approved_manifest.json",
+      "snapshot": "provenance/results/atomic_scale_large_v1/approved_manifest.json",
+      "snapshot_sha256": "cc84fd43a48db7113d076b005a7f33592eaedaefbfec025a4b77bcd606fd721f",
+      "bytes": 86308
+    },
+    {
+      "source": "results/atomic_scale_large_v1/environment.json",
+      "snapshot": "provenance/results/atomic_scale_large_v1/environment.json",
+      "snapshot_sha256": "2217a0febe3b3d604f59e25bf2d9d44e2cc5bdcd247604df61ef73a2164561b2",
+      "bytes": 523
+    },
+    {
+      "source": "results/atomic_scale_large_v1/history.jsonl",
+      "snapshot": "provenance/results/atomic_scale_large_v1/history.jsonl",
+      "snapshot_sha256": "0c20a7e589694fc5e46c70626d1f22018768091e06983e685918fb73a9a122cf",
+      "bytes": 466761
+    },
+    {
+      "source": "results/atomic_scale_large_v1/results.json",
+      "snapshot": "provenance/results/atomic_scale_large_v1/results.json",
+      "snapshot_sha256": "c2c65db66fa7ad20fcfd45f3bffc442e2776efb56a2e2cb1f3c5e9762a3327a4",
+      "bytes": 71144
+    },
+    {
+      "source": "results/atomic_scale_large_v1/source_receipt.json",
+      "snapshot": "provenance/results/atomic_scale_large_v1/source_receipt.json",
+      "snapshot_sha256": "0e536a8d1728f118ffc491d40e7d47ab78f95817a8a7de6b65d3f6be2da8ec58",
+      "bytes": 2468
+    },
+    {
+      "source": "results/atomic_scale_large_v1/status.json",
+      "snapshot": "provenance/results/atomic_scale_large_v1/status.json",
+      "snapshot_sha256": "fb3a648e0539cb39891a945fc1fb5b8703240acc7806815ea62534405cdfd46d",
+      "bytes": 866
+    },
+    {
+      "source": "results/atomic_scale_large_v1/1pass/checkpoint_history.jsonl",
+      "snapshot": "provenance/results/atomic_scale_large_v1/1pass/checkpoint_history.jsonl",
+      "snapshot_sha256": "5e7d55a3519b16e161ae388ec6fc3ec3e09f2068ddc0bf742d7db52996353c14",
+      "bytes": 249
+    },
+    {
+      "source": "results/atomic_scale_large_v1/1pass/initialization.json",
+      "snapshot": "provenance/results/atomic_scale_large_v1/1pass/initialization.json",
+      "snapshot_sha256": "b72dbd1408c132e6dab62cc64d5480d0ff4cf415fa38b57d681350c196385692",
+      "bytes": 679
+    },
+    {
+      "source": "results/atomic_scale_large_v1/1pass/results.json",
+      "snapshot": "provenance/results/atomic_scale_large_v1/1pass/results.json",
+      "snapshot_sha256": "044e41687ef7ebee2893e9a2398b9a201331e38d62b04d8052250b14cceedd4f",
+      "bytes": 10088
+    },
+    {
+      "source": "results/atomic_scale_large_v1/1pass/samples.json",
+      "snapshot": "provenance/results/atomic_scale_large_v1/1pass/samples.json",
+      "snapshot_sha256": "68249ea082e29013ba798dadc0dc82015927cded1999f31e98bb582fa58ab155",
+      "bytes": 2152
+    },
+    {
+      "source": "results/atomic_scale_large_v1/1pass/validation.jsonl",
+      "snapshot": "provenance/results/atomic_scale_large_v1/1pass/validation.jsonl",
+      "snapshot_sha256": "cef13d253d9ad9df5721877005681fb64466fc0df51bdba826c8ce5d12620c39",
+      "bytes": 2346
+    },
+    {
+      "source": "results/atomic_scale_large_v1/2pass/checkpoint_history.jsonl",
+      "snapshot": "provenance/results/atomic_scale_large_v1/2pass/checkpoint_history.jsonl",
+      "snapshot_sha256": "16894c3ad2c7d7e0249dd8b0b90c176bdb7f573da0f51a57033376db8207b397",
+      "bytes": 374
+    },
+    {
+      "source": "results/atomic_scale_large_v1/2pass/initialization.json",
+      "snapshot": "provenance/results/atomic_scale_large_v1/2pass/initialization.json",
+      "snapshot_sha256": "e1307104894e479a7e1b7bd651fbd4c595f7b8e66edb75aaaff073c4186cf965",
+      "bytes": 680
+    },
+    {
+      "source": "results/atomic_scale_large_v1/2pass/results.json",
+      "snapshot": "provenance/results/atomic_scale_large_v1/2pass/results.json",
+      "snapshot_sha256": "80d88294a63e2c395a16bff57030f8a8b6b595105e272314d24a6109e8d03b99",
+      "bytes": 17132
+    },
+    {
+      "source": "results/atomic_scale_large_v1/2pass/samples.json",
+      "snapshot": "provenance/results/atomic_scale_large_v1/2pass/samples.json",
+      "snapshot_sha256": "f0bac0a8b0ad2e903a877c0b998abfb55bd392171b9b316cbc9c81f730c9d89e",
+      "bytes": 2303
+    },
+    {
+      "source": "results/atomic_scale_large_v1/2pass/validation.jsonl",
+      "snapshot": "provenance/results/atomic_scale_large_v1/2pass/validation.jsonl",
+      "snapshot_sha256": "699d71195d9231e14929fd4d7d2c76fa1dc339d307e5a55f7a5169766d215c0b",
+      "bytes": 4346
+    },
+    {
+      "source": "results/atomic_scale_large_v1/4pass/checkpoint_history.jsonl",
+      "snapshot": "provenance/results/atomic_scale_large_v1/4pass/checkpoint_history.jsonl",
+      "snapshot_sha256": "514764adceb2c69e45a72d1e5ded8cb79bf315e967094a855dc678a87d3be3fb",
+      "bytes": 738
+    },
+    {
+      "source": "results/atomic_scale_large_v1/4pass/initialization.json",
+      "snapshot": "provenance/results/atomic_scale_large_v1/4pass/initialization.json",
+      "snapshot_sha256": "3f1b30ecc8ccdff771baf411d224c3a23f9326c758fe6ebb8df20b95532d5bf1",
+      "bytes": 680
+    },
+    {
+      "source": "results/atomic_scale_large_v1/4pass/results.json",
+      "snapshot": "provenance/results/atomic_scale_large_v1/4pass/results.json",
+      "snapshot_sha256": "a04d261cc129126fb2644ca596becb77452d8ee89bdc719bda205a4ae8940a65",
+      "bytes": 31202
+    },
+    {
+      "source": "results/atomic_scale_large_v1/4pass/samples.json",
+      "snapshot": "provenance/results/atomic_scale_large_v1/4pass/samples.json",
+      "snapshot_sha256": "40d845755e422ced5cb352871552bd656e2451c3c6a628926bc65796cc48a3ad",
+      "bytes": 2466
+    },
+    {
+      "source": "results/atomic_scale_large_v1/4pass/validation.jsonl",
+      "snapshot": "provenance/results/atomic_scale_large_v1/4pass/validation.jsonl",
+      "snapshot_sha256": "93772089dafbae11820a07f7a0ed8a08dc604c2ded7fa7935d00a7817bd15990",
+      "bytes": 10709
+    },
+    {
+      "source": "results/atomic_scale_small_v1/approved_manifest.json",
+      "snapshot": "provenance/results/atomic_scale_small_v1/approved_manifest.json",
+      "snapshot_sha256": "347b989459cfb3f529192ae175a36a0b3923cabd12067c5889565ed4e2ebb761",
+      "bytes": 86307
+    },
+    {
+      "source": "results/atomic_scale_small_v1/environment.json",
+      "snapshot": "provenance/results/atomic_scale_small_v1/environment.json",
+      "snapshot_sha256": "2217a0febe3b3d604f59e25bf2d9d44e2cc5bdcd247604df61ef73a2164561b2",
+      "bytes": 523
+    },
+    {
+      "source": "results/atomic_scale_small_v1/history.jsonl",
+      "snapshot": "provenance/results/atomic_scale_small_v1/history.jsonl",
+      "snapshot_sha256": "567f272271d2e1a470fe08392779d4966497358d2f8ae30d5b2fcc5958628256",
+      "bytes": 304741
+    },
+    {
+      "source": "results/atomic_scale_small_v1/results.json",
+      "snapshot": "provenance/results/atomic_scale_small_v1/results.json",
+      "snapshot_sha256": "5c30fceeafe2493cc07af4c6d615253283702c37533fc437de4a44ff5eb880cf",
+      "bytes": 71057
+    },
+    {
+      "source": "results/atomic_scale_small_v1/source_receipt.json",
+      "snapshot": "provenance/results/atomic_scale_small_v1/source_receipt.json",
+      "snapshot_sha256": "58c151e8af104a7469066761b7b00a63a0c67b7b909ce004249714c937f3d319",
+      "bytes": 2467
+    },
+    {
+      "source": "results/atomic_scale_small_v1/startup_audit.json",
+      "snapshot": "provenance/results/atomic_scale_small_v1/startup_audit.json",
+      "snapshot_sha256": "c7e3e005c5b37b363cf25de3343d3c53711a71043ed0605bd88e5b42c5235b76",
+      "bytes": 1630
+    },
+    {
+      "source": "results/atomic_scale_small_v1/status.json",
+      "snapshot": "provenance/results/atomic_scale_small_v1/status.json",
+      "snapshot_sha256": "1cfa400b774629306ffdfe58c660475186d6542ad16faf7d85d6a26f10177ab2",
+      "bytes": 870
+    },
+    {
+      "source": "results/atomic_scale_small_v1/1pass/checkpoint_history.jsonl",
+      "snapshot": "provenance/results/atomic_scale_small_v1/1pass/checkpoint_history.jsonl",
+      "snapshot_sha256": "243890bb517928a6f3019458cd49e0c37328f27bc3df81076fa25bc703aea98d",
+      "bytes": 124
+    },
+    {
+      "source": "results/atomic_scale_small_v1/1pass/initialization.json",
+      "snapshot": "provenance/results/atomic_scale_small_v1/1pass/initialization.json",
+      "snapshot_sha256": "2c1f0603d45f80b1824d2c87ac996b56b4f709a4e7f0d7fe47c079b14313008e",
+      "bytes": 679
+    },
+    {
+      "source": "results/atomic_scale_small_v1/1pass/results.json",
+      "snapshot": "provenance/results/atomic_scale_small_v1/1pass/results.json",
+      "snapshot_sha256": "35b5f2e04a003c028fa99e2c2fe057a7f5307a45d999e8fff59899cd6868c526",
+      "bytes": 10096
+    },
+    {
+      "source": "results/atomic_scale_small_v1/1pass/samples.json",
+      "snapshot": "provenance/results/atomic_scale_small_v1/1pass/samples.json",
+      "snapshot_sha256": "3020f841629b0c98fdd586df46a965fa1b64dd0fbee5dd78e689166d0230d05a",
+      "bytes": 3394
+    },
+    {
+      "source": "results/atomic_scale_small_v1/1pass/validation.jsonl",
+      "snapshot": "provenance/results/atomic_scale_small_v1/1pass/validation.jsonl",
+      "snapshot_sha256": "5f9190bf41b6a3a83568fbffa35887cf785810497085c6d3363e69fbecc57f51",
+      "bytes": 1676
+    },
+    {
+      "source": "results/atomic_scale_small_v1/2pass/checkpoint_history.jsonl",
+      "snapshot": "provenance/results/atomic_scale_small_v1/2pass/checkpoint_history.jsonl",
+      "snapshot_sha256": "181aaa0c7c22b141e7ee104bfb2ef9222840ffe7f1ec521ab57f745d388e036d",
+      "bytes": 248
+    },
+    {
+      "source": "results/atomic_scale_small_v1/2pass/initialization.json",
+      "snapshot": "provenance/results/atomic_scale_small_v1/2pass/initialization.json",
+      "snapshot_sha256": "78c61d3f4099b1b600d073b414cd1eb74580bdab0209ddbf02b7037ddf378506",
+      "bytes": 680
+    },
+    {
+      "source": "results/atomic_scale_small_v1/2pass/results.json",
+      "snapshot": "provenance/results/atomic_scale_small_v1/2pass/results.json",
+      "snapshot_sha256": "0f888ddd81f647d67c6f3a7f20820876edd7d0dd81125526baabeb491f0635c3",
+      "bytes": 17110
+    },
+    {
+      "source": "results/atomic_scale_small_v1/2pass/samples.json",
+      "snapshot": "provenance/results/atomic_scale_small_v1/2pass/samples.json",
+      "snapshot_sha256": "1b427f23b9aa86484103e399357c4bbeb6a32a93631e1bda9815f599648da2f4",
+      "bytes": 2920
+    },
+    {
+      "source": "results/atomic_scale_small_v1/2pass/validation.jsonl",
+      "snapshot": "provenance/results/atomic_scale_small_v1/2pass/validation.jsonl",
+      "snapshot_sha256": "900a68b41c23c583b759de185acaa4d141b631af7f9bf7b8e38660a9904579ec",
+      "bytes": 3021
+    },
+    {
+      "source": "results/atomic_scale_small_v1/4pass/checkpoint_history.jsonl",
+      "snapshot": "provenance/results/atomic_scale_small_v1/4pass/checkpoint_history.jsonl",
+      "snapshot_sha256": "159729385e22b65a75917a68ed42fb0b1750b9b2079188015778747a8bd8a549",
+      "bytes": 498
+    },
+    {
+      "source": "results/atomic_scale_small_v1/4pass/initialization.json",
+      "snapshot": "provenance/results/atomic_scale_small_v1/4pass/initialization.json",
+      "snapshot_sha256": "1484bed2a8ec4c09221e60be048f30eed90e4801f9990b78f8cbf04c15fe551a",
+      "bytes": 680
+    },
+    {
+      "source": "results/atomic_scale_small_v1/4pass/results.json",
+      "snapshot": "provenance/results/atomic_scale_small_v1/4pass/results.json",
+      "snapshot_sha256": "e4cbec82de253f5d4e11c528e8d30842f2f1db7775843114f36f6ee4f62bed47",
+      "bytes": 31129
+    },
+    {
+      "source": "results/atomic_scale_small_v1/4pass/samples.json",
+      "snapshot": "provenance/results/atomic_scale_small_v1/4pass/samples.json",
+      "snapshot_sha256": "1be55b8efcb253a7619f8303799ab84a64803243299446fef3836c95fba4cbea",
+      "bytes": 2163
+    },
+    {
+      "source": "results/atomic_scale_small_v1/4pass/validation.jsonl",
+      "snapshot": "provenance/results/atomic_scale_small_v1/4pass/validation.jsonl",
+      "snapshot_sha256": "b100969dc43b044f8f960d4a0c7a94636169c7c88913f80315ba887062a67d54",
+      "bytes": 6389
+    },
+    {
+      "source": "results/atomic_simple_completions_v1/results.json",
+      "snapshot": "provenance/results/atomic_simple_completions_v1/results.json",
+      "snapshot_sha256": "6d9f753353c4f1ae1f3385ed1401dee83c46673b33e4b873d7b0a5b8f05fd457",
+      "bytes": 7594
+    },
+    {
+      "source": "results/atomic_single_composition_audit_v1/REPORT.md",
+      "snapshot": "provenance/results/atomic_single_composition_audit_v1/REPORT.md",
+      "snapshot_sha256": "5bf733aca668e9f52d222098b0c8a4a00d6417c98b1ac301cf5e145d04af8cd8",
+      "bytes": 8926
+    },
+    {
+      "source": "results/atomic_single_composition_audit_v1/results.json",
+      "snapshot": "provenance/results/atomic_single_composition_audit_v1/results.json",
+      "snapshot_sha256": "e913c1972122ec42b4b80d8452ca1e79949ecb339d3afaf737caab3598ac0d95",
+      "bytes": 59534
+    },
+    {
+      "source": "results/atomic_single_fresh_8h_v1/approved_manifest.json",
+      "snapshot": "provenance/results/atomic_single_fresh_8h_v1/approved_manifest.json",
+      "snapshot_sha256": "958c955fdd61412d85647cfd16c39ae3c92f5581f8beca54c1c39f8ad8a5c1a5",
+      "bytes": 84877
+    },
+    {
+      "source": "results/atomic_single_fresh_8h_v1/control.json",
+      "snapshot": "provenance/results/atomic_single_fresh_8h_v1/control.json",
+      "snapshot_sha256": "66df8e5501390fc89efe6548e39c00f25901fd3c6853f6fbfa6950e1562610af",
+      "bytes": 16
+    },
+    {
+      "source": "results/atomic_single_fresh_8h_v1/environment.json",
+      "snapshot": "provenance/results/atomic_single_fresh_8h_v1/environment.json",
+      "snapshot_sha256": "20f13268b56954fba89a2c013682ce8186a8e764b46dbc925103f090f6733894",
+      "bytes": 300
+    },
+    {
+      "source": "results/atomic_single_fresh_8h_v1/gpu_telemetry_summary.json",
+      "snapshot": "provenance/results/atomic_single_fresh_8h_v1/gpu_telemetry_summary.json",
+      "snapshot_sha256": "00430fc9d6690a4cdb1028681f32b69a5bb5749c8da823d3b539160ecafe50db",
+      "bytes": 335
+    },
+    {
+      "source": "results/atomic_single_fresh_8h_v1/history.jsonl",
+      "snapshot": "provenance/results/atomic_single_fresh_8h_v1/history.jsonl",
+      "snapshot_sha256": "777cb7843c0b3a12b748f085f0125e4c744f6555d291cd24ea36160343198359",
+      "bytes": 116870
+    },
+    {
+      "source": "results/atomic_single_fresh_8h_v1/lineage.json",
+      "snapshot": "provenance/results/atomic_single_fresh_8h_v1/lineage.json",
+      "snapshot_sha256": "e17bea235386e3dc11e0a1823be2bae71ecb68f777b3813ae7d6aabc41c3ef07",
+      "bytes": 962
+    },
+    {
+      "source": "results/atomic_single_fresh_8h_v1/results.json",
+      "snapshot": "provenance/results/atomic_single_fresh_8h_v1/results.json",
+      "snapshot_sha256": "5f2892fd9c3cb6c972ffff08a973762b1d2dcda1d1a9e7bfe54708af93bd1705",
+      "bytes": 4389
+    },
+    {
+      "source": "results/atomic_single_fresh_8h_v1/samples_step_000072527.json",
+      "snapshot": "provenance/results/atomic_single_fresh_8h_v1/samples_step_000072527.json",
+      "snapshot_sha256": "ef710e9781b4a2d5365d15bda0b09a3320272b7618b726391789de1a11e5b82f",
+      "bytes": 1079
+    },
+    {
+      "source": "results/atomic_single_fresh_8h_v1/source_receipt.json",
+      "snapshot": "provenance/results/atomic_single_fresh_8h_v1/source_receipt.json",
+      "snapshot_sha256": "b5c59879b61383b9730d7247f0b6b0b6815f1cd5cf0a049d8be792103bd0f26d",
+      "bytes": 2639
+    },
+    {
+      "source": "results/atomic_single_fresh_8h_v1/startup_checkpoint_audit.json",
+      "snapshot": "provenance/results/atomic_single_fresh_8h_v1/startup_checkpoint_audit.json",
+      "snapshot_sha256": "ff6964b188deda46207dd2e9976c313f6e911665277a53b8b38acfa51df424d9",
+      "bytes": 318
+    },
+    {
+      "source": "results/atomic_single_fresh_8h_v1/status.json",
+      "snapshot": "provenance/results/atomic_single_fresh_8h_v1/status.json",
+      "snapshot_sha256": "a1f46994cdb971068b064f578fb5a2b936fee31aa3d9022a634e46d49354677f",
+      "bytes": 1030
+    },
+    {
+      "source": "results/atomic_two_pass_1h_v1/approved_manifest.json",
+      "snapshot": "provenance/results/atomic_two_pass_1h_v1/approved_manifest.json",
+      "snapshot_sha256": "4ac5beef89766152e6911d568518a4181e02cc503b592a40066263f566812a36",
+      "bytes": 85351
+    },
+    {
+      "source": "results/atomic_two_pass_1h_v1/control.json",
+      "snapshot": "provenance/results/atomic_two_pass_1h_v1/control.json",
+      "snapshot_sha256": "8a7ea5c561c254501df20942203743cde8aeb75fc5677b5ee0e152c9a7d523f4",
+      "bytes": 15
+    },
+    {
+      "source": "results/atomic_two_pass_1h_v1/environment.json",
+      "snapshot": "provenance/results/atomic_two_pass_1h_v1/environment.json",
+      "snapshot_sha256": "7854e5818ed53270d8fe4c36776fe3055342685b110594a00cfaabf12efe9ff7",
+      "bytes": 262
+    },
+    {
+      "source": "results/atomic_two_pass_1h_v1/history.jsonl",
+      "snapshot": "provenance/results/atomic_two_pass_1h_v1/history.jsonl",
+      "snapshot_sha256": "6de24309fac80f9695f328ea8e56dcf71264a56b86877dd5363e471e80115457",
+      "bytes": 135246
+    },
+    {
+      "source": "results/atomic_two_pass_1h_v1/lineage.json",
+      "snapshot": "provenance/results/atomic_two_pass_1h_v1/lineage.json",
+      "snapshot_sha256": "fa71db348595a4f2076ab85300e734bebcd438a4646492d03b1ffbf739b23372",
+      "bytes": 502
+    },
+    {
+      "source": "results/atomic_two_pass_1h_v1/results.json",
+      "snapshot": "provenance/results/atomic_two_pass_1h_v1/results.json",
+      "snapshot_sha256": "f4bf5aa587b06cf917c676bc94a9ca7f582534a13feb261af25604d01cb1e9e0",
+      "bytes": 5925
+    },
+    {
+      "source": "results/atomic_two_pass_1h_v1/samples_step_000015329.json",
+      "snapshot": "provenance/results/atomic_two_pass_1h_v1/samples_step_000015329.json",
+      "snapshot_sha256": "58b6b2a32d27d6b279319c328748b8d2aaabbc1cb943afa6e16e45cb6f712185",
+      "bytes": 2236
+    },
+    {
+      "source": "results/atomic_two_pass_1h_v1/samples_step_000031301.json",
+      "snapshot": "provenance/results/atomic_two_pass_1h_v1/samples_step_000031301.json",
+      "snapshot_sha256": "e213a106c6a92f523a7f8c05c18e33fc859c4dde5f36c40bc2a9b0525e334f60",
+      "bytes": 2356
+    },
+    {
+      "source": "results/atomic_two_pass_1h_v1/samples_step_000047096.json",
+      "snapshot": "provenance/results/atomic_two_pass_1h_v1/samples_step_000047096.json",
+      "snapshot_sha256": "69e40620eb22e78271917456c007bb3f2ceafbe53d9342bc3c8b5254033d2ca2",
+      "bytes": 2198
+    },
+    {
+      "source": "results/atomic_two_pass_1h_v1/source_receipt.json",
+      "snapshot": "provenance/results/atomic_two_pass_1h_v1/source_receipt.json",
+      "snapshot_sha256": "661d034b5c5962e0c0ee30cc2c97d29c9e8211a3883854d6632f585f82a52f33",
+      "bytes": 2774
+    },
+    {
+      "source": "results/atomic_two_pass_1h_v1/startup_checkpoint_audit.json",
+      "snapshot": "provenance/results/atomic_two_pass_1h_v1/startup_checkpoint_audit.json",
+      "snapshot_sha256": "50d2b5b83dda319e20a4cc807b99931f2ce81b91c70f71eb5bc284611ecdcb54",
+      "bytes": 446
+    },
+    {
+      "source": "results/atomic_two_pass_1h_v1/status.json",
+      "snapshot": "provenance/results/atomic_two_pass_1h_v1/status.json",
+      "snapshot_sha256": "809eb2d93694097dbd7157bbea57dd3bc46b57000a9e61e6392382de37ed2c44",
+      "bytes": 2648
+    }
+  ],
+  "runtime_imports_from_legacy_repository": false,
+  "large_artifacts_copied": false,
+  "legacy_run_untouched": true,
+  "new_training_approval_required": true,
+  "follow_up_changes": [
+    "Standalone artifact resolver and streaming hash/checkpoint helpers added.",
+    "Direct training entry disabled; unrelated legacy causal-runner test replaced with the Gravemind entry guard test.",
+    "Source-gate direct-entry wording adapted; fail-closed verification logic retained.",
+    "Source text normalized to LF; provenance snapshots preserve original bytes.",
+    "JSON/source-manifest writes use explicit UTF-8 LF bytes for portable Git identities."
+  ]
+}

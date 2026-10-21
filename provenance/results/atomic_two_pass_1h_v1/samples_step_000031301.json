@@ -1,0 +1,39 @@
+{
+  "step": 31301,
+  "samples": {
+    "one_pass": [
+      {
+        "prompt": "The purpose of a map is to",
+        "continuation": " the same time.\nThe first step is to be a very important to the first time of the world.\nThe first step is to be a new study of the first time of the first time of the first time. The first time was the first time of the first time of the year. The first time was",
+        "eos": false
+      },
+      {
+        "prompt": "The old man",
+        "continuation": ", the most common, and the most common of the world.\nThe most common of the world is a very important to note that the most common sense of self-determination of the world.\nThe most common sense of self-determination of the world is a good idea to be a",
+        "eos": false
+      },
+      {
+        "prompt": "She picked up the cup and",
+        "continuation": " the phenomenon of the world.\nThen\u2019t be a lot of the world\u2019s largest and the world\u2019s largest-free, and the most important thing to be a good idea to be a good idea to be a good idea.\nThe first thing that is a good thing that",
+        "eos": false
+      }
+    ],
+    "full_two": [
+      {
+        "prompt": "The purpose of a map is to",
+        "continuation": " be used to determine the use of the data.\nThe data is used to determine the data is used to determine whether the data is used to determine whether the data is used to determine whether the data is used to determine whether the data is used to determine whether the data is used to determine whether the data is used to",
+        "eos": false
+      },
+      {
+        "prompt": "The old man",
+        "continuation": " who had been in the world.\nThe first thing that was the most important thing to do with the people who had been the world\u2019s most important to the world\u2019s most important to the world.\nThe most important aspect of the world\u2019s most important aspect of the world\u2019s world, and the",
+        "eos": false
+      },
+      {
+        "prompt": "She picked up the cup and",
+        "continuation": " the eggs.\nThe eggs are the eggs of eggs.\nThe eggs of eggs are also known as the eggs of eggs.\nThe eggs are also known as the eggs of eggs.\nThe eggs is a healthy dietary diet is a healthy dietary",
+        "eos": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "vocabulary": 50000,
+  "tokenizer_sha256": "82511a3fa3aef31a09933c985aca9a1e0e0a982cb64a03debde57c6da479db8f",
+  "components": {
+    "books": "3970a2d441c433b5e4d16156d4dc5aec28faf00d6d38d1e3552dc41d06fb3815",
+    "edu": "89bdddf5c983d0baebb88c875621e2496d12425fcb6a896f7e1c384baa0f6fb0",
+    "web": "44f044d5e8bc48c43a4cea5ecaf52d6447b82e0f7de2228e2514b3182dbb9a67"
+  },
+  "preparer_sha256": "e20fd81bb59b3b1c5be65163dead428c06e6fcc90ea04d50fe1f0b2d48dd8a62",
+  "seconds": 1096.405999999959
+}

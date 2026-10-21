@@ -1,0 +1,151 @@
+{
+  "event": "stage_end",
+  "step": 80658,
+  "stage_step": 29385,
+  "stage_index": 1,
+  "target_passes": 8,
+  "stage_seconds": 3606.280999999959,
+  "additional_tokens": 165187584,
+  "total_tokens": 536899584,
+  "active_seconds": 7216.8279999999795,
+  "alpha": 1.0,
+  "validation": {
+    "step": 80658,
+    "stage_index": 1,
+    "target_passes": 8,
+    "alpha": 1.0,
+    "modes": {
+      "full_1": {
+        "weighted_nll": 4.673231744021178,
+        "domains": {
+          "edu": {
+            "nll": 4.66313674300909,
+            "perplexity": 105.96795562765425,
+            "tokens": 32768,
+            "bits_per_byte": 1.915707455608279
+          },
+          "web": {
+            "nll": 4.759988896548748,
+            "perplexity": 116.7446296234894,
+            "tokens": 32768,
+            "bits_per_byte": 1.9755481772368497
+          },
+          "books": {
+            "nll": 4.473530292510986,
+            "perplexity": 87.66566280153103,
+            "tokens": 32768,
+            "bits_per_byte": 2.0074867331802704
+          }
+        }
+      },
+      "full_2": {
+        "weighted_nll": 4.584477336332203,
+        "domains": {
+          "edu": {
+            "nll": 4.574837602674961,
+            "perplexity": 97.01228332230943,
+            "tokens": 32768,
+            "bits_per_byte": 1.8794324478647277
+          },
+          "web": {
+            "nll": 4.67848751693964,
+            "perplexity": 107.60719536777808,
+            "tokens": 32768,
+            "bits_per_byte": 1.94172248868413
+          },
+          "books": {
+            "nll": 4.360285196453333,
+            "perplexity": 78.27945626317323,
+            "tokens": 32768,
+            "bits_per_byte": 1.9566682491042724
+          }
+        }
+      },
+      "full_4": {
+        "weighted_nll": 4.537933838367463,
+        "domains": {
+          "edu": {
+            "nll": 4.527311336249113,
+            "perplexity": 92.50949947284316,
+            "tokens": 32768,
+            "bits_per_byte": 1.8599077313601735
+          },
+          "web": {
+            "nll": 4.635513663291931,
+            "perplexity": 103.08085324903199,
+            "tokens": 32768,
+            "bits_per_byte": 1.9238869600541937
+          },
+          "books": {
+            "nll": 4.30892937630415,
+            "perplexity": 74.36083383688448,
+            "tokens": 32768,
+            "bits_per_byte": 1.9336224394461445
+          }
+        }
+      },
+      "full_8": {
+        "weighted_nll": 4.558627433329821,
+        "domains": {
+          "edu": {
+            "nll": 4.547757618129253,
+            "perplexity": 94.42044405935347,
+            "tokens": 32768,
+            "bits_per_byte": 1.8683074624416125
+          },
+          "web": {
+            "nll": 4.658755674958229,
+            "perplexity": 105.50471828094717,
+            "tokens": 32768,
+            "bits_per_byte": 1.9335331409131373
+          },
+          "books": {
+            "nll": 4.323461599647999,
+            "perplexity": 75.4493522218367,
+            "tokens": 32768,
+            "bits_per_byte": 1.9401437422336159
+          }
+        }
+      },
+      "scheduled": {
+        "weighted_nll": 4.558627433329821,
+        "domains": {
+          "edu": {
+            "nll": 4.547757618129253,
+            "perplexity": 94.42044405935347,
+            "tokens": 32768,
+            "bits_per_byte": 1.8683074624416125
+          },
+          "web": {
+            "nll": 4.658755674958229,
+            "perplexity": 105.50471828094717,
+            "tokens": 32768,
+            "bits_per_byte": 1.9335331409131373
+          },
+          "books": {
+            "nll": 4.323461599647999,
+            "perplexity": 75.4493522218367,
+            "tokens": 32768,
+            "bits_per_byte": 1.9401437422336159
+          }
+        }
+      }
+    }
+  },
+  "best_nll": {
+    "4": 4.530806618183852,
+    "8": 4.558627433329821
+  },
+  "depth_tokens": {
+    "1": 16283648,
+    "2": 21849600,
+    "4": 87980032,
+    "8": 39074304
+  },
+  "domain_tokens": [
+    99182848,
+    49536768,
+    16467968
+  ],
+  "manifest_sha256": "5ce11ee98236b72d9382546cc212c2757ea160973e981a392a530d0898e65999"
+}

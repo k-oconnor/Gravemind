@@ -1,0 +1,26 @@
+{
+  "train_only": true,
+  "vocabulary": 50000,
+  "sources": [
+    {
+      "domain": "edu",
+      "characters": 120000000,
+      "documents": 26998,
+      "split": "train"
+    },
+    {
+      "domain": "web",
+      "characters": 60000000,
+      "documents": 19823,
+      "split": "train"
+    },
+    {
+      "domain": "books",
+      "characters": 990000,
+      "documents": 33,
+      "split": "train"
+    }
+  ],
+  "tokenizer_sha256": "82511a3fa3aef31a09933c985aca9a1e0e0a982cb64a03debde57c6da479db8f",
+  "parent_tokenizer_sha256": "36371fcb0b909f690fb7946507c1d9f3630f5394afab245accc97bdaf5b1732d"
+}

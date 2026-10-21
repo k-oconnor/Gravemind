@@ -1,0 +1,39 @@
+{
+  "step": 47096,
+  "samples": {
+    "one_pass": [
+      {
+        "prompt": "The purpose of a map is to",
+        "continuation": " the same time.\nThe first step is to be a newly, the first time of the first time of the first time of the year.\nThe first time of the first time of the year, the first time of the year, the first time of the year, the first time of the year, the",
+        "eos": false
+      },
+      {
+        "prompt": "The old man",
+        "continuation": ", the most importantly, the most common sense of isolated in the world.\nThe first step is to be a good idea of the world.\nThe first step is to be a good idea of the world\u2019s largest-free, and the most common sense of self-determination",
+        "eos": false
+      },
+      {
+        "prompt": "She picked up the cup and",
+        "continuation": " the phenomenon of the world.\nThen the most common is the most common of the world.\nThe first step is to be a good idea of the world.\nThe first thing that is the most important thing that is the most important thing to do is a good idea to be a good idea",
+        "eos": false
+      }
+    ],
+    "full_two": [
+      {
+        "prompt": "The purpose of a map is to",
+        "continuation": " be used to be used to be used to be used to be used to determine the best of the process.\nThe first step is to be used to determine the use of the process of the process.\nThe first step is to be used to determine the use of the data is a specific data.\nThe data",
+        "eos": false
+      },
+      {
+        "prompt": "The old man",
+        "continuation": " who are not only to the same as the world\u2019s largest-free and the world\u2019s largest-free, and the world\u2019s largest-free, and the world\u2019s largest-free, and the world\u2019s largest-free, and the world\u2019s largest-f",
+        "eos": false
+      },
+      {
+        "prompt": "She picked up the cup and",
+        "continuation": " the pumped the pipeline.\nThe first step is to be ahead of the two-smile, and the pupils of the pilot.\nThe first step is to be a pilot, the pipeline is a pilot, and the pilot",
+        "eos": false
+      }
+    ]
+  }
+}

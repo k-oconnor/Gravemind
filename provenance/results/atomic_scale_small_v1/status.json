@@ -1,0 +1,34 @@
+{
+  "event": "arm_complete",
+  "depth": 4,
+  "parameter_count": 2485672,
+  "step": 65536,
+  "targets": 134217728,
+  "block_pass_targets": 536870912,
+  "seconds": 6015.3589999999385,
+  "train_seconds": 5972.1509999991395,
+  "validation": {
+    "step": 65536,
+    "rounds": 4,
+    "weighted_nll": 4.820228400826454,
+    "domains": {
+      "edu": {
+        "nll": 4.821172215044498,
+        "perplexity": 124.11048972699605,
+        "tokens": 32768
+      },
+      "web": {
+        "nll": 4.913381598889828,
+        "perplexity": 136.09886890923076,
+        "tokens": 32768
+      },
+      "books": {
+        "nll": 4.535105921328068,
+        "perplexity": 93.2333901859431,
+        "tokens": 32768
+      }
+    }
+  },
+  "best_nll": 4.820228400826454,
+  "manifest_sha256": "347b989459cfb3f529192ae175a36a0b3923cabd12067c5889565ed4e2ebb761"
+}

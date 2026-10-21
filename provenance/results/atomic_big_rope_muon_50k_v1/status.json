@@ -1,0 +1,49 @@
+{
+  "event": "progress",
+  "step": 61313,
+  "targets": 502276096,
+  "seconds": 21543.96900000004,
+  "train_seconds": 21300.612000001012,
+  "validation": {
+    "step": 61141,
+    "rounds": 2,
+    "weighted_nll": 5.291466058790685,
+    "domains": {
+      "edu": {
+        "nll": 5.315512865781784,
+        "perplexity": 203.46883857905073,
+        "tokens": 65536,
+        "source_bytes_excluding_specials": 305725,
+        "bits_per_byte": 1.6438746169347724
+      },
+      "web": {
+        "nll": 5.506104841828346,
+        "perplexity": 246.19030682362265,
+        "tokens": 65536,
+        "source_bytes_excluding_specials": 297469,
+        "bits_per_byte": 1.75007730387095
+      },
+      "books": {
+        "nll": 4.503268867731094,
+        "perplexity": 90.31186685960533,
+        "tokens": 65536,
+        "source_bytes_excluding_specials": 254778,
+        "bits_per_byte": 1.671169199521761
+      }
+    }
+  },
+  "best_nll": 5.291466058790685,
+  "domain_tokens": [
+    301027328,
+    150898688,
+    50350080
+  ],
+  "manifest_sha256": "f51f8ee7d670a008378aa533dae18bf471bea8a7721184ce16638cf6dd58e9ac",
+  "training_nll": 5.270771224358502,
+  "balance": 1.1145175993442535,
+  "grad_norm": 1.1479442119598389,
+  "muon_lr": 0.004675294606338546,
+  "adam_lr": 7.012941909507819e-05,
+  "train_targets_per_second": 23580.35985069237,
+  "peak_allocated_bytes": 4403907584
+}

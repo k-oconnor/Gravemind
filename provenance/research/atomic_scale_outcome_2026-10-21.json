@@ -1,0 +1,152 @@
+{
+  "status": "complete",
+  "date": "2026-10-21",
+  "arms": [
+    {
+      "size": "small",
+      "depth": 1,
+      "parameters": 2485672,
+      "targets": 134217728,
+      "validation_nll": 4.834387315064669,
+      "minutes": 27.378916666666434,
+      "peak_allocated_GiB": 0.22539234161376953,
+      "domains": {
+        "edu": 4.827447757124901,
+        "web": 4.919179812073708,
+        "books": 4.621647171676159
+      },
+      "depth_rollouts": {
+        "1": 4.834387315064669,
+        "2": 7.463807377219202,
+        "4": 8.337393617630006
+      },
+      "checkpoint": "results\\atomic_scale_small_v1\\1pass\\last.pt",
+      "checkpoint_sha256": "683d571052d7b809d6835d8969f9406676d7363599974e8c82a3055438f06477"
+    },
+    {
+      "size": "small",
+      "depth": 2,
+      "parameters": 2485672,
+      "targets": 134217728,
+      "validation_nll": 4.942849906533957,
+      "minutes": 45.74034999999955,
+      "peak_allocated_GiB": 0.29523706436157227,
+      "domains": {
+        "edu": 4.94035367667675,
+        "web": 5.030049711465836,
+        "books": 4.6962278708815575
+      },
+      "depth_rollouts": {
+        "1": 7.191979479044677,
+        "2": 4.942849906533957,
+        "4": 6.737905906140805
+      },
+      "checkpoint": "results\\atomic_scale_small_v1\\2pass\\last.pt",
+      "checkpoint_sha256": "5b12f65d07fab4233a468989c204f84cd735f0ff7fe044afb313b188af8e5e45"
+    },
+    {
+      "size": "small",
+      "depth": 4,
+      "parameters": 2485672,
+      "targets": 134217728,
+      "validation_nll": 4.820228400826454,
+      "minutes": 100.16276666666575,
+      "peak_allocated_GiB": 0.43273496627807617,
+      "domains": {
+        "edu": 4.821172215044498,
+        "web": 4.913381598889828,
+        "books": 4.535105921328068
+      },
+      "depth_rollouts": {
+        "1": 7.580298332124949,
+        "2": 6.348450636118651,
+        "4": 4.820228400826454
+      },
+      "checkpoint": "results\\atomic_scale_small_v1\\4pass\\last.pt",
+      "checkpoint_sha256": "fad6ae8b052ba9d5b50ac8c005610c45ed9df8a6c64884a5f7d8c5cdf596af8c"
+    },
+    {
+      "size": "large",
+      "depth": 1,
+      "parameters": 9842632,
+      "targets": 134217728,
+      "validation_nll": 4.498824781179429,
+      "minutes": 37.46771666666609,
+      "peak_allocated_GiB": 0.7298002243041992,
+      "domains": {
+        "edu": 4.481897804886103,
+        "web": 4.59749697893858,
+        "books": 4.304370045661926
+      },
+      "depth_rollouts": {
+        "1": 4.498824781179429,
+        "2": 5.71470150873065,
+        "4": 7.265265701711179
+      },
+      "checkpoint": "results\\atomic_scale_large_v1\\1pass\\last.pt",
+      "checkpoint_sha256": "e8c7c5dbc3b98d4e2fa1a64da56e050fc5655f0d711aec504365e3cfe1153e28"
+    },
+    {
+      "size": "large",
+      "depth": 2,
+      "parameters": 9842632,
+      "targets": 134217728,
+      "validation_nll": 4.41115917749703,
+      "minutes": 67.90520000000058,
+      "peak_allocated_GiB": 1.0626559257507324,
+      "domains": {
+        "edu": 4.399229928851128,
+        "web": 4.511874340474606,
+        "books": 4.180589180439711
+      },
+      "depth_rollouts": {
+        "1": 6.275357623398304,
+        "2": 4.41115917749703,
+        "4": 5.400404281914235
+      },
+      "checkpoint": "results\\atomic_scale_large_v1\\2pass\\last.pt",
+      "checkpoint_sha256": "e6b139be7169693fc1989b77a344ac157be13dd975ce2be72eb2d27c3d2b8788"
+    },
+    {
+      "size": "large",
+      "depth": 4,
+      "parameters": 9842632,
+      "targets": 134217728,
+      "validation_nll": 4.4200245983898645,
+      "minutes": 161.80181666666758,
+      "peak_allocated_GiB": 1.707521915435791,
+      "domains": {
+        "edu": 4.410760123282671,
+        "web": 4.530852101743221,
+        "books": 4.14312893897295
+      },
+      "depth_rollouts": {
+        "1": 9.32794449031353,
+        "2": 5.963664567470552,
+        "4": 4.4200245983898645
+      },
+      "checkpoint": "results\\atomic_scale_large_v1\\4pass\\last.pt",
+      "checkpoint_sha256": "657a42af573eee945016932e95d57c19447c814847a7ca1ca7a7c67405e851a8"
+    }
+  ],
+  "total_targets": 805306368,
+  "total_arm_hours": 7.3409461111111,
+  "best": "large two-pass",
+  "best_nll": 4.41115917749703,
+  "large_two_vs_one_perplexity_reduction": 0.08393284500538567,
+  "large_four_vs_two_wall_ratio": 2.382760328614984,
+  "all_checkpoints_hash_verified": true,
+  "all_source_receipts_complete": true,
+  "interpretation": [
+    "Larger size improves validation loss at each trained depth.",
+    "Large two-pass improves over large one-pass; four-pass does not improve weighted loss over two at this budget.",
+    "All blocks receive dispatches; no collapsed global dispatch usage.",
+    "Fixed-depth checkpoints remain depth-specific; changing inference pass count sharply degrades loss.",
+    "Saved trained-depth greedy generations contain recognizable language but remain repetitive and incoherent."
+  ],
+  "limits": [
+    "Single seed, equal token budgets rather than equal compute, no baseline, no test evaluation.",
+    "Training shapes and fixed-depth schedule differ from earlier curriculum results."
+  ],
+  "next_recommendation": "Carry large two-pass recipe into the next local size test; retain four-pass for investigation. No follow-on training automatically authorized or launched."
+}

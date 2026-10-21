@@ -1,0 +1,14 @@
+{
+  "unit_tests_passed": 25,
+  "source_files": 17,
+  "candidate_manifest_sha256": "8038cafea1cf58402ae18cd0c65863b0c40f996d623eee241deba7452190629b",
+  "candidate_approved": false,
+  "legacy_runtime_imports": [],
+  "evidence_hashes_verified": 197,
+  "code_transfer_hashes_verified": true,
+  "tokenizer_hash_verified": true,
+  "python": "3.11.9",
+  "torch": "2.5.1+cu121",
+  "numpy": "2.2.6",
+  "tokenizers": "0.22.2"
+}

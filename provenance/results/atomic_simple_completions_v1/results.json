@@ -1,0 +1,124 @@
+{
+  "checkpoint": "C:\\Users\\kevin\\OneDrive\\Desktop\\rbl_rmv_icu\\results\\atomic_depth_4to8_2h_v1\\best_4pass.pt",
+  "checkpoint_sha256": "0128b3803ce6cdc2ca2bc64956c22134cf099923c3c8ab1979d4af764a30d330",
+  "manifest_sha256": "5ce11ee98236b72d9382546cc212c2757ea160973e981a392a530d0898e65999",
+  "passes": 4,
+  "read_only": true,
+  "rejection_sampling": false,
+  "outputs": [
+    {
+      "prompt": "The sky is",
+      "greedy": {
+        "prompt": "The sky is",
+        "continuation": " a very important to be a very good for the first time.\nThe first step is to be a very good for the first time in the first time.\nThe first step is to be a very first step in the first time.\nThe first step in the field of the first time in the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time,",
+        "generated_tokens": 96,
+        "eos": false,
+        "decoding": "greedy",
+        "seed": null
+      },
+      "sampled": {
+        "prompt": "The sky is",
+        "continuation": " to create the right or for the work of the Middletas the first, which are not only the same way, they had to come to a person\u2019s way of a tie of the man who had been the most part of those who had become a woman, but as they had had to be found. Soluburned by the \u201ccountry\u201d and they would be unsolved, but it was not to the right of the gentle",
+        "generated_tokens": 96,
+        "eos": false,
+        "decoding": "temperature .8, top-k 40",
+        "seed": 101
+      }
+    },
+    {
+      "prompt": "One plus one equals",
+      "greedy": {
+        "prompt": "One plus one equals",
+        "continuation": " that is a good thing.\nThe first thing is that is the most important thing that is that you can be done.\nThe first thing that is the most important thing is that you can be done.\nThe first thing that is that you can be done.\nThe first thing that is that you can be done.\nThe first thing that is that you can be done.\nThe first thing that is that you can be done.\nThe first thing that is",
+        "generated_tokens": 96,
+        "eos": false,
+        "decoding": "greedy",
+        "seed": null
+      },
+      "sampled": {
+        "prompt": "One plus one equals",
+        "continuation": " that can be performed and tiny\nyou must have\nthey are ftoured a pure, that\u2019s going on,\ndonies. The hidet are a few minutes and in\nunarray,\nand the\nfather of the\nserves. Furthermore, it was\nnot\nor of a taste that\nsomebody will\nof the first time, and in\nprobably,",
+        "generated_tokens": 96,
+        "eos": false,
+        "decoding": "temperature .8, top-k 40",
+        "seed": 102
+      }
+    },
+    {
+      "prompt": "The opposite of hot is",
+      "greedy": {
+        "prompt": "The opposite of hot is",
+        "continuation": " the same thing that is the most common of the world.\nThe first step is to be the most common in the world of the world. The most common species of the world is the most common species of the world. The most common species of the world is the most common species of the world. The species is the most common species of the world. The species is the most common species of the species of the species, and the species of the species, the species is",
+        "generated_tokens": 96,
+        "eos": false,
+        "decoding": "greedy",
+        "seed": null
+      },
+      "sampled": {
+        "prompt": "The opposite of hot is",
+        "continuation": " a large way of a large praise. The idea of a fleet and gathering is a strongly goddess. It is a big step out of the sunset of the pods that are being more than one of the best way.\nThe main goal is a strong sense of which is the only thing that has to see which the fact that the light was to be a little more in a part of the soul, and that",
+        "generated_tokens": 96,
+        "eos": false,
+        "decoding": "temperature .8, top-k 40",
+        "seed": 103
+      }
+    },
+    {
+      "prompt": "A dog says",
+      "greedy": {
+        "prompt": "A dog says",
+        "continuation": ", \u201cI\u2019m not a good thing.\u201d\n\n\u201cI\u2019m not going to be a good thing,\u201d said the\nsome of the\nsome of the\nsome of the\nsome of the\nfirst\nof the\nsome of the\nfirst\nof the\nsome of the\nfirst\nof the\nsomewhere, and the\nsomewhere, and the\nfirst\nof the\nf",
+        "generated_tokens": 96,
+        "eos": false,
+        "decoding": "greedy",
+        "seed": null
+      },
+      "sampled": {
+        "prompt": "A dog says",
+        "continuation": ". It was a very good and for the child\nthe boys\u2019s daughter and me to see the child\u2019s childhood that in her family's motherhood and life is\nevery child. They\u2019re her life, and so, and child\u2019s father who have to meb. And with her\nhe.\nShe had a child could be, and that he had to be the heart, which,\nand many people who was that he had",
+        "generated_tokens": 96,
+        "eos": false,
+        "decoding": "temperature .8, top-k 40",
+        "seed": 104
+      }
+    },
+    {
+      "prompt": "Roses are red, violets are",
+      "greedy": {
+        "prompt": "Roses are red, violets are",
+        "continuation": " not only to the same.\nThe first step is to be a number of different types of data.\nThe first step is to be used to determine the data of the data.\nThe data is a number of data, which is the data to the data.\nThe data is a data is used to determine the data.\nThe data is a data that data is used to determine the data.\nThe data is used to determine the data.\nThe data is",
+        "generated_tokens": 96,
+        "eos": false,
+        "decoding": "greedy",
+        "seed": null
+      },
+      "sampled": {
+        "prompt": "Roses are red, violets are",
+        "continuation": " not so that they are and more than the same-sexuality, they have been in the Tibetos, and they are.\n\u201cDon\u2019t believe,\u201d said NOT-Bood, \u201cOffice,\u201d she said.\n\u201cMiss, in our lives\u201d is the Master of Facebook\u2019s first as we\u2019re doing things.\n\u201cThe Father, MA, Silver Rosmic",
+        "generated_tokens": 96,
+        "eos": false,
+        "decoding": "temperature .8, top-k 40",
+        "seed": 105
+      }
+    },
+    {
+      "prompt": "Once upon a time,",
+      "greedy": {
+        "prompt": "Once upon a time,",
+        "continuation": " the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time,",
+        "generated_tokens": 96,
+        "eos": false,
+        "decoding": "greedy",
+        "seed": null
+      },
+      "sampled": {
+        "prompt": "Once upon a time,",
+        "continuation": " \u201cThe most commonly used a crowd. It is the first-don that we can the right angry to go, where we look for the pond of its flockish, and if we will come away and the very best way to keep your dying so that the other person can cause them.\nFor the best time for the day to us a baby is that God would you have to be in the morning and to the Lord. I think that",
+        "generated_tokens": 96,
+        "eos": false,
+        "decoding": "temperature .8, top-k 40",
+        "seed": 106
+      }
+    }
+  ]
+}

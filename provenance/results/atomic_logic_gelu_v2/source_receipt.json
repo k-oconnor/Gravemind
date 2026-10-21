@@ -1,0 +1,85 @@
+{
+  "constructor": {
+    "module": "persistent_symbolic.atomic_logic_v2",
+    "source": "src/persistent_symbolic/atomic_logic_v2.py",
+    "symbol": "AtomicMaskedGELUV2"
+  },
+  "constructor_calls": 2,
+  "constructor_kwargs": {
+    "address_seed": 41,
+    "anchor_strength": 1.1,
+    "blocks": 192,
+    "clause_fan_in": 4,
+    "context": 128,
+    "hidden": 256,
+    "lexical_inputs": 64,
+    "or_fan_in": 8,
+    "ports": 32,
+    "rounds": 4,
+    "router_width": 32,
+    "top_k": 4,
+    "vocab_size": 5000,
+    "width": 128,
+    "workspace_anchor_strength": 2.2,
+    "write_scale": 0.1
+  },
+  "executable": "C:\\Users\\kevin\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\python.exe",
+  "finished_utc": "2026-10-20T18:22:39.989040+00:00",
+  "manifest_sha256": "f53bc4ca5cffbdfcf60d0dad55c8e1b326d485cabdc401b852064da31a548795",
+  "model_id": "atomic-logic-gelu-v2",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "runner": {
+    "module": "run_atomic_logic_v2",
+    "source": "experiments/run_atomic_logic_v2.py",
+    "symbol": "run"
+  },
+  "runner_config": {
+    "accumulation": 4,
+    "balance_weight": 0.01,
+    "checkpoint_seconds": 120,
+    "context": 128,
+    "corpora": [
+      {
+        "name": "edu",
+        "path": "data/atomic_expanded_5k_v1/edu",
+        "sha256": "526b5a478d23a0e0db44487ba6d63a7c7e5e4c1e5dd8283da018b5346cb8bc4b",
+        "weight": 0.6
+      },
+      {
+        "name": "web",
+        "path": "data/atomic_expanded_5k_v1/web",
+        "sha256": "b8978bbbba20fe2e136aab62e15bb728960af62b4c3f794272fc6ac0ea47f54e",
+        "weight": 0.3
+      },
+      {
+        "name": "books",
+        "path": "data/atomic_expanded_5k_v1/books",
+        "sha256": "68bf12e6043d8794ce7a73a0516709bf9c042bf924bf1af60856359d89a6b073",
+        "weight": 0.1
+      }
+    ],
+    "data_seed": 17001,
+    "depths": [
+      1,
+      4
+    ],
+    "device": "cuda",
+    "eval_steps": 512,
+    "eval_windows": 256,
+    "keep_awake": true,
+    "log_seconds": 30,
+    "lr": 0.0003,
+    "lr_floor": 0.1,
+    "microbatch": 4,
+    "operator": "gelu",
+    "seed": 7,
+    "targets_per_arm": 8388608,
+    "telemetry_seconds": 30,
+    "tokenizer": "data/atomic_expanded_5k_v1/tokenizer.json",
+    "tokenizer_sha256": "36371fcb0b909f690fb7946507c1d9f3630f5394afab245accc97bdaf5b1732d",
+    "warmup_steps": 500
+  },
+  "schema": 1,
+  "started_utc": "2026-10-20T18:07:13.518155+00:00",
+  "status": "complete"
+}

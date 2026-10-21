@@ -1,0 +1,73 @@
+{
+  "step": 60953,
+  "samples": {
+    "1": [
+      {
+        "prompt": "The purpose of a map is to",
+        "continuation": " be a good-productive and the world\u2019s largest-based economy, and the most important thing to do.\nThe first step is to be a good deal of with the most common sense of and the other personality of the world.\nThe first time of the world\u2019s largest museum",
+        "eos": false
+      },
+      {
+        "prompt": "The old man",
+        "continuation": ", and the \u201cmay, and the most common sense of of the world.\nThen the most common sense of the world\u2019s largest-based economy, and the world\u2019s largest-based system.\nThe study of the study of the study of the study of the study of the study of the",
+        "eos": false
+      },
+      {
+        "prompt": "She picked up the cup and",
+        "continuation": " the\nsays, and the\nsays, and\nthere of the\nsays\nof the\nsays\nof the\nsays\nof the\ncommon\nof the\ncommon\nof the\ncommon\nof the\ncommon\nof the\n",
+        "eos": false
+      }
+    ],
+    "2": [
+      {
+        "prompt": "The purpose of a map is to",
+        "continuation": " be a very important role in the world.\nThe most important thing is to be a good idea to be a good idea to be a good idea to be a good idea to be a good idea to be a good idea to be a good idea to be a good idea.\nThe first thing that is the best",
+        "eos": false
+      },
+      {
+        "prompt": "The old man",
+        "continuation": ", the most important thing is to be a good thing.\nThen the most important thing is to be a good thing that is that the most important thing is to be a good thing to do.\nThe first thing that is the most important thing to do is the best way to do.\nThe first thing",
+        "eos": false
+      },
+      {
+        "prompt": "She picked up the cup and",
+        "continuation": " the\nsay, and the\nsay, and\nthere of the\nsome of the\nsmay, and\nthere, and\nthere, and\nthere of the\nsome of the\nsome of the\nsome of the\ncommon\nof",
+        "eos": false
+      }
+    ],
+    "4": [
+      {
+        "prompt": "The purpose of a map is to",
+        "continuation": " be a very important role in the future.\nThe first step is to be a very important role in the future of the world.\nThe most important role in the world is the most important factor in the world of the world.\nThe most important aspect of the world is the most important factor in the world of",
+        "eos": false
+      },
+      {
+        "prompt": "The old man",
+        "continuation": ", the most important of the world, and the most important aspect of the world.\nThe most important aspect of the world is the most important to the world of the world.\nThe most important aspect of the world is the most important and the world of the world\u2019s largest museums of the world.",
+        "eos": false
+      },
+      {
+        "prompt": "She picked up the cup and",
+        "continuation": " the phenomenon of the phenomena.\nThen the most common of the most common species of, and the most common species of, and the species of the species of the species.\nThe species is the most common species of species, and the species of the species, and the species of",
+        "eos": false
+      }
+    ],
+    "8": [
+      {
+        "prompt": "The purpose of a map is to",
+        "continuation": " be a very important role in the future of the world.\nThe most important aspect of the world is the most important in the world of the world, the most important aspect of the world, and the world\u2019s largest and the world\u2019s largest-site world of the world\u2019s largest-site",
+        "eos": false
+      },
+      {
+        "prompt": "The old man",
+        "continuation": ", the most common of the world, the most common of the world, the world of the world, the world, and the world of the world, and the world of the world.\nThe world of the world\u2019s world of the world\u2019s largest city of the world\u2019s largest city of the world",
+        "eos": false
+      },
+      {
+        "prompt": "She picked up the cup and",
+        "continuation": " the bird of the bird.\nThen, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time, the first time,",
+        "eos": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "step": 72527,
+  "total_tokens": 148535296,
+  "samples": [
+    {
+      "prompt": "The purpose of a map is to",
+      "continuation": " the same time, the same thing, and it is a great way to the world.\nThe most important thing that is a great way to the world.\nThe most important thing is that the most important thing that is a good idea of the world is that is a good way to be a way to make a",
+      "eos": false
+    },
+    {
+      "prompt": "The old man",
+      "continuation": "aged to be a lot of people who are not only to the same.\nThe most important thing is to be a good idea of the world\u2019s largest and the world\u2019s largest-year-olds of the world.\nThe most important part of the world\u2019s largest-based economy, and the",
+      "eos": false
+    },
+    {
+      "prompt": "She picked up the cup and",
+      "continuation": " the lady of the lakes, and the linder, and the liver was the linder of the linder of the linen, and the linen of the linen, the linen, and the linen, the linen, and the l",
+      "eos": false
+    }
+  ]
+}

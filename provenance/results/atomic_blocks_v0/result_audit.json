@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "manifest_sha256": "73bdd64b1f1353ad1ba546cc8e5ecc5b7be411ad149a8596da219eb27d75c7a7",
+  "constructor_calls": 4,
+  "training_tokens_total": 4194304,
+  "rows": [
+    {
+      "arm": "routed",
+      "best_step": 512,
+      "test_nll": 6.404996208846569,
+      "test_perplexity": 604.8595055590064,
+      "one_round_delta_nll": 0.565226823091507,
+      "no_communication_delta_nll": 2.1693398877978325,
+      "top10_route_share": 0.33795078595479333
+    },
+    {
+      "arm": "one_pass",
+      "best_step": 512,
+      "test_nll": 6.389906585216522,
+      "test_perplexity": 595.8009204743784,
+      "one_round_delta_nll": 0.0,
+      "no_communication_delta_nll": 2.097610652446747,
+      "top10_route_share": 0.13006162643432617
+    },
+    {
+      "arm": "fixed",
+      "best_step": 512,
+      "test_nll": 6.640200532972813,
+      "test_perplexity": 765.2484351780641,
+      "one_round_delta_nll": 1.657890446484089,
+      "no_communication_delta_nll": 2.0455443784594536,
+      "top10_route_share": 0.10924514134724936
+    },
+    {
+      "arm": "dense",
+      "best_step": 512,
+      "test_nll": 5.92355652153492,
+      "test_perplexity": 373.738562240238,
+      "one_round_delta_nll": 0.43747927993535995,
+      "no_communication_delta_nll": 0.5524956360459328,
+      "top10_route_share": null
+    }
+  ]
+}

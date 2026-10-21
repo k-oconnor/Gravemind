@@ -1,0 +1,8 @@
+{
+  "samples": 107,
+  "covered_seconds": 3187.006321668625,
+  "sampled_board_energy_wh": 150.4210623397115,
+  "peak_sampled_memory_mib": 2247.0,
+  "mean_sampled_utilization_percent": 41.532710280373834,
+  "scope": "Trapezoidal integration of sampled whole-GPU power; includes other GPU activity; not process-isolated energy"
+}

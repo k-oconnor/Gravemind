@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "models": {
+    "atomic-single-fresh-8h-v1": {
+      "manifest": "experiments/source_pins/atomic_single_fresh_8h_v1.manifest.json",
+      "sha256": "958c955fdd61412d85647cfd16c39ae3c92f5581f8beca54c1c39f8ad8a5c1a5",
+      "approval": "User explicitly selected 'Approve this manifest and launch the eight-hour run' for this digest on 2026-10-20."
+    },
+    "atomic-blocks-v0": {
+      "manifest": "experiments/source_pins/atomic_blocks_v0.manifest.json",
+      "sha256": "73bdd64b1f1353ad1ba546cc8e5ecc5b7be411ad149a8596da219eb27d75c7a7",
+      "approval": "User approved the presented manifest with 'lets do it' on 2026-10-20."
+    },
+    "atomic-two-pass-1h-v1": {
+      "manifest": "experiments/source_pins/atomic_two_pass_1h_v1.manifest.json",
+      "sha256": "4ac5beef89766152e6911d568518a4181e02cc503b592a40066263f566812a36",
+      "approval": "User explicitly selected 'Approve this manifest and launch the one-hour trial' for this exact digest on 2026-10-20."
+    },
+    "atomic-depth-4to8-2h-v1": {
+      "manifest": "experiments/source_pins/atomic_depth_4to8_2h_v1.manifest.json",
+      "sha256": "5ce11ee98236b72d9382546cc212c2757ea160973e981a392a530d0898e65999",
+      "approval": "User explicitly selected 'Approve this manifest and launch the two-hour curriculum' for this exact digest on 2026-10-20."
+    },
+    "atomic-logic-dnf-v1": {
+      "manifest": "experiments/source_pins/atomic_logic_dnf_v1.manifest.json",
+      "sha256": "8b457115f91d8332b0663a876172d4fdb5911ef6a250b3e80cd61cd885ce7285",
+      "approval": "User explicitly selected 'Approve both manifests and launch the paired screen' for both presented digests on 2026-10-20."
+    },
+    "atomic-logic-gelu-v1": {
+      "manifest": "experiments/source_pins/atomic_logic_gelu_v1.manifest.json",
+      "sha256": "5334215d0bdbeec23ed68841f4a701f613b22949e063bfeb460cc82db75fde5a",
+      "approval": "User explicitly selected 'Approve both manifests and launch the paired screen' for both presented digests on 2026-10-20."
+    },
+    "atomic-logic-dnf-v2": {
+      "manifest": "experiments/source_pins/atomic_logic_dnf_v2.manifest.json",
+      "sha256": "de4aa59d82a7b5133b674bcd2e0a2a044bcdf49092ea9e28767f61a0ff8f8077",
+      "approval": "User explicitly selected 'Approve both v2 manifests and launch the shorter screen' for both exact presented digests on 2026-10-20."
+    },
+    "atomic-logic-gelu-v2": {
+      "manifest": "experiments/source_pins/atomic_logic_gelu_v2.manifest.json",
+      "sha256": "f53bc4ca5cffbdfcf60d0dad55c8e1b326d485cabdc401b852064da31a548795",
+      "approval": "User explicitly selected 'Approve both v2 manifests and launch the shorter screen' for both exact presented digests on 2026-10-20."
+    },
+    "atomic-scale-small-v1": {
+      "manifest": "experiments/source_pins/atomic_scale_small_v1.manifest.json",
+      "sha256": "347b989459cfb3f529192ae175a36a0b3923cabd12067c5889565ed4e2ebb761",
+      "approval": "User explicitly selected Approve both manifests and launch the six-arm sweep for both exact digests on 2026-10-20."
+    },
+    "atomic-scale-large-v1": {
+      "manifest": "experiments/source_pins/atomic_scale_large_v1.manifest.json",
+      "sha256": "cc84fd43a48db7113d076b005a7f33592eaedaefbfec025a4b77bcd606fd721f",
+      "approval": "User explicitly selected Approve both manifests and launch the six-arm sweep for both exact digests on 2026-10-20."
+    },
+    "atomic-big-rope-muon-50k-v1": {
+      "manifest": "experiments/source_pins/atomic_big_rope_muon_50k_v1.manifest.json",
+      "sha256": "f51f8ee7d670a008378aa533dae18bf471bea8a7721184ce16638cf6dd58e9ac",
+      "approval": "User explicitly selected Approve this manifest and launch the eight-hour run for this exact digest on 2026-10-21."
+    }
+  }
+}

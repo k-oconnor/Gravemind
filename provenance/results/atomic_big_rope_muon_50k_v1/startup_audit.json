@@ -1,0 +1,91 @@
+{
+  "status": "startup_verified",
+  "pid": 19464,
+  "verified_source_files": 736,
+  "fresh_initialization_reproduced": true,
+  "initial_state_sha256": "a5610b311fb805fdf6d2dee6678fd99d67673705dcc0f3ff2a7efd6f308d6b84",
+  "checkpoint_seconds": 1800,
+  "budget_seconds": 28800,
+  "initial_checkpoint_written": false,
+  "environment": {
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "torch": "2.5.1+cu121",
+    "cuda": "12.1",
+    "device": "NVIDIA GeForce RTX 3090",
+    "precision": "bf16",
+    "parameters_precision": "float32",
+    "parameter_count": 96621008,
+    "optimizer_groups": {
+      "muon": [
+        "up",
+        "down",
+        "qkv.weight",
+        "attention_out.weight"
+      ],
+      "adam": [
+        "route_keys",
+        "up_bias",
+        "down_bias",
+        "initial_state",
+        "route_tokens.weight",
+        "route_context.weight",
+        "route_context.bias",
+        "norm.weight",
+        "norm.bias",
+        "readout.weight",
+        "readout.bias"
+      ]
+    },
+    "fresh": true,
+    "initial_state_sha256": "a5610b311fb805fdf6d2dee6678fd99d67673705dcc0f3ff2a7efd6f308d6b84"
+  },
+  "live_status": {
+    "event": "progress",
+    "step": 83,
+    "targets": 679936,
+    "seconds": 30.07799999997951,
+    "train_seconds": 27.17200000002049,
+    "validation": {
+      "step": 0,
+      "rounds": 2,
+      "weighted_nll": 10.961034041643146,
+      "domains": {
+        "edu": {
+          "nll": 10.95866921544075,
+          "perplexity": 57449.93865284584,
+          "tokens": 65536,
+          "source_bytes_excluding_specials": 305725,
+          "bits_per_byte": 3.3890762027152053
+        },
+        "web": {
+          "nll": 10.961088836193085,
+          "perplexity": 57589.114024538474,
+          "tokens": 65536,
+          "source_bytes_excluding_specials": 297469,
+          "bits_per_byte": 3.483906200297664
+        },
+        "books": {
+          "nll": 10.975058615207672,
+          "perplexity": 58399.26687385675,
+          "tokens": 65536,
+          "source_bytes_excluding_specials": 254778,
+          "bits_per_byte": 4.072859173945336
+        }
+      }
+    },
+    "best_nll": 10.961034041643146,
+    "domain_tokens": [
+      417792,
+      192000,
+      70144
+    ],
+    "manifest_sha256": "f51f8ee7d670a008378aa533dae18bf471bea8a7721184ce16638cf6dd58e9ac",
+    "training_nll": 10.235828569136471,
+    "balance": 1.0855361223220825,
+    "grad_norm": 25.796640396118164,
+    "muon_lr": 0.0016599960622698648,
+    "adam_lr": 2.489994093404797e-05,
+    "train_targets_per_second": 25023.406447795056,
+    "peak_allocated_bytes": 4403907584
+  }
+}

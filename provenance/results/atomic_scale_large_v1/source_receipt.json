@@ -1,0 +1,82 @@
+{
+  "constructor": {
+    "module": "persistent_symbolic.atomic_blocks",
+    "source": "src/persistent_symbolic/atomic_blocks.py",
+    "symbol": "AtomicBlockStudy"
+  },
+  "constructor_calls": 3,
+  "constructor_kwargs": {
+    "address_seed": 41,
+    "blocks": 192,
+    "context": 128,
+    "hidden": 128,
+    "lexical_inputs": 64,
+    "ports": 64,
+    "rounds": 4,
+    "router_width": 64,
+    "top_k": 4,
+    "vocab_size": 5000,
+    "width": 256
+  },
+  "executable": "C:\\Users\\kevin\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\python.exe",
+  "finished_utc": "2026-10-21T08:02:24.791482+00:00",
+  "manifest_sha256": "cc84fd43a48db7113d076b005a7f33592eaedaefbfec025a4b77bcd606fd721f",
+  "model_id": "atomic-scale-large-v1",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "runner": {
+    "module": "run_atomic_scale",
+    "source": "studies/atomic_scale_v1/run_atomic_scale.py",
+    "symbol": "run"
+  },
+  "runner_config": {
+    "accumulation": 4,
+    "balance_weight": 0.01,
+    "checkpoint_seconds": 1800,
+    "context": 128,
+    "corpora": [
+      {
+        "name": "edu",
+        "path": "data/atomic_expanded_5k_v1/edu",
+        "sha256": "526b5a478d23a0e0db44487ba6d63a7c7e5e4c1e5dd8283da018b5346cb8bc4b",
+        "weight": 0.6
+      },
+      {
+        "name": "web",
+        "path": "data/atomic_expanded_5k_v1/web",
+        "sha256": "b8978bbbba20fe2e136aab62e15bb728960af62b4c3f794272fc6ac0ea47f54e",
+        "weight": 0.3
+      },
+      {
+        "name": "books",
+        "path": "data/atomic_expanded_5k_v1/books",
+        "sha256": "68bf12e6043d8794ce7a73a0516709bf9c042bf924bf1af60856359d89a6b073",
+        "weight": 0.1
+      }
+    ],
+    "data_seed": 17001,
+    "depths": [
+      1,
+      2,
+      4
+    ],
+    "device": "cuda",
+    "eval_seconds": 300,
+    "eval_windows": 256,
+    "keep_awake": true,
+    "log_seconds": 30,
+    "lr": 0.0003,
+    "lr_floor": 0.1,
+    "microbatch": 4,
+    "resume": {},
+    "seed": 7,
+    "targets_per_arm": 134217728,
+    "telemetry_seconds": 30,
+    "tokenizer": "data/atomic_expanded_5k_v1/tokenizer.json",
+    "tokenizer_sha256": "36371fcb0b909f690fb7946507c1d9f3630f5394afab245accc97bdaf5b1732d",
+    "top_k": 4,
+    "warmup_steps": 1000
+  },
+  "schema": 1,
+  "started_utc": "2026-10-21T03:34:41.400483+00:00",
+  "status": "complete"
+}

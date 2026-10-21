@@ -1,0 +1,5 @@
+* text=auto eol=lf
+provenance/** -text
+artifacts/bpe50k_* -text
+*.png binary
+*.pdf binary

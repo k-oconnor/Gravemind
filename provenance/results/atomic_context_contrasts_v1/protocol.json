@@ -1,0 +1,367 @@
+{
+  "pairs": [
+    {
+      "family": "grouping",
+      "block": 185,
+      "suffix": " 300,",
+      "template": 0,
+      "prompts": [
+        "The relief fund received a donation of 300,",
+        "The recorded counts were 100, 200, 300,"
+      ],
+      "labels": [
+        "large_amount",
+        "list"
+      ],
+      "expected_direction": 1
+    },
+    {
+      "family": "grouping",
+      "block": 185,
+      "suffix": " 300,",
+      "template": 1,
+      "prompts": [
+        "The purchase price was 300,",
+        "The inventory sizes were 100, 200, 300,"
+      ],
+      "labels": [
+        "large_amount",
+        "list"
+      ],
+      "expected_direction": 1
+    },
+    {
+      "family": "grouping",
+      "block": 185,
+      "suffix": " 300,",
+      "template": 2,
+      "prompts": [
+        "The stadium project cost 300,",
+        "The numbered seats were 100, 200, 300,"
+      ],
+      "labels": [
+        "large_amount",
+        "list"
+      ],
+      "expected_direction": 1
+    },
+    {
+      "family": "grouping",
+      "block": 185,
+      "suffix": " 300,",
+      "template": 3,
+      "prompts": [
+        "The population of the city was 300,",
+        "The possible sample sizes were 100, 200, 300,"
+      ],
+      "labels": [
+        "large_amount",
+        "list"
+      ],
+      "expected_direction": 1
+    },
+    {
+      "family": "grouping",
+      "block": 185,
+      "suffix": " 400,",
+      "template": 0,
+      "prompts": [
+        "The relief fund received a donation of 400,",
+        "The recorded counts were 100, 200, 400,"
+      ],
+      "labels": [
+        "large_amount",
+        "list"
+      ],
+      "expected_direction": 1
+    },
+    {
+      "family": "grouping",
+      "block": 185,
+      "suffix": " 400,",
+      "template": 1,
+      "prompts": [
+        "The purchase price was 400,",
+        "The inventory sizes were 100, 200, 400,"
+      ],
+      "labels": [
+        "large_amount",
+        "list"
+      ],
+      "expected_direction": 1
+    },
+    {
+      "family": "grouping",
+      "block": 185,
+      "suffix": " 400,",
+      "template": 2,
+      "prompts": [
+        "The stadium project cost 400,",
+        "The numbered seats were 100, 200, 400,"
+      ],
+      "labels": [
+        "large_amount",
+        "list"
+      ],
+      "expected_direction": 1
+    },
+    {
+      "family": "grouping",
+      "block": 185,
+      "suffix": " 400,",
+      "template": 3,
+      "prompts": [
+        "The population of the city was 400,",
+        "The possible sample sizes were 100, 200, 400,"
+      ],
+      "labels": [
+        "large_amount",
+        "list"
+      ],
+      "expected_direction": 1
+    },
+    {
+      "family": "grouping",
+      "block": 185,
+      "suffix": " 600,",
+      "template": 0,
+      "prompts": [
+        "The relief fund received a donation of 600,",
+        "The recorded counts were 100, 200, 600,"
+      ],
+      "labels": [
+        "large_amount",
+        "list"
+      ],
+      "expected_direction": 1
+    },
+    {
+      "family": "grouping",
+      "block": 185,
+      "suffix": " 600,",
+      "template": 1,
+      "prompts": [
+        "The purchase price was 600,",
+        "The inventory sizes were 100, 200, 600,"
+      ],
+      "labels": [
+        "large_amount",
+        "list"
+      ],
+      "expected_direction": 1
+    },
+    {
+      "family": "grouping",
+      "block": 185,
+      "suffix": " 600,",
+      "template": 2,
+      "prompts": [
+        "The stadium project cost 600,",
+        "The numbered seats were 100, 200, 600,"
+      ],
+      "labels": [
+        "large_amount",
+        "list"
+      ],
+      "expected_direction": 1
+    },
+    {
+      "family": "grouping",
+      "block": 185,
+      "suffix": " 600,",
+      "template": 3,
+      "prompts": [
+        "The population of the city was 600,",
+        "The possible sample sizes were 100, 200, 600,"
+      ],
+      "labels": [
+        "large_amount",
+        "list"
+      ],
+      "expected_direction": 1
+    },
+    {
+      "family": "period",
+      "block": 148,
+      "suffix": " 123.",
+      "template": 0,
+      "prompts": [
+        "There were exactly 123.",
+        "The measured temperature was 123."
+      ],
+      "labels": [
+        "integer_sentence",
+        "decimal_measurement"
+      ],
+      "expected_direction": 1
+    },
+    {
+      "family": "period",
+      "block": 148,
+      "suffix": " 123.",
+      "template": 1,
+      "prompts": [
+        "The final count was 123.",
+        "The precise ratio was 123."
+      ],
+      "labels": [
+        "integer_sentence",
+        "decimal_measurement"
+      ],
+      "expected_direction": 1
+    },
+    {
+      "family": "period",
+      "block": 148,
+      "suffix": " 123.",
+      "template": 2,
+      "prompts": [
+        "The number of students was 123.",
+        "The average distance was 123."
+      ],
+      "labels": [
+        "integer_sentence",
+        "decimal_measurement"
+      ],
+      "expected_direction": 1
+    },
+    {
+      "family": "period",
+      "block": 148,
+      "suffix": " 123.",
+      "template": 3,
+      "prompts": [
+        "The total number of votes was 123.",
+        "The measured weight was 123."
+      ],
+      "labels": [
+        "integer_sentence",
+        "decimal_measurement"
+      ],
+      "expected_direction": 1
+    },
+    {
+      "family": "period",
+      "block": 148,
+      "suffix": " 257.",
+      "template": 0,
+      "prompts": [
+        "There were exactly 257.",
+        "The measured temperature was 257."
+      ],
+      "labels": [
+        "integer_sentence",
+        "decimal_measurement"
+      ],
+      "expected_direction": 1
+    },
+    {
+      "family": "period",
+      "block": 148,
+      "suffix": " 257.",
+      "template": 1,
+      "prompts": [
+        "The final count was 257.",
+        "The precise ratio was 257."
+      ],
+      "labels": [
+        "integer_sentence",
+        "decimal_measurement"
+      ],
+      "expected_direction": 1
+    },
+    {
+      "family": "period",
+      "block": 148,
+      "suffix": " 257.",
+      "template": 2,
+      "prompts": [
+        "The number of students was 257.",
+        "The average distance was 257."
+      ],
+      "labels": [
+        "integer_sentence",
+        "decimal_measurement"
+      ],
+      "expected_direction": 1
+    },
+    {
+      "family": "period",
+      "block": 148,
+      "suffix": " 257.",
+      "template": 3,
+      "prompts": [
+        "The total number of votes was 257.",
+        "The measured weight was 257."
+      ],
+      "labels": [
+        "integer_sentence",
+        "decimal_measurement"
+      ],
+      "expected_direction": 1
+    },
+    {
+      "family": "period",
+      "block": 148,
+      "suffix": " 479.",
+      "template": 0,
+      "prompts": [
+        "There were exactly 479.",
+        "The measured temperature was 479."
+      ],
+      "labels": [
+        "integer_sentence",
+        "decimal_measurement"
+      ],
+      "expected_direction": 1
+    },
+    {
+      "family": "period",
+      "block": 148,
+      "suffix": " 479.",
+      "template": 1,
+      "prompts": [
+        "The final count was 479.",
+        "The precise ratio was 479."
+      ],
+      "labels": [
+        "integer_sentence",
+        "decimal_measurement"
+      ],
+      "expected_direction": 1
+    },
+    {
+      "family": "period",
+      "block": 148,
+      "suffix": " 479.",
+      "template": 2,
+      "prompts": [
+        "The number of students was 479.",
+        "The average distance was 479."
+      ],
+      "labels": [
+        "integer_sentence",
+        "decimal_measurement"
+      ],
+      "expected_direction": 1
+    },
+    {
+      "family": "period",
+      "block": 148,
+      "suffix": " 479.",
+      "template": 3,
+      "prompts": [
+        "The total number of votes was 479.",
+        "The measured weight was 479."
+      ],
+      "labels": [
+        "integer_sentence",
+        "decimal_measurement"
+      ],
+      "expected_direction": 1
+    }
+  ],
+  "donor_rule": "Opposite label in same pair; same-label control is next template cyclically for same number.",
+  "scope": "48 new hand-written prompts; no training/test corpus access; exploratory frozen-run audit.",
+  "caveat": "Amount/list and integer/decimal contexts are preferences, not logically forced completions. Position and earlier lexical context vary."
+}

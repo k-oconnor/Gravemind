@@ -1,0 +1,50 @@
+{
+  "scope": "Frozen checkpoints, same 64 validation windows as preceding audit; no training",
+  "script_sha256": "4a1382dee2e7d91a974f416ca8b784674ea1a6dd0b8399d7745ec16706c0bc03",
+  "arms": {
+    "routed": {
+      "checkpoint_sha256": "ef2cf41997bf21ecfa6fbca342ca5d4c896ca13219963aedccaa908c7f374a8e",
+      "targets": 8192,
+      "conditions": {
+        "baseline": {
+          "nll": 6.207491755485535,
+          "delta_nll": 0.0
+        },
+        "uniform_weights_cached_block_ids": {
+          "nll": 6.218783229589462,
+          "delta_nll": 0.011291474103927612
+        },
+        "zero_router_embeddings_dynamic_routes": {
+          "nll": 6.67043399810791,
+          "delta_nll": 0.4629422426223755
+        },
+        "zero_router_embeddings_and_expert_lexical_dynamic_routes": {
+          "nll": 6.681778252124786,
+          "delta_nll": 0.4742864966392517
+        }
+      }
+    },
+    "one_pass": {
+      "checkpoint_sha256": "0a7cb39f9b7ceb315c7f3497e2344817147e27b7a75991256d0a7586d38de344",
+      "targets": 8192,
+      "conditions": {
+        "baseline": {
+          "nll": 6.180653750896454,
+          "delta_nll": 0.0
+        },
+        "uniform_weights_cached_block_ids": {
+          "nll": 6.186905860900879,
+          "delta_nll": 0.006252110004425049
+        },
+        "zero_router_embeddings_dynamic_routes": {
+          "nll": 6.351809918880463,
+          "delta_nll": 0.1711561679840088
+        },
+        "zero_router_embeddings_and_expert_lexical_dynamic_routes": {
+          "nll": 6.577552109956741,
+          "delta_nll": 0.3968983590602875
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "verified_utc": "2026-10-21T23:21:31.922081+00:00",
+  "device": "cpu",
+  "seed": 7,
+  "parameter_count": 96621008,
+  "legacy_manifest_sha256": "f51f8ee7d670a008378aa533dae18bf471bea8a7721184ce16638cf6dd58e9ac",
+  "fresh_state_dict_bitwise_equal": true,
+  "strict_state_dict_loading": true,
+  "state_dict_keys": [
+    "route_keys",
+    "up",
+    "up_bias",
+    "down",
+    "down_bias",
+    "initial_state",
+    "token_addresses",
+    "lexical_membership",
+    "read_addresses",
+    "write_addresses",
+    "route_tokens.weight",
+    "route_context.weight",
+    "route_context.bias",
+    "norm.weight",
+    "norm.bias",
+    "qkv.weight",
+    "attention_out.weight",
+    "readout.weight",
+    "readout.bias"
+  ],
+  "passes": [
+    {
+      "passes": 1,
+      "logits_bitwise_equal": true,
+      "balance_bitwise_equal": true,
+      "routes_bitwise_equal": true
+    },
+    {
+      "passes": 2,
+      "logits_bitwise_equal": true,
+      "balance_bitwise_equal": true,
+      "routes_bitwise_equal": true
+    },
+    {
+      "passes": 4,
+      "logits_bitwise_equal": true,
+      "balance_bitwise_equal": true,
+      "routes_bitwise_equal": true
+    }
+  ],
+  "legacy_inventory_verified_before_after": true,
+  "trained_checkpoint_read": false,
+  "scope": "Fresh state and synthetic-token CPU forwards. Active checkpoint file left untouched."
+}

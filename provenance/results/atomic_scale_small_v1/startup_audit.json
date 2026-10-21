@@ -1,0 +1,52 @@
+{
+  "status": "startup_verified",
+  "fresh_initialization_reproduced": true,
+  "initial_state_sha256": "a1a65c7c49dbf86babb116d905608ccdd1ad98efcadcd2c668ba11408cb0b03c",
+  "parameter_count": 2485672,
+  "source_files_verified": 730,
+  "manifest_sha256": "347b989459cfb3f529192ae175a36a0b3923cabd12067c5889565ed4e2ebb761",
+  "checkpoint_seconds": 1800,
+  "initial_checkpoint_written": false,
+  "queue_pid": 31752,
+  "child_pid": 2284,
+  "training_status": {
+    "event": "progress",
+    "depth": 1,
+    "parameter_count": 2485672,
+    "step": 1111,
+    "targets": 2275328,
+    "block_pass_targets": 2275328,
+    "seconds": 30.015999999945052,
+    "train_seconds": 29.311999999918044,
+    "validation": {
+      "step": 0,
+      "rounds": 1,
+      "weighted_nll": 8.715396286547186,
+      "domains": {
+        "edu": {
+          "nll": 8.71628126502037,
+          "perplexity": 6101.447182279488,
+          "tokens": 32768
+        },
+        "web": {
+          "nll": 8.718110054731369,
+          "perplexity": 6112.615655390277,
+          "tokens": 32768
+        },
+        "books": {
+          "nll": 8.70194511115551,
+          "perplexity": 6014.599912028109,
+          "tokens": 32768
+        }
+      }
+    },
+    "best_nll": 8.715396286547186,
+    "manifest_sha256": "347b989459cfb3f529192ae175a36a0b3923cabd12067c5889565ed4e2ebb761",
+    "training_nll": 7.2671671655133006,
+    "balance": 1.0713388621807098,
+    "grad_norm": 1.3284103870391846,
+    "lr": 0.0002998085880182985,
+    "train_targets_per_second": 77624.45414868866,
+    "peak_allocated_bytes": 242013184
+  }
+}
