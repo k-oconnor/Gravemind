@@ -1,5 +1,9 @@
 # Gravemind
 
+<p align="center">
+  <img src="badge.jpg" alt="Gravemind emblem" width="640">
+</p>
+
 Gravemind is a research model built from small neural blocks with explicit token inputs, learned sparse routing, and repeated computation through a shared workspace. Kevin named the model family on October 21, 2026 and requested its separation from the RBL research repository.
 
 The current model has **96.6M parameters**, **1,536 blocks**, top-4 routing, two shared passes, eight-head RoPE attention, and a **50,000-token byte-level BPE** vocabulary. Workspace width and training context are both 512. Hidden matrices use Muon; routing, embeddings, the vocabulary head and biases use AdamW.
